@@ -64,7 +64,7 @@
   - [x] P1 học phí tạm tính (đơn giá + hạn nộp của học kỳ, "N TC × đơn giá" ở trang đăng ký).
   - [x] P2 công nợ CHỈ ĐỌC (phiếu báo SV in được, công nợ PĐT + CSV) — **điểm cắt 1: deploy được P1 + P2**.
   - [x] P3 thanh toán VNPay sandbox — cổng giả lập (E2E E9–E18, đột biến 15/15) + spike sandbox THẬT 30/11 đạt (chuỗi trả về + IPN thật trên https://nttsite.site).
-- [ ] **Giai đoạn 15 — Giao diện v4 "làm mới hẳn"** (Minh chọn hướng B 30/11 sau góp ý người dùng thật; nhánh `ui-v4`, chưa gộp `master`) — `AreaHero` dải chào 3 vai trò, vùng tối `.inverse`, primitive v4, hiệu ứng CSS hữu hạn ≤ 5 s (WCAG 2.2.2), tương phản lớp chồng đo bằng `blend()`; đăng nhập 2 cột; phần dưới slide trang chủ CẮT theo kế hoạch — `plans/261130-1729-giao-dien-v4/plan.md`, TASKS T15.01–T15.06. Còn: E2E lượt 2, 18 video, ảnh v4, Minh duyệt gộp + lên bản thật, Lighthouse (Minh đo tay).
+- [x] **Giai đoạn 15 — Giao diện v4 "làm mới hẳn"** (Minh chọn hướng B 30/11 sau góp ý người dùng thật; nhánh `ui-v4` — ✅ 01/12 đã gộp `master` + lên https://nttsite.site) — `AreaHero` dải chào 3 vai trò, vùng tối `.inverse`, primitive v4, hiệu ứng CSS hữu hạn ≤ 5 s (WCAG 2.2.2), tương phản lớp chồng đo bằng `blend()`; đăng nhập 2 cột; phần dưới slide trang chủ CẮT theo kế hoạch — `plans/261130-1729-giao-dien-v4/plan.md`, TASKS T15.01–T15.06. Còn: Minh test tay + Lighthouse v4 (đo tay).
 - **Điểm kiểm tra:** tổng duyệt bảo vệ với link demo ổn định.
 
 ---
