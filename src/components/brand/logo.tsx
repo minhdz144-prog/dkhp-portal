@@ -26,10 +26,13 @@ export function Logo({
   className,
   withTagline = false,
   href = "/",
+  tone = "default",
 }: {
   className?: string;
   withTagline?: boolean;
   href?: string;
+  /** `inverse` = chữ sáng trên nền tối (sidebar v4) */
+  tone?: "default" | "inverse";
 }) {
   return (
     <Link
@@ -39,7 +42,7 @@ export function Logo({
     >
       <LogoMark />
       <span className="flex flex-col leading-none">
-        <span className="text-xl font-semibold tracking-tight text-foreground">Ntt.site</span>
+        <span className={cn("text-xl font-semibold tracking-tight", tone === "inverse" ? "text-sidebar-foreground" : "text-foreground")}>Ntt.site</span>
         {withTagline && (
           <span data-slot="logo-tagline" className="mt-1 text-xs text-muted-foreground">dành cho Trường ĐH Nguyễn Tất Thành</span>
         )}

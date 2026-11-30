@@ -64,7 +64,7 @@ export default function AboutPage() {
         </header>
         <ul className="grid gap-4 sm:grid-cols-2">
           {points.map(({ icon: Icon, title, text }) => (
-            <li key={title} className="rounded-xl border bg-surface p-5 shadow-sm">
+            <li key={title} className="rounded-2xl border bg-surface p-5 shadow-sm">
               <Icon className="mb-3 size-6 text-primary" aria-hidden="true" />
               <h2 className="font-semibold">{title}</h2>
               <p className="mt-1 text-sm text-muted-foreground">{text}</p>
@@ -98,12 +98,12 @@ export default function AboutPage() {
             ))}
           </ol>
           <dl className="grid gap-4 sm:grid-cols-2">
-            <div className="rounded-xl border bg-surface p-5">
+            <div className="rounded-2xl border bg-surface p-5">
               <dt className="text-sm text-muted-foreground">Tranh chỗ cuối cùng</dt>
               <dd className="mt-1 font-semibold">20 yêu cầu tranh 5 chỗ → đúng 5 thành công</dd>
               <dd className="mt-1 text-xs text-muted-foreground">Kiểm thử tự động của dịch vụ đăng ký, chạy lại sau mỗi thay đổi.</dd>
             </div>
-            <div className="rounded-xl border bg-surface p-5">
+            <div className="rounded-2xl border bg-surface p-5">
               <dt className="text-sm text-muted-foreground">200 sinh viên tranh 50 chỗ</dt>
               <dd className="mt-1 font-semibold">135 giây, chỉ 17 người vào được → 18,2 giây, đủ 50/50</dd>
               <dd className="mt-1 text-xs text-muted-foreground">Trước: cả sĩ số lẫn luật trong 1 transaction. Sau: giữ chỗ trước, transaction sau.</dd>
@@ -116,7 +116,7 @@ export default function AboutPage() {
             Xem video đăng ký học phần <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         </section>
-        <section className="space-y-2 rounded-xl border bg-surface-muted p-5 text-sm">
+        <section className="space-y-2 rounded-2xl border bg-surface-muted p-5 text-sm">
           <h2 className="font-semibold">Về dữ liệu</h2>
           <p>
             Thông báo, khoa/viện, danh mục ngành và văn bản quy định là dữ liệu <strong>công khai</strong> thu thập có giới hạn từ cổng Phòng Quản lý Đào tạo, mỗi

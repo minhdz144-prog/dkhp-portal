@@ -44,7 +44,7 @@ export function PeriodBanner({ state, serverNow }: { state: BoardPeriodState; se
   if (state.kind === "upcoming") return <UpcomingBanner state={state} serverNow={serverNow} />;
   if (state.kind === "open") return <OpenBanner state={state} serverNow={serverNow} />;
   return (
-    <div role="status" className="flex gap-3 rounded-xl border bg-surface-muted p-4">
+    <div role="status" className="flex gap-3 rounded-2xl border bg-surface-muted p-4">
       <CalendarX2 className="mt-0.5 size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
       <div className="text-sm">
         <p className="font-semibold">Không trong thời gian đăng ký</p>
@@ -57,7 +57,7 @@ export function PeriodBanner({ state, serverNow }: { state: BoardPeriodState; se
 function UpcomingBanner({ state, serverNow }: { state: Extract<BoardPeriodState, { kind: "upcoming" }>; serverNow: string }) {
   const remaining = useCountdown(state.period.openAt, serverNow);
   return (
-    <div role="status" className="flex flex-wrap items-center gap-4 rounded-xl border border-info/30 bg-info/10 p-4">
+    <div role="status" className="flex flex-wrap items-center gap-4 rounded-2xl border border-info/30 bg-info-subtle p-4 shadow-xs">
       <CalendarClock className="size-6 shrink-0 text-info" aria-hidden="true" />
       <div className="min-w-0 flex-1 basis-60 text-sm">
         <p className="font-semibold">{state.period.name} chưa mở</p>
@@ -74,7 +74,7 @@ function OpenBanner({ state, serverNow }: { state: Extract<BoardPeriodState, { k
   const remaining = useCountdown(state.period.closeAt, serverNow);
   const urgent = remaining < 24 * 3600_000;
   return (
-    <div role="status" className={cn("flex flex-wrap items-center gap-4 rounded-xl border p-4", urgent ? "border-warning/40 bg-warning-subtle" : "border-success/30 bg-success-subtle")}>
+    <div role="status" className={cn("flex flex-wrap items-center gap-4 rounded-2xl border p-4 shadow-xs", urgent ? "border-warning/40 bg-warning-subtle" : "border-success/30 bg-success-subtle")}>
       <CalendarCheck2 className={cn("size-6 shrink-0", urgent ? "text-warning" : "text-success")} aria-hidden="true" />
       <div className="min-w-0 flex-1 basis-60 text-sm">
         <p className="font-semibold">{state.period.name} đang mở</p>

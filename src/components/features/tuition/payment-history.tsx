@@ -20,7 +20,7 @@ export function PaymentHistory({ payments, refunds }: Pick<MyTuition, "payments"
       <h2 id="lich-su-giao-dich" className="font-semibold">
         Lịch sử giao dịch
       </h2>
-      <div className="overflow-x-auto rounded-xl border bg-surface">
+      <div className="overflow-x-auto rounded-2xl border bg-surface">
         <Table>
           <TableHeader>
             <TableRow>

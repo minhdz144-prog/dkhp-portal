@@ -51,11 +51,12 @@ export function OfferingCard({
   canWaitlist?: boolean;
 }) {
   return (
-    <article className="overflow-hidden rounded-xl border bg-surface shadow-xs" aria-labelledby={`course-${course.id}`}>
-      <header className="flex flex-wrap items-start gap-3 border-b px-4 py-3">
-        <span className={cn("mt-1 size-3 shrink-0 rounded-full", courseColorClass(course.code))} aria-hidden="true" />
+    <article className="relative overflow-hidden rounded-2xl border bg-surface shadow-xs transition-shadow hover:shadow-sm" aria-labelledby={`course-${course.id}`}>
+      {/* v4: dải màu học phần bên trái (cùng màu ô TKB) — trang trí */}
+      <span className={cn("absolute inset-y-0 left-0 w-1.5", courseColorClass(course.code))} aria-hidden="true" />
+      <header className="flex flex-wrap items-start gap-3 border-b py-3.5 pr-4 pl-5">
         <div className="min-w-0 flex-1">
-          <h3 id={`course-${course.id}`} className="font-semibold">
+          <h3 id={`course-${course.id}`} className="text-base font-semibold sm:text-lg">
             <span className="font-mono text-sm text-muted-foreground">{course.code}</span> {course.name}
           </h3>
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs">
@@ -92,7 +93,7 @@ export function OfferingCard({
           // Chỉ vướng "hết chỗ" (các luật khác đều đạt) → được vào danh sách chờ
           const onlyFull = blocking.length > 0 && blocking.every((v) => v.code === "CLASS_FULL");
           return (
-            <li key={s.id} className={cn("grid gap-3 px-4 py-3 sm:grid-cols-[1fr_7rem_auto] sm:items-center", s.state === "planned" && "bg-primary-subtle/60", s.state === "enrolled" && "bg-success-subtle/50")}>
+            <li key={s.id} className={cn("grid gap-3 py-3 pr-4 pl-5 transition-colors sm:grid-cols-[1fr_7rem_auto] sm:items-center", s.state === "planned" && "bg-primary-subtle/60", s.state === "enrolled" && "bg-success-subtle/50")}>
               <div className="min-w-0 text-sm">
                 <p className="flex flex-wrap items-center gap-2">
                   <span className="font-mono font-semibold">{s.code}</span>
@@ -140,7 +141,8 @@ export function OfferingCard({
                     Hủy đăng ký
                   </Button>
                 ) : s.state === "planned" ? (
-                  <Button variant="outline" size="sm" onClick={() => onToggle(s.id)} aria-pressed="true">
+                  // Gđ 15 (red team #20): "Chọn"/"Bỏ chọn" là 2 nút thay chỗ nhau (không phải 1 nút bật/tắt) → không aria-pressed; tên nói rõ lớp
+                  <Button variant="outline" size="sm" onClick={() => onToggle(s.id)} aria-label={`Bỏ chọn lớp ${s.code}`}>
                     <X className="size-4" aria-hidden="true" /> Bỏ chọn
                   </Button>
                 ) : myWait ? (
@@ -153,7 +155,7 @@ export function OfferingCard({
                   </Button>
                 ) : (
                   // v3 (T7.03): "Chọn" là hành động PHỤ (secondary) — nút chính duy nhất của màn là "Đăng ký N lớp"
-                  <Button variant="secondary" size="sm" data-guide="dang-ky.chon" onClick={() => onToggle(s.id)} disabled={blocking.length > 0} aria-pressed="false" aria-label={`Chọn lớp ${s.code}`}>
+                  <Button variant="secondary" size="sm" data-guide="dang-ky.chon" onClick={() => onToggle(s.id)} disabled={blocking.length > 0} aria-label={`Chọn lớp ${s.code}`}>
                     {blocking.length > 0 ? <Lock className="size-4" aria-hidden="true" /> : <Plus className="size-4" aria-hidden="true" />}
                     Chọn
                   </Button>

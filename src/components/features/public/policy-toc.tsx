@@ -7,7 +7,7 @@ export type PolicySection = { id: string; title: string };
  */
 export function PolicyToc({ sections }: { sections: readonly PolicySection[] }) {
   return (
-    <nav aria-label="Mục lục" className="rounded-xl border bg-surface p-4">
+    <nav aria-label="Mục lục" className="rounded-2xl border bg-surface p-4">
       <ol className="grid list-decimal gap-x-6 gap-y-1.5 pl-5 text-sm sm:grid-cols-2">
         {sections.map((s) => (
           <li key={s.id} className="text-muted-foreground">

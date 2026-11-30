@@ -1,3 +1,4 @@
+import { Receipt } from "lucide-react";
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/features/shell/page-header";
 import { PageTransition } from "@/components/features/shell/page-transition";
@@ -15,7 +16,7 @@ export default async function PaymentReturnPage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-2xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Kết quả thanh toán" description="Ntt.site kiểm tra chữ ký của VNPay trước khi ghi nhận." />
+        <PageHeader icon={Receipt} title="Kết quả thanh toán" description="Ntt.site kiểm tra chữ ký của VNPay trước khi ghi nhận." />
         <PaymentReturn />
       </div>
     </PageTransition>

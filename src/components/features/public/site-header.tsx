@@ -15,7 +15,7 @@ import { SiteNav } from "./site-nav";
 export function SiteHeader() {
   return (
     // ghim khi chuyển trang (checkpoint T7.02) — xem globals.css "Ghim khung"
-    <header style={{ viewTransitionName: "site-header" }} className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md">
+    <header style={{ viewTransitionName: "site-header" }} className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:px-6">
         <MobileNav />
         <Logo withTagline className="mr-auto xl:mr-4 xl:**:data-[slot=logo-tagline]:hidden" />

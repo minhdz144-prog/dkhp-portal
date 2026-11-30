@@ -26,10 +26,10 @@ export function TuitionStatement({ data }: { data: MyTuition & { semester: NonNu
   const due = tuitionDueText(semester.tuitionDueAt, data.serverNow, ledger.balance);
   return (
     <div className="space-y-6">
-      <section aria-labelledby="phieu-bao" className="rounded-xl border bg-surface shadow-sm print:border-0 print:shadow-none">
-        <header className="flex flex-wrap items-start justify-between gap-3 border-b px-4 py-3 sm:px-5">
+      <section aria-labelledby="phieu-bao" className="overflow-hidden rounded-2xl border bg-surface shadow-xs print:border-0 print:shadow-none">
+        <header className="flex flex-wrap items-start justify-between gap-3 border-b bg-gradient-to-r from-primary-subtle to-surface px-4 py-4 sm:px-5 print:bg-none">
           <div className="space-y-0.5">
-            <h2 id="phieu-bao" className="font-semibold">
+            <h2 id="phieu-bao" className="text-lg font-semibold">
               Phiếu báo học phí (tạm tính)
             </h2>
             <p className="text-sm text-muted-foreground">
@@ -108,7 +108,7 @@ export function TuitionStatement({ data }: { data: MyTuition & { semester: NonNu
 
 function Money({ label, value, hint, strong }: { label: string; value: number; hint?: string; strong?: boolean }) {
   return (
-    <div className={cn("rounded-xl border bg-surface p-4", strong && "border-primary bg-primary-subtle")}>
+    <div className={cn("rounded-2xl border bg-surface p-4 shadow-xs print:shadow-none", strong && "border-primary bg-primary-subtle")}>
       <dt className="text-xs text-muted-foreground">{label}</dt>
       <dd className={cn("mt-1 text-2xl font-bold tabular-nums", strong && "text-primary")}>{formatVnd(value)}</dd>
       {hint && <dd className="text-xs text-muted-foreground">{hint}</dd>}

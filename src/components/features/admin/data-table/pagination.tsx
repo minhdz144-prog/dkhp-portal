@@ -23,7 +23,7 @@ export function Pagination({
   const href = (p: number) => `?${new URLSearchParams({ ...params, page: String(p) })}`;
   const from = total === 0 ? 0 : (page - 1) * pageSize + 1;
   const to = Math.min(page * pageSize, total);
-  const linkClass = "inline-flex size-9 items-center justify-center rounded-lg border bg-card hover:bg-muted";
+  const linkClass = "inline-flex size-11 items-center justify-center rounded-xl border bg-card shadow-xs transition-colors hover:bg-primary-subtle hover:text-primary";
   const disabledClass = "pointer-events-none opacity-40";
 
   return (
@@ -41,7 +41,7 @@ export function Pagination({
         >
           <ChevronLeft className="size-4" aria-hidden="true" />
         </Link>
-        <span className="min-w-20 text-center tabular-nums" aria-current="page">
+        <span className="min-w-24 rounded-full bg-surface-muted px-3 py-1.5 text-center font-medium tabular-nums" aria-current="page">
           Trang {page}/{pageCount}
         </span>
         <Link

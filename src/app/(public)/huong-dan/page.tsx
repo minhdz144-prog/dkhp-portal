@@ -68,7 +68,7 @@ export default function GuidePage() {
             Câu hỏi thường gặp
           </h2>
           <GuideFaq />
-          <div className="space-y-2 rounded-xl border bg-surface p-4 sm:p-5">
+          <div className="space-y-2 rounded-2xl border bg-surface p-4 sm:p-5">
             <h3 className="font-medium">Gợi ý từng bước trong các màn</h3>
             <p className="text-sm text-muted-foreground">
               Lần đầu mở Đăng ký học phần, Thời khóa biểu, Nhập điểm hay Đợt đăng ký, Ntt.site chỉ vào nút cần bấm. Đã tắt hoặc

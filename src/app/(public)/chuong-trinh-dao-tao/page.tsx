@@ -52,7 +52,7 @@ export default async function ProgramsPage() {
                 <li key={p.code}>
                   <Link
                     href={`/chuong-trinh-dao-tao/${p.code}`}
-                    className="flex h-full gap-4 rounded-xl border bg-surface p-5 shadow-sm transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    className="flex h-full gap-4 rounded-2xl border bg-surface p-5 shadow-sm transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-primary-subtle text-primary">
                       <Network className="size-5" aria-hidden="true" />
@@ -72,7 +72,7 @@ export default async function ProgramsPage() {
           <h2 id="danh-muc" className="text-base font-semibold">
             Danh mục ngành
           </h2>
-          <div className="overflow-x-auto rounded-xl border bg-card shadow-sm">
+          <div className="overflow-x-auto rounded-2xl border bg-card shadow-xs">
             <Table>
               <TableHeader>
                 <TableRow>

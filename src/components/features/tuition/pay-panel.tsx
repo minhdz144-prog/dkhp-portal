@@ -102,7 +102,7 @@ export function PayPanel({
           Có giao dịch đang đối soát với VNPay — liên hệ Phòng Đào tạo trước khi thanh toán tiếp.
         </p>
       ) : order ? (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border bg-surface p-4" data-testid="lenh-cho">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border bg-surface p-4" data-testid="lenh-cho">
           <div className="space-y-0.5">
             <p className="font-medium">Đang chờ thanh toán {formatVnd(order.amount)}</p>
             <p className="text-sm text-muted-foreground">

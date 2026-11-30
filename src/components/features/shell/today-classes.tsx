@@ -2,7 +2,7 @@ import Link from "next/link";
 import { bentoCell } from "./area-overview";
 import { courseColorClass } from "@/lib/course-color";
 import { PERIOD_TIMES } from "@/lib/constants";
-import { nextSession } from "@/lib/next-session";
+import { nextSession, todaySessions } from "@/lib/next-session";
 import { cn } from "@/lib/utils";
 import { dayLabel } from "@/server/rules";
 import type { TimetableData } from "@/server/services/timetable.service";
@@ -25,8 +25,7 @@ export function TodayClasses({ data, verb, href }: { data: TimetableData | null;
       </section>
     );
   }
-  const inWeek = (weeks: number[]) => data.currentWeek === null || weeks.includes(data.currentWeek);
-  const today = data.items.filter((i) => i.dayOfWeek === data.today && inWeek(i.weeks)).sort((a, b) => a.startPeriod - b.startPeriod);
+  const today = todaySessions(data.items, data.today, data.currentWeek);
   const next = nextSession(data.items, data.today, data.currentWeek);
 
   return (

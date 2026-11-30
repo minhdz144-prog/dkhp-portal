@@ -143,6 +143,39 @@ test.describe("SV: phiếu báo học phí", () => {
     await shot(page, "84-sv-phieu-bao-375", { fullPage: false });
   });
 
+  test.describe("chế độ tối", () => {
+    test.use({ colorScheme: "dark" });
+    // Gđ 15 (red team #14): in ở chế độ tối mà dùng token tối → phiếu nền đen chữ sáng, tốn mực/khó đọc. Bản IN luôn token sáng.
+    test("E4c đang ở chế độ TỐI → bản IN phiếu báo vẫn chữ tối trên nền sáng", async ({ page }) => {
+      await loginAs(page, PAYER);
+      await page.goto("/sinh-vien/hoc-phi");
+      await expect(page.locator("html")).toHaveClass(/\bdark\b/);
+      const sheet = page.getByRole("region", { name: "Phiếu báo học phí (tạm tính)" });
+      await expect(sheet.locator("tfoot")).toBeVisible();
+      await page.emulateMedia({ media: "print" });
+      const [text, bg] = await sheet.evaluate((el) => {
+        const solid = (n: Element | null): string => {
+          for (; n; n = n.parentElement) {
+            const c = getComputedStyle(n).backgroundColor;
+            if (!/rgba\(.*,\s*0\)$|transparent/.test(c)) return c;
+          }
+          return "rgb(255, 255, 255)";
+        };
+        const cell = el.querySelector("tbody td") ?? el;
+        return [getComputedStyle(cell).color, solid(cell)];
+      });
+      const lum = (c: string) => {
+        const [r, g, b] = (c.match(/[\d.]+/g) ?? []).slice(0, 3).map((v) => {
+          const x = Number(v) / 255;
+          return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+        });
+        return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+      };
+      expect(lum(bg), `nền bản in ${bg}`).toBeGreaterThan(0.75);
+      expect(lum(text), `chữ bản in ${text}`).toBeLessThan(0.1);
+    });
+  });
+
   test("E4b SV demo chưa đăng ký lớp nào: trạng thái rỗng, không nút chính, không nút In", async ({ page }) => {
     await loginAs(page, DEMO.student);
     await page.goto("/sinh-vien/hoc-phi");

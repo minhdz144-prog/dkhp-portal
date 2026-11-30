@@ -88,7 +88,7 @@ function Result({ view }: { view: View }) {
 function Box({ icon: Icon, title, body, tone }: { icon: typeof Search; title: string; body?: string; tone?: "success" | "danger" | "warn" }) {
   const color = tone === "success" ? "text-success" : tone === "danger" ? "text-destructive" : tone === "warn" ? "text-warning" : "text-primary";
   return (
-    <div className="flex items-start gap-3 rounded-xl border bg-surface p-5" data-testid="ket-qua-thanh-toan">
+    <div className="flex items-start gap-3 rounded-2xl border bg-surface p-5" data-testid="ket-qua-thanh-toan">
       <Icon className={`mt-0.5 size-6 shrink-0 ${color}`} aria-hidden="true" />
       <div className="space-y-1">
         <h2 className="text-lg font-semibold">{title}</h2>

@@ -22,14 +22,14 @@ export default async function AdminCurriculaPage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Chương trình đào tạo" description="CTĐT theo ngành và khóa — căn cứ xét kế hoạch học kỳ, tiến độ và học phần tiên quyết." />
+        <PageHeader icon={Route} title="Chương trình đào tạo" description="CTĐT theo ngành và khóa — căn cứ xét kế hoạch học kỳ, tiến độ và học phần tiên quyết." />
         <p className="rounded-lg bg-warning-subtle px-4 py-3 text-sm">
           Danh sách học phần chỉ mang tính <strong>tham khảo</strong> (bản chính thức: tệp PDF của trường) — hiện chỉ xem, chưa chỉnh sửa trên giao diện.
         </p>
         {rows.length === 0 ? (
           <EmptyState icon={Route} title="Chưa có chương trình đào tạo" description="Chương trình đào tạo sẽ hiện ở đây khi được nạp vào hệ thống." />
         ) : (
-          <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+          <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
             <Table>
               <TableHeader>
                 <TableRow>

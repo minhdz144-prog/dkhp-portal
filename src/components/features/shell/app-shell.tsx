@@ -35,13 +35,13 @@ export function AppShell({ role, children }: { role: Role; children: React.React
         Bỏ qua đến nội dung chính
       </a>
       <div className="flex flex-1">
-        <AppSidebar role={role} header={<Logo href={ROLE_HOME[role]} />} />
+        <AppSidebar role={role} header={<Logo href={ROLE_HOME[role]} tone="inverse" />} />
         <div className="flex min-w-0 flex-1 flex-col">
           {/* Ghim header khi chuyển trang (Minh chọn ở checkpoint T7.02): có tên → nằm TRÊN ảnh nội dung cũ (không bị đè khi
               đang cuộn). Đánh đổi: trong ~120 ms đang chuyển trang, bấm vào header không ăn. CSS: globals.css "Ghim khung". */}
           <header
             style={{ viewTransitionName: "app-header" }}
-            className="sticky top-0 z-30 flex h-16 items-center gap-2 border-b bg-background/80 px-4 backdrop-blur-md sm:px-6 print:hidden"
+            className="sticky top-0 z-30 flex h-16 items-center gap-2 border-b border-border bg-background/85 px-4 backdrop-blur-xl sm:px-6 print:hidden"
           >
             <MobileSidebar role={role} />
             <div className="shrink-0 lg:hidden">
@@ -127,10 +127,10 @@ export function PageSkeleton() {
       </div>
       <div className="grid gap-4 sm:grid-cols-3">
         {Array.from({ length: 3 }, (_, i) => (
-          <Skeleton key={i} className="h-28 rounded-xl" />
+          <Skeleton key={i} className="h-28 rounded-2xl" />
         ))}
       </div>
-      <Skeleton className="h-64 w-full rounded-xl" />
+      <Skeleton className="h-64 w-full rounded-2xl" />
     </div>
   );
 }

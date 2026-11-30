@@ -2,6 +2,8 @@ import { ChevronRight, Lock, School } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SeatMeter } from "@/components/features/admin/class-section/seat-meter";
+import { courseColorClass } from "@/lib/course-color";
+import { cn } from "@/lib/utils";
 import { EmptyState } from "@/components/features/common/empty-state";
 import { PageHeader } from "@/components/features/shell/page-header";
 import { Badge } from "@/components/ui/badge";
@@ -18,7 +20,7 @@ export default async function LecturerSectionsPage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Lớp học phần" description={semesterCode ? `Các lớp được phân công trong học kỳ ${semesterCode}.` : "Chưa có học kỳ hiện tại."} />
+        <PageHeader icon={School} title="Lớp học phần" description={semesterCode ? `Các lớp được phân công trong học kỳ ${semesterCode}.` : "Chưa có học kỳ hiện tại."} />
         {items.length === 0 ? (
           <EmptyState icon={School} title="Chưa được phân công lớp" description="Học kỳ này bạn chưa được phân công lớp học phần nào." />
         ) : (
@@ -27,8 +29,10 @@ export default async function LecturerSectionsPage() {
               <li key={s.id}>
                 <Link
                   href={`/giang-vien/lop-hoc-phan/${s.id}`}
-                  className="group flex h-full flex-col gap-3 rounded-xl border bg-surface p-5 shadow-sm transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="group fx-lift relative flex h-full flex-col gap-3 overflow-hidden rounded-2xl border bg-surface p-5 pl-6 shadow-xs hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
+                  {/* v4: dải màu học phần (trang trí) — thẻ vẫn là 1 liên kết DUY NHẤT, không lồng link/nút (red team #8) */}
+                  <span className={cn("absolute inset-y-0 left-0 w-1.5", courseColorClass(s.courseCode))} aria-hidden="true" />
                   <div className="flex items-start gap-2">
                     <div className="min-w-0 flex-1">
                       <p className="font-mono text-sm text-muted-foreground">
@@ -39,12 +43,15 @@ export default async function LecturerSectionsPage() {
                           </Badge>
                         )}
                       </p>
-                      <p className="font-semibold">{s.courseName}</p>
+                      <p className="text-lg leading-snug font-semibold">{s.courseName}</p>
                     </div>
                     <ChevronRight className="size-5 text-muted-foreground transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                   </div>
                   <SeatMeter enrolled={s.enrolledCount} capacity={s.capacity} />
                   <p className="mt-auto flex flex-wrap items-center gap-2 text-xs text-muted-foreground tabular-nums">
+                    <span className="block h-1.5 w-full overflow-hidden rounded-full bg-surface-muted" aria-hidden="true">
+                      <span className="block h-full rounded-full bg-primary" style={{ width: `${s.enrolledCount ? Math.round((s.gradedCount / s.enrolledCount) * 100) : 0}%` }} />
+                    </span>
                     {s.credits} TC · đã có điểm {s.gradedCount}/{s.enrolledCount}
                     {s.locked && (
                       <Badge className="bg-success-subtle text-success">

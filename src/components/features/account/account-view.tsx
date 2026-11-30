@@ -1,3 +1,4 @@
+import { UserRound } from "lucide-react";
 import type { ReactNode } from "react";
 import { PageHeader } from "@/components/features/shell/page-header";
 import { ChangePasswordForm } from "./change-password-form";
@@ -6,9 +7,9 @@ import { ChangePasswordForm } from "./change-password-form";
 export function AccountView({ profile, children }: { profile: { label: string; value: string }[]; children?: ReactNode }) {
   return (
     <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-      <PageHeader title="Tài khoản" description="Thông tin hồ sơ do Phòng Đào tạo quản lý. Cần sửa thông tin, vui lòng liên hệ Phòng Đào tạo." />
+      <PageHeader icon={UserRound} title="Tài khoản" description="Thông tin hồ sơ do Phòng Đào tạo quản lý. Cần sửa thông tin, vui lòng liên hệ Phòng Đào tạo." />
       <div className="grid gap-6 lg:grid-cols-2">
-        <section aria-labelledby="ho-so" className="rounded-xl border bg-surface p-5">
+        <section aria-labelledby="ho-so" className="rounded-2xl border bg-surface p-5">
           <h2 id="ho-so" className="mb-4 text-sm font-semibold">
             Hồ sơ
           </h2>
@@ -21,7 +22,7 @@ export function AccountView({ profile, children }: { profile: { label: string; v
             ))}
           </dl>
         </section>
-        <section aria-labelledby="doi-mat-khau" className="rounded-xl border bg-surface p-5">
+        <section aria-labelledby="doi-mat-khau" className="rounded-2xl border bg-surface p-5">
           <h2 id="doi-mat-khau" className="mb-1 text-sm font-semibold">
             Đổi mật khẩu
           </h2>

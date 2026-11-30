@@ -109,7 +109,7 @@ export function ChatPanel({
       aria-label="Trò chuyện với Trợ lý AI"
       className={cn(
         "flex min-w-0 flex-col gap-3",
-        variant === "page" ? "rounded-xl border bg-card p-3 sm:p-4" : "h-full",
+        variant === "page" ? "rounded-2xl border bg-card p-3 sm:p-4" : "h-full",
       )}
     >
       <div className="flex flex-wrap items-center justify-between gap-2">

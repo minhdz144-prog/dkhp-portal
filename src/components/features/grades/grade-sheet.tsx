@@ -116,7 +116,19 @@ export function GradeSheet({ roster }: { roster: SectionRoster }) {
         )}
       </div>
 
-      <div className="overflow-x-auto rounded-xl border bg-card shadow-sm">
+      {/* v4 (Gđ 15): thanh tiến độ ngoài bảng — row nth(1) của bảng vẫn là SV đầu tiên (E2E + kịch bản quay) */}
+      <div
+        role="progressbar"
+        aria-label="Đã nhập điểm"
+        aria-valuemin={0}
+        aria-valuemax={roster.rows.length}
+        aria-valuenow={completeCount}
+        aria-valuetext={`${completeCount}/${roster.rows.length} sinh viên đủ điểm`}
+        className="h-2 overflow-hidden rounded-full bg-surface-muted"
+      >
+        <div className="h-full rounded-full bg-primary transition-[width] duration-300" style={{ width: `${roster.rows.length ? (completeCount / roster.rows.length) * 100 : 0}%` }} />
+      </div>
+      <div className="overflow-x-auto rounded-2xl border bg-card shadow-xs">
         <Table>
           <TableHeader>
             <TableRow>

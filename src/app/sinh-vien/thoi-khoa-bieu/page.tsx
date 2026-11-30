@@ -1,3 +1,4 @@
+import { CalendarDays } from "lucide-react";
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { EmptyState } from "@/components/features/common/empty-state";
@@ -19,7 +20,7 @@ export default async function StudentTimetablePage() {
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
         <FirstVisitHint screen="thoi-khoa-bieu" />
-        <PageHeader title="Thời khóa biểu" description={data ? data.semester.name : "Lịch học của học kỳ hiện tại."} />
+        <PageHeader icon={CalendarDays} title="Thời khóa biểu" description={data ? data.semester.name : "Lịch học của học kỳ hiện tại."} />
         {data ? (
           <TimetableView
             data={data}

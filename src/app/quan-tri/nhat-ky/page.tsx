@@ -37,7 +37,7 @@ export default async function AuditPage({ searchParams }: PageProps<"/quan-tri/n
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Nhật ký hệ thống" description="Ghi trong cùng transaction với thao tác — không có thao tác thành công nào thiếu nhật ký. Chỉ ghi thêm, không sửa/xóa." />
+        <PageHeader icon={ScrollText} title="Nhật ký hệ thống" description="Ghi trong cùng transaction với thao tác — không có thao tác thành công nào thiếu nhật ký. Chỉ ghi thêm, không sửa/xóa." />
         <nav aria-label="Lọc nhật ký">
           <ul className="flex flex-wrap gap-2">
             {GROUPS.map((g) => (
@@ -60,7 +60,7 @@ export default async function AuditPage({ searchParams }: PageProps<"/quan-tri/n
           <EmptyState icon={ScrollText} title="Chưa có nhật ký" description="Nhật ký xuất hiện khi có thao tác đăng ký, nhập điểm hoặc quản trị." />
         ) : (
           <div className="space-y-4">
-            <div className="overflow-x-auto rounded-xl border bg-card shadow-sm">
+            <div className="overflow-x-auto rounded-2xl border bg-card shadow-xs">
               <Table>
                 <TableHeader>
                   <TableRow>

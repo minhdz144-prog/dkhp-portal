@@ -1,3 +1,4 @@
+import { Receipt } from "lucide-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/features/shell/page-header";
@@ -23,11 +24,11 @@ export default async function FakeGatewayPage({ searchParams }: PageProps<"/sinh
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-2xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Cổng thanh toán giả lập" description="Chỉ dùng khi kiểm thử — không có ngân hàng, không có thẻ." />
+        <PageHeader icon={Receipt} title="Cổng thanh toán giả lập" description="Chỉ dùng khi kiểm thử — không có ngân hàng, không có thẻ." />
         <p role="note" className="rounded-lg border border-warning/40 bg-warning-subtle px-3 py-2 text-sm text-warning">
           {FAKE_BANNER}
         </p>
-        <dl className="grid gap-2 rounded-xl border bg-surface p-4 text-sm sm:grid-cols-[auto_1fr]">
+        <dl className="grid gap-2 rounded-2xl border bg-surface p-4 text-sm sm:grid-cols-[auto_1fr]">
           <dt className="text-muted-foreground">Mã giao dịch</dt>
           <dd className="font-mono">{order.txnRef}</dd>
           <dt className="text-muted-foreground">Số tiền</dt>

@@ -23,7 +23,7 @@ export function CookieSettingsButton({
         type="button"
         onClick={(e) => openCookieSettings(e.currentTarget)}
         className={cn(
-          "rounded-sm underline-offset-2 hover:text-primary hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+          "rounded-sm underline-offset-2 hover:text-foreground hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
           className,
         )}
       >

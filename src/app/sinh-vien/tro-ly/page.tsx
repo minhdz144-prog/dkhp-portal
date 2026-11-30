@@ -1,3 +1,4 @@
+import { Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ChatPanel } from "@/components/features/assistant/chat-panel";
@@ -20,7 +21,7 @@ export default async function AssistantPage({ searchParams }: { searchParams: Se
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader
+        <PageHeader icon={Sparkles}
           title="Trợ lý AI"
           description="Hỏi về tín chỉ còn thiếu, lịch học, đợt đăng ký hay vì sao chưa đăng ký được một lớp. Trợ lý chỉ xem dữ liệu của bạn, không đăng ký hay hủy thay bạn."
         />

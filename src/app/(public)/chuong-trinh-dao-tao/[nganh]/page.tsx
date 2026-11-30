@@ -87,7 +87,7 @@ async function Tree({ params }: { params: PageProps<"/chuong-trinh-dao-tao/[ngan
         {c.semesters.map((s) => (
           <li key={s.index} className="relative">
             <span className="absolute top-3 -left-[33px] flex size-4 rounded-full border-2 border-primary bg-background" aria-hidden="true" />
-            <section className="rounded-xl border bg-surface" aria-labelledby={`hk-${s.index}`}>
+            <section className="rounded-2xl border bg-surface" aria-labelledby={`hk-${s.index}`}>
               <h3 id={`hk-${s.index}`} className="border-b px-4 py-3 text-sm font-semibold">
                 Học kỳ {s.index} <span className="font-normal text-muted-foreground tabular-nums">· {s.credits} tín chỉ</span>
               </h3>

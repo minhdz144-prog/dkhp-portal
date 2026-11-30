@@ -34,7 +34,7 @@ export default function RegulationsPage() {
             <h2 id={`${anchor(g)}-h`} className="text-base font-semibold">
               {g}
             </h2>
-            <ul className="divide-y rounded-xl border bg-surface">
+            <ul className="divide-y rounded-2xl border bg-surface">
               {regulations
                 .filter((r) => r.group === g)
                 .map((r) => (

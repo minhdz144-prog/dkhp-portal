@@ -46,7 +46,7 @@ export function WeekTimetable({
   return (
     <div>
       {/* ---------- Lưới tuần (≥ md) ---------- */}
-      <div className="hidden overflow-x-auto rounded-xl border bg-surface md:block print:block print:overflow-visible">
+      <div className="hidden overflow-x-auto rounded-2xl border bg-surface shadow-xs md:block print:block print:overflow-visible print:shadow-none">
         <div
           className={cn(
             "grid min-w-[640px]",
@@ -120,7 +120,8 @@ export function WeekTimetable({
                 role="cell"
                 data-highlight={item.highlight || undefined}
                 className={cn(
-                  "z-10 m-0.5 flex flex-col overflow-hidden rounded-lg leading-tight text-foreground shadow-sm",
+                  // v4: khối bo tròn hơn + bóng mềm + viền sáng mảnh (trang trí); màu = màu học phần
+                  "z-10 m-0.5 flex flex-col overflow-hidden rounded-xl leading-tight text-foreground shadow-xs ring-1 ring-foreground/5",
                   "px-2 py-1 text-xs",
                   compact && "xl:px-1.5 xl:py-0.5 xl:text-[11px]",
                   courseColorClass(item.courseCode),
@@ -146,12 +147,12 @@ export function WeekTimetable({
 
       {/* ---------- Danh sách theo ngày (< md) ---------- */}
       <div className="space-y-3 md:hidden print:hidden">
-        {items.length === 0 && <p className="rounded-xl border border-dashed p-6 text-center text-sm text-muted-foreground">{emptyText}</p>}
+        {items.length === 0 && <p className="rounded-2xl border border-dashed p-6 text-center text-sm text-muted-foreground">{emptyText}</p>}
         {days
           .filter((d) => items.some((i) => i.dayOfWeek === d))
           .sort((a, b) => Number(b === today) - Number(a === today) || a - b)
           .map((d) => (
-            <section key={d} aria-label={dayLabel(d)} className={cn("rounded-xl border bg-surface", d === today && "border-primary")}>
+            <section key={d} aria-label={dayLabel(d)} className={cn("overflow-hidden rounded-2xl border bg-surface shadow-xs", d === today && "border-primary")}>
               <h3 className={cn("border-b px-4 py-2 text-sm font-semibold", d === today && "bg-primary-subtle text-primary")}>
                 {dayLabel(d)}
                 {d === today && <span className="ml-2 rounded-full bg-primary px-2 py-0.5 text-xs font-medium text-primary-foreground">Hôm nay</span>}

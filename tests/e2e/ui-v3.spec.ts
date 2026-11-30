@@ -66,6 +66,8 @@ test.describe("khung — sinh viên", () => {
     await page.goBack();
     await expect(page).toHaveURL(/\/sinh-vien\/dang-ky-hoc-phan$/);
     await expect(page.getByText("(đang chọn +3)")).toBeVisible();
+    // v4 (Gđ 15, red team #9): <Activity> hiện lại trang cũ = chạy lại animation CSS → .stagger CHỈ ở trang tổng quan
+    expect(await runningFx(page, "^v4-"), "Back chạy lại hiệu ứng hiện lần lượt").toEqual([]);
     await page.goForward();
     await expect(page).toHaveURL(/\/sinh-vien\/thoi-khoa-bieu$/);
     await expect(page.getByRole("heading", { level: 1, name: "Thời khóa biểu" })).toBeVisible();
@@ -310,11 +312,16 @@ test.describe("đăng ký học phần v3 (1440×900)", () => {
 test.describe("tổng quan sinh viên v3", () => {
   test.use({ storageState: AUTH.student });
 
-  test("ô bento: lịch đăng ký của trường (việc gấp) · hôm nay · học kỳ này · lộ trình; không còn 'Lối tắt'", async ({ page }) => {
+  test("ô bento: lịch đăng ký của trường (việc gấp) · hôm nay · học phí · lộ trình; không còn 'Lối tắt'", async ({ page }) => {
     await page.goto("/sinh-vien");
     const main = page.getByRole("main");
-    for (const name of [/Lịch đăng ký của trường/, /Hôm nay/, /Học kỳ này/, /Lộ trình của bạn/]) {
+    for (const name of [/Lịch đăng ký của trường/, /Hôm nay/, /Học phí/, /Lộ trình của bạn/]) {
       await expect(main.getByRole("heading", { name })).toBeVisible();
+    }
+    // v4 (30/11): "Học kỳ này" + tín chỉ tích lũy + học phí thành 3 ô số liệu trong dải chào (h1 duy nhất)
+    const hero = main.getByRole("region", { name: /Xin chào/ });
+    for (const label of ["Tín chỉ tích lũy", "Học kỳ này", "Học phí"]) {
+      await expect(hero.getByRole("term").filter({ hasText: label })).toBeVisible();
     }
     // đợt seed mở đến 31/12/2026, áp dụng mọi khóa → có nút PHỤ dẫn sang trang đăng ký (trang đó mới nói chính xác được đăng ký hay không)
     await expect(main.getByRole("link", { name: "Mở trang đăng ký" })).toBeVisible();
@@ -381,5 +388,121 @@ test.describe("đăng nhập khi trình duyệt TẮT JavaScript", () => {
     await page.getByLabel("Mật khẩu", { exact: true }).fill("sai-mat-khau");
     await page.getByRole("button", { name: "Đăng nhập", exact: true }).click();
     await expect(page.getByRole("alert").filter({ hasText: /chưa đúng|tạm khóa|quá nhiều lần/ })).toBeVisible();
+  });
+});
+
+// ─────────────────── V4 CHUNG (Gđ 15, T15.01 — red team #2 · #4 · #9) ───────────────────
+
+/** Tên các animation CSS họ `fx-*`/`v4-*` đang chạy (kể cả đang chờ độ trễ — playState "running"). Bỏ qua skeleton/toast. */
+async function runningFx(page: Page, family = "^(fx-|v4-)") {
+  return page.evaluate(
+    (src) =>
+      document
+        .getAnimations()
+        .filter((a) => a.playState === "running" && new RegExp(src).test((a as CSSAnimation).animationName ?? ""))
+        .map((a) => (a as CSSAnimation).animationName),
+    family,
+  );
+}
+
+/** Tỉ lệ tương phản WCAG giữa 2 màu `rgb(…)` đã tính (trình duyệt trả). */
+function rgbContrast(a: string, b: string) {
+  const lum = (c: string) => {
+    const [r, g, bl] = (c.match(/[\d.]+/g) ?? []).slice(0, 3).map((v) => {
+      const s = Number(v) / 255;
+      return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+  };
+  const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+/** Màu chỉ báo focus đang VẼ của phần tử đang focus: outline (nếu có) + các màu đặc trong box-shadow (vòng `ring-*`). */
+async function focusIndicatorColors(page: Page) {
+  return page.evaluate(() => {
+    const el = document.activeElement as HTMLElement;
+    const cs = getComputedStyle(el);
+    const colors: string[] = [];
+    if (cs.outlineStyle !== "none" && parseFloat(cs.outlineWidth) > 0) colors.push(cs.outlineColor);
+    for (const c of cs.boxShadow.match(/rgba?\([^)]+\)/g) ?? []) {
+      const alpha = Number(c.match(/rgba\([^,]+,[^,]+,[^,]+,\s*([\d.]+)/)?.[1] ?? 1);
+      if (alpha >= 0.9) colors.push(c);
+    }
+    return colors;
+  });
+}
+
+test.describe("v4 chung — dải chào, vùng tối, hiệu ứng hữu hạn", () => {
+  test.use({ storageState: AUTH.student });
+
+  test("tổng quan SV: đúng 1 <h1>, nằm trong vùng dải chào", async ({ page }) => {
+    await page.goto("/sinh-vien");
+    const hero = page.getByRole("main").getByRole("region", { name: /Xin chào/ });
+    await expect(hero.getByRole("heading", { level: 1 })).toHaveCount(1);
+    await expect(page.locator("h1")).toHaveCount(1);
+  });
+
+  test("sidebar tối (1440px): vòng focus của mục menu ≥ 3:1 so với nền sidebar", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/sinh-vien");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Xin chào");
+    const nav = page.getByRole("navigation", { name: "Menu khu vực" });
+    // mục KHÔNG đang xem: mục đang xem có quầng sáng teal (box-shadow) — đo nhầm nó thành vòng focus (đột biến bỏ vòng focus từng lọt)
+    const onPlainItem = () => nav.evaluate((n) => n.contains(document.activeElement) && !document.activeElement?.hasAttribute("aria-current"));
+    for (let i = 0; i < 14 && !(await onPlainItem()); i++) await page.keyboard.press("Tab");
+    expect(await onPlainItem(), "Tab không tới được mục menu sidebar (không phải mục đang xem)").toBe(true);
+    const bg = await page.locator("aside").first().evaluate((el) => getComputedStyle(el).backgroundColor);
+    const colors = await focusIndicatorColors(page);
+    expect(colors.length, "mục menu đang focus không có chỉ báo focus").toBeGreaterThan(0);
+    expect(Math.max(...colors.map((c) => rgbContrast(c, bg))), `focus ${colors.join(" | ")} trên ${bg}`).toBeGreaterThanOrEqual(3);
+  });
+
+  test("Sheet menu điện thoại (nền tối): tiêu đề, mô tả, nút Đóng, vòng focus đọc được", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 800 });
+    await page.goto("/sinh-vien");
+    const open = page.getByRole("button", { name: "Mở menu" });
+    await waitForHydration(open);
+    await open.click();
+    const sheet = page.getByRole("dialog");
+    await expect(sheet.getByRole("navigation", { name: "Menu khu vực (di động)" })).toBeVisible();
+    const bg = await sheet.evaluate((el) => getComputedStyle(el).backgroundColor);
+    const color = (loc: ReturnType<typeof sheet.getByText>) => loc.evaluate((el) => getComputedStyle(el).color);
+    for (const [what, loc] of [
+      ["tiêu đề", sheet.getByText("Ntt.site", { exact: true })],
+      ["mô tả", sheet.getByText("Khu vực Sinh viên")],
+      ["mục menu", sheet.getByRole("link", { name: "Thời khóa biểu" })],
+    ] as const) {
+      expect(rgbContrast(await color(loc), bg), `${what} trên nền Sheet ${bg}`).toBeGreaterThanOrEqual(4.5);
+    }
+    const close = sheet.getByRole("button", { name: "Đóng" });
+    expect(rgbContrast(await close.evaluate((el) => getComputedStyle(el).color), bg), "biểu tượng nút Đóng").toBeGreaterThanOrEqual(3);
+    await close.focus();
+    await page.keyboard.press("Shift+Tab"); // về mục menu cuối bằng BÀN PHÍM → :focus-visible
+    expect(await sheet.getByRole("navigation").evaluate((n) => n.contains(document.activeElement)), "Shift+Tab phải về mục menu").toBe(true);
+    const colors = await focusIndicatorColors(page);
+    expect(colors.length).toBeGreaterThan(0);
+    expect(Math.max(...colors.map((c) => rgbContrast(c, bg))), `focus ${colors.join(" | ")} trên ${bg}`).toBeGreaterThanOrEqual(3);
+  });
+
+  test("giảm chuyển động: không độ trễ, không hiệu ứng fx/v4 nào chạy, khối .stagger hiện đủ ngay", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/sinh-vien");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Xin chào");
+    const blocks = page.locator(".stagger > *");
+    expect(await blocks.count()).toBeGreaterThan(1);
+    for (const delay of await blocks.evaluateAll((els) => els.map((el) => getComputedStyle(el).animationDelay))) {
+      expect(delay, "animation-delay khi giảm chuyển động").toBe("0s");
+    }
+    await page.waitForTimeout(300);
+    expect(await runningFx(page)).toEqual([]);
+    for (const o of await blocks.evaluateAll((els) => els.map((el) => getComputedStyle(el).opacity))) expect(o).toBe("1");
+    await expect(page.locator(".fx-ping").filter({ visible: true })).toHaveCount(0);
+  });
+
+  test("không giảm chuyển động: mọi hiệu ứng fx/v4 TỰ DỪNG (hữu hạn ≤ 5 s — WCAG 2.2.2)", async ({ page }) => {
+    await page.goto("/sinh-vien");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Xin chào");
+    await expect.poll(() => runningFx(page), { timeout: 9_000, intervals: [500] }).toEqual([]);
   });
 });

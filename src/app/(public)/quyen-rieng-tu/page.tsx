@@ -155,7 +155,7 @@ export default function PrivacyPage() {
             bật vì thiếu chúng cổng không hoạt động; <strong className="font-medium text-foreground">Ghi nhớ tùy chọn</strong>{" "}
             chỉ được ghi khi bạn cho phép.
           </p>
-          <div className="overflow-x-auto rounded-xl border bg-surface">
+          <div className="overflow-x-auto rounded-2xl border bg-surface">
             <Table aria-labelledby="tren-trinh-duyet">
               <TableHeader>
                 <TableRow>
@@ -195,7 +195,7 @@ export default function PrivacyPage() {
           </p>
           <dl className="grid gap-3 sm:grid-cols-2">
             {SERVER_DATA.map((d) => (
-              <div key={d.title} className="rounded-xl border bg-surface p-4">
+              <div key={d.title} className="rounded-2xl border bg-surface p-4">
                 <dt className="font-medium">{d.title}</dt>
                 <dd className="mt-1 text-sm text-muted-foreground">{d.text}</dd>
               </div>

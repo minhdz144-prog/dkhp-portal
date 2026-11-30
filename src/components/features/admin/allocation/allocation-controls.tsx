@@ -104,7 +104,7 @@ export function FreezePanel({
     });
 
   return (
-    <section aria-labelledby="chot-danh-sach" className="space-y-3 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="chot-danh-sach" className="space-y-3 rounded-2xl border bg-surface p-4">
       <h2 id="chot-danh-sach" className="text-base font-semibold">
         Chốt danh sách
       </h2>
@@ -213,7 +213,7 @@ export function RunPanel({ periodId, run, serverNow }: { periodId: string; run: 
   const writing = run.status === "computed" || run.status === "applying";
 
   return (
-    <section aria-labelledby="phan-bo" className="space-y-3 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="phan-bo" className="space-y-3 rounded-2xl border bg-surface p-4">
       <h2 id="phan-bo" className="text-base font-semibold">
         {run.status === "frozen" || run.status === "computing" ? "Phân bổ chính thức" : "Ghi kết quả"}
       </h2>
@@ -350,7 +350,7 @@ export function DryRunPanel({ periodId }: { periodId: string }) {
     .sort((a, b) => b.missingAvg - a.missingAvg || a.code.localeCompare(b.code));
 
   return (
-    <section aria-labelledby="chay-thu" className="space-y-3 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="chay-thu" className="space-y-3 rounded-2xl border bg-surface p-4">
       <h2 id="chay-thu" className="flex items-center gap-2 text-base font-semibold">
         <FlaskConical className="size-5 text-primary" aria-hidden="true" /> Chạy thử
       </h2>
@@ -443,7 +443,7 @@ export function AuditCheck({ runId }: { runId: string }) {
       setReport(res.data);
     });
   return (
-    <section aria-labelledby="kiem-toan" className="space-y-3 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="kiem-toan" className="space-y-3 rounded-2xl border bg-surface p-4">
       <h2 id="kiem-toan" className="flex items-center gap-2 text-base font-semibold">
         <ShieldCheck className="size-5 text-primary" aria-hidden="true" /> Kiểm toán
       </h2>

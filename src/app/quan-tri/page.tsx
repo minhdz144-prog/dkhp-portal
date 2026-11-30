@@ -1,8 +1,9 @@
-import { AlertTriangle, ArrowRight, CalendarRange } from "lucide-react";
+import { AlertTriangle, Armchair, ArrowRight, CalendarRange, ClipboardList, GraduationCap, Hourglass, LayoutDashboard, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SeatMeter } from "@/components/features/admin/class-section/seat-meter";
 import { EmptyState } from "@/components/features/common/empty-state";
+import { AreaHero } from "@/components/features/shell/area-hero";
 import { bentoCell } from "@/components/features/shell/area-overview";
 import { PageHeader } from "@/components/features/shell/page-header";
 import { PageTransition } from "@/components/features/shell/page-transition";
@@ -22,8 +23,12 @@ type Severity = "high" | "medium" | "low";
 const SEVERITY_DOT: Record<Severity, string> = { high: "bg-destructive", medium: "bg-warning", low: "bg-info" };
 const SEVERITY_LABEL: Record<Severity, string> = { high: "Gấp", medium: "Nên xem", low: "Theo dõi" };
 
+/** Màu cột biểu đồ theo khóa — màu tuyến (đồ họa ≥ 3:1 trên nền, design-tokens.test); số liệu vẫn ghi bằng CHỮ bên phải. */
+const COHORT_BAR = ["bg-line-1", "bg-line-4", "bg-line-3", "bg-line-2"] as const;
+
 /**
- * BẢNG ĐIỀU KHIỂN PHÒNG ĐÀO TẠO (T3.04; v3 T7.05: bento KPI + "cần chú ý" có mức độ).
+ * BẢNG ĐIỀU KHIỂN PHÒNG ĐÀO TẠO (T3.04; v3 T7.05: bento KPI + "cần chú ý" có mức độ; v4 Gđ 15: dải chào `AreaHero`
+ * KHÔNG số liệu — chỉ dòng học kỳ + lời chào; KPI có chip biểu tượng; biểu đồ khóa màu tuyến).
  * Số liệu chính là Ô SỐ (không vẽ biểu đồ cho 1 con số); "đăng ký theo khóa" là 1 chuỗi → cột ngang 1 màu
  * có nhãn số + bảng; trạng thái đầy/dưới ngưỡng luôn kèm CHỮ (mức độ, sĩ số), không chỉ màu.
  * Không có nút chính: trang theo dõi, hành động nằm ở menu/liên kết từng mục.
@@ -40,7 +45,7 @@ export default async function AdminHome() {
     return (
       <PageTransition>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader title={`Xin chào, ${user.name}`} />
+          <PageHeader icon={LayoutDashboard} title={`Xin chào, ${user.name}`} />
           <EmptyState
             icon={CalendarRange}
             title="Chưa có học kỳ hiện tại"
@@ -89,26 +94,31 @@ export default async function AdminHome() {
 
   return (
     <PageTransition>
-      <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <header className="space-y-1">
-          <p className="text-sm text-muted-foreground">Phòng Đào tạo · {d.semester.name}</p>
-          <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Bảng điều khiển</h1>
-          {/* Câu "Thiết lập học kỳ, mở lớp học phần…" là dấu hiệu nhận dạng NỘI DUNG trang của db:check-guard — đừng xóa */}
-          <p className="text-sm text-muted-foreground">Xin chào, {user.name}. Thiết lập học kỳ, mở lớp học phần và đợt đăng ký; theo dõi đăng ký học phần của học kỳ hiện tại.</p>
-        </header>
+      <div className="stagger mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
+        {/* v4: dải chào KHÔNG có ô số liệu (KPI nằm ngay dưới — không lặp nhãn: ui-v3.spec khoanh nhãn trong <dl>, strict mode).
+            Câu "Thiết lập học kỳ, mở lớp học phần…" là dấu hiệu nhận dạng NỘI DUNG trang của db:check-guard — đừng xóa;
+            "Xin chào" là chữ auth.setup chờ sau khi đăng nhập (mọi vai trò). */}
+        <AreaHero
+          kicker={<>Bảng điều khiển · Phòng Đào tạo · {d.semester.name}</>}
+          title={`Xin chào, ${user.name}`}
+          intro="Thiết lập học kỳ, mở lớp học phần và đợt đăng ký; theo dõi đăng ký học phần của học kỳ hiện tại."
+        />
 
         {/* Hàng KPI — 4 ô bento */}
         <dl className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          <Kpi label="Lượt đăng ký" value={s.enrollments.toLocaleString("vi-VN")} hint={`${s.registeredStudents}/${s.activeStudents} SV đã đăng ký (${pct(s.registeredStudents, s.activeStudents)}%)`} />
-          <Kpi label="Lấp đầy chỗ" value={`${fill}%`} hint={`${s.seatsUsed.toLocaleString("vi-VN")}/${s.seatsTotal.toLocaleString("vi-VN")} chỗ · ${s.openClasses} lớp mở`} progress={fill} />
-          <Kpi label="TB tín chỉ / SV" value={s.avgCredits.toLocaleString("vi-VN")} hint={`Giới hạn ${d.semester.minCredits}–${d.semester.maxCredits} TC`} />
-          <Kpi label="Danh sách chờ" value={String(s.waiting)} hint="SV chờ lớp đã đầy" />
+          <Kpi icon={ClipboardList} tone="bg-primary-subtle text-primary" label="Lượt đăng ký" value={s.enrollments.toLocaleString("vi-VN")} hint={`${s.registeredStudents}/${s.activeStudents} SV đã đăng ký (${pct(s.registeredStudents, s.activeStudents)}%)`} />
+          <Kpi icon={Armchair} tone="bg-info-subtle text-info" label="Lấp đầy chỗ" value={`${fill}%`} hint={`${s.seatsUsed.toLocaleString("vi-VN")}/${s.seatsTotal.toLocaleString("vi-VN")} chỗ · ${s.openClasses} lớp mở`} progress={fill} />
+          <Kpi icon={GraduationCap} tone="bg-success-subtle text-success" label="TB tín chỉ / SV" value={s.avgCredits.toLocaleString("vi-VN")} hint={`Giới hạn ${d.semester.minCredits}–${d.semester.maxCredits} TC`} />
+          <Kpi icon={Hourglass} tone="bg-coral-subtle text-coral-text" label="Danh sách chờ" value={String(s.waiting)} hint="SV chờ lớp đã đầy" />
         </dl>
 
         {attention.length > 0 && (
-          <section aria-labelledby="chu-y" className={cn(bentoCell, "border-l-4 border-l-warning")}>
-            <h2 id="chu-y" className="mb-3 flex items-center gap-2 text-sm font-semibold">
-              <AlertTriangle className="size-4 text-warning" aria-hidden="true" /> Cần chú ý
+          <section aria-labelledby="chu-y" className={cn(bentoCell, "border-l-4 border-l-warning bg-gradient-to-r from-warning-subtle to-surface to-60%")}>
+            <h2 id="chu-y" className="mb-3 flex items-center gap-2 text-base font-semibold">
+              <span className="grid size-8 place-items-center rounded-xl bg-warning-subtle text-warning" aria-hidden="true">
+                <AlertTriangle className="size-4" />
+              </span>
+              Cần chú ý
             </h2>
             <ul className="grid gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
               {attention.map((a) => (
@@ -154,13 +164,13 @@ export default async function AdminHome() {
                   </tr>
                 </thead>
                 <tbody>
-                  {d.byCohort.map((b) => (
+                  {d.byCohort.map((b, i) => (
                     <tr key={b.cohort} className="grid grid-cols-[5.5rem_1fr_auto] items-center gap-3 py-1.5" title={`Khóa ${b.cohort}: ${b.enrollments} lượt, ${b.students} sinh viên`}>
                       <th scope="row" className="text-left font-medium whitespace-nowrap tabular-nums">
                         Khóa {b.cohort}
                       </th>
                       <td>
-                        <span className="block h-4 rounded-full bg-primary" style={{ width: `${(b.enrollments / maxCohort) * 100}%` }} aria-hidden="true" />
+                        <span className={cn("block h-4 rounded-full", COHORT_BAR[i % COHORT_BAR.length])} style={{ width: `${(b.enrollments / maxCohort) * 100}%` }} aria-hidden="true" />
                       </td>
                       <td className="text-right whitespace-nowrap tabular-nums">
                         <span className="font-semibold">{b.enrollments}</span> <span className="text-muted-foreground">· {b.students} SV</span>
@@ -215,11 +225,16 @@ export default async function AdminHome() {
   );
 }
 
-/** Ô KPI: nhãn nhỏ · số lớn · ghi chú (· thanh tiến độ nếu là tỉ lệ). */
-function Kpi({ label, value, hint, progress }: { label: string; value: string; hint?: string; progress?: number }) {
+/** Ô KPI: nhãn nhỏ + chip biểu tượng (trang trí, aria-hidden) · số lớn · ghi chú (· thanh tiến độ nếu là tỉ lệ). */
+function Kpi({ icon: Icon, tone, label, value, hint, progress }: { icon: LucideIcon; tone: string; label: string; value: string; hint?: string; progress?: number }) {
   return (
     <div className={cn(bentoCell, "space-y-1 p-4 sm:p-5")}>
-      <dt className="text-sm text-muted-foreground">{label}</dt>
+      <dt className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
+        <span>{label}</span>
+        <span className={cn("grid size-9 shrink-0 place-items-center rounded-xl", tone)}>
+          <Icon className="size-[18px]" strokeWidth={1.75} aria-hidden="true" />
+        </span>
+      </dt>
       <dd className="text-3xl leading-tight font-semibold tabular-nums">{value}</dd>
       {progress !== undefined && (
         <dd aria-hidden="true" className="h-1.5 overflow-hidden rounded-full bg-surface-muted">

@@ -21,3 +21,11 @@ export function nextSession<T extends SessionSlot>(
   const following = earliest(items.filter((i) => inWeek(i.weeks, currentWeek === null ? null : currentWeek + 1)));
   return following ? { item: following, nextWeek: true } : null;
 }
+
+/**
+ * Các buổi của HÔM NAY trong tuần học hiện tại (ngoài học kỳ: mọi buổi đúng thứ), sắp theo tiết — ô "Hôm nay" và số liệu
+ * "Hôm nay" ở dải chào Tổng quan GV (v4, Gđ 15) dùng CHUNG hàm này nên 2 nơi luôn khớp.
+ */
+export function todaySessions<T extends SessionSlot>(items: readonly T[], today: number, currentWeek: number | null): T[] {
+  return items.filter((i) => i.dayOfWeek === today && inWeek(i.weeks, currentWeek)).sort((a, b) => a.startPeriod - b.startPeriod);
+}

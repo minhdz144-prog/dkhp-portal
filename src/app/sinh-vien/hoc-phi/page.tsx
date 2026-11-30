@@ -30,7 +30,7 @@ export default async function MyTuitionPage({ searchParams }: PageProps<"/sinh-v
     return (
       <PageTransition>
         <div className={WRAP}>
-          <PageHeader title="Học phí" />
+          <PageHeader icon={Receipt} title="Học phí" />
           <EmptyState
             icon={CalendarSearch}
             title="Không tìm thấy học kỳ"
@@ -50,7 +50,7 @@ export default async function MyTuitionPage({ searchParams }: PageProps<"/sinh-v
   return (
     <PageTransition>
       <div className={WRAP}>
-        <PageHeader
+        <PageHeader icon={Receipt}
           title="Học phí"
           description="Phiếu báo học phí tạm tính theo các lớp bạn đang đăng ký."
           actions={showStatement ? <PrintButton /> : undefined}

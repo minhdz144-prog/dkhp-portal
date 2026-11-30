@@ -1,4 +1,4 @@
-import { CalendarPlus, SearchX } from "lucide-react";
+import { CalendarPlus, CalendarRange, SearchX } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ConfirmDeleteButton } from "@/components/features/admin/confirm-delete-button";
@@ -30,7 +30,7 @@ export default async function SemestersPage({ searchParams }: PageProps<"/quan-t
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader
+        <PageHeader icon={CalendarRange}
           title="Học kỳ"
           description="Thời gian học kỳ, giới hạn tín chỉ mỗi sinh viên (luật 4) và học kỳ hiện tại."
           actions={<SemesterFormDialog />}
@@ -50,7 +50,7 @@ export default async function SemestersPage({ searchParams }: PageProps<"/quan-t
           )
         ) : (
           <div className="space-y-4">
-            <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+            <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
               <Table>
                 <TableHeader>
                   <TableRow>

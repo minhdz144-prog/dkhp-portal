@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { nextSession } from "@/lib/next-session";
+import { nextSession, todaySessions } from "@/lib/next-session";
 
 /** Thứ: 2…7, Chủ nhật = 8 (như `dayLabel`). Mỗi buổi có danh sách tuần học của lớp. */
 const slot = (code: string, dayOfWeek: number, startPeriod: number, weeks: number[] = range(1, 15)) => ({ code, dayOfWeek, startPeriod, weeks });
@@ -48,5 +48,21 @@ describe("nextSession — buổi học/dạy kế tiếp sau hôm nay (ô 'Hôm 
     const items = [slot("B", 6, 1), slot("A", 2, 1)];
     nextSession(items, 8, 5);
     expect(items.map((i) => i.code)).toEqual(["B", "A"]);
+  });
+});
+
+describe("todaySessions — buổi của hôm nay (ô Hôm nay + số liệu dải chào GV, Gđ 15)", () => {
+  it("đúng thứ + đúng tuần học hiện tại, sắp theo tiết", () => {
+    const items = [slot("A", 3, 7), slot("B", 3, 1), slot("C", 4, 1), slot("D", 3, 4, [9, 10])];
+    expect(todaySessions(items, 3, 5).map((i) => i.code)).toEqual(["B", "A"]);
+  });
+  it("ngoài học kỳ (tuần = null) → mọi buổi đúng thứ (lịch tuần mẫu, như ô Hôm nay cũ)", () => {
+    const items = [slot("A", 3, 7), slot("D", 3, 4, [9, 10]), slot("C", 4, 1)];
+    expect(todaySessions(items, 3, null).map((i) => i.code)).toEqual(["D", "A"]);
+  });
+  it("không sửa mảng đầu vào", () => {
+    const items = [slot("A", 3, 7), slot("B", 3, 1)];
+    todaySessions(items, 3, 5);
+    expect(items.map((i) => i.code)).toEqual(["A", "B"]);
   });
 });

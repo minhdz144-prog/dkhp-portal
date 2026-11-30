@@ -56,7 +56,7 @@ export function CookieBanner() {
       aria-labelledby={titleId}
       data-cookie-banner=""
       style={{ viewTransitionName: "cookie-banner" }}
-      className="fixed inset-x-3 bottom-[calc(var(--consent-offset,0px)_+_0.75rem)] z-40 mx-auto max-w-3xl rounded-xl border bg-surface p-4 text-sm shadow-lg motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-2 sm:p-5 md:bottom-4 print:hidden"
+      className="fixed inset-x-3 bottom-[calc(var(--consent-offset,0px)_+_0.75rem)] z-40 mx-auto max-w-3xl rounded-2xl border bg-surface p-4 text-sm shadow-lg motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-2 sm:p-5 md:bottom-4 print:hidden"
     >
       <h2 id={titleId} className="text-base font-semibold">
         Ntt.site dùng cookie

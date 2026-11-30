@@ -143,7 +143,7 @@ export function PreferenceBuilder({
         </noscript>
 
         {state.courses.length === 0 ? (
-          <p className="rounded-xl border border-dashed bg-card p-6 text-center text-sm text-muted-foreground">
+          <p className="rounded-2xl border border-dashed bg-card p-6 text-center text-sm text-muted-foreground">
             Chưa có học phần nào. Bấm “Thêm” ở danh sách học phần mở — học phần thêm trước được ƯU TIÊN trước.
           </p>
         ) : (
@@ -155,7 +155,7 @@ export function PreferenceBuilder({
               const first = i === 0;
               const last = i === state.courses.length - 1;
               return (
-                <li key={w.courseId} className="rounded-xl border bg-surface p-3">
+                <li key={w.courseId} className="rounded-2xl border bg-surface p-3">
                   <div className="flex items-start gap-2">
                     <span className="mt-2 flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-subtle text-sm font-semibold text-primary">
                       {i + 1}
@@ -237,7 +237,7 @@ export function PreferenceBuilder({
           </ol>
         )}
 
-        <div className="rounded-xl border bg-surface p-4">
+        <div className="rounded-2xl border bg-surface p-4">
           <PreferenceToggles legend="Sở thích lịch học" value={state.prefs} onChange={(patch) => dispatch({ type: "setPrefs", prefs: patch })} />
         </div>
 
@@ -246,7 +246,7 @@ export function PreferenceBuilder({
           {enrolledCredits ? `, bạn đã có ${enrolledCredits} tín chỉ đăng ký` : ""}. Vượt mức thì học phần ưu tiên THẤP sẽ không được nhận.
         </p>
 
-        <div className="space-y-3 rounded-xl border bg-surface p-4">
+        <div className="space-y-3 rounded-2xl border bg-surface p-4">
           <p className="text-sm">
             Đóng nhận nguyện vọng sau <span className="font-semibold tabular-nums">{formatRemaining(remaining)}</span>
           </p>
@@ -275,7 +275,7 @@ export function PreferenceBuilder({
         {current && <ReceiptPanel periodId={period.id} periodName={period.name} wish={current} />}
 
         {preview && (
-          <section aria-labelledby="xem-truoc" className="space-y-3 rounded-xl border bg-surface p-4">
+          <section aria-labelledby="xem-truoc" className="space-y-3 rounded-2xl border bg-surface p-4">
             <h3 id="xem-truoc" className="text-sm font-semibold">
               Nếu bạn bốc thăm lượt đầu
             </h3>
@@ -331,7 +331,7 @@ export function PreferenceBuilder({
           </label>
         </div>
         {visible.length === 0 ? (
-          <p className="rounded-xl border border-dashed p-6 text-center text-sm text-muted-foreground">Không có học phần phù hợp.</p>
+          <p className="rounded-2xl border border-dashed p-6 text-center text-sm text-muted-foreground">Không có học phần phù hợp.</p>
         ) : (
           <ul className="space-y-2">
             {visible.map((c) => {
@@ -339,7 +339,7 @@ export function PreferenceBuilder({
               const reasonId = `ly-do-${c.id}`;
               const openCount = c.sections.filter((s) => s.status === "open").length;
               return (
-                <li key={c.id} className="flex items-start gap-3 rounded-xl border bg-surface p-3">
+                <li key={c.id} className="flex items-start gap-3 rounded-2xl border bg-surface p-3">
                   <div className="min-w-0 flex-1">
                     <p className="text-sm font-medium">
                       <span className="font-mono text-xs">{c.code}</span> {c.name}

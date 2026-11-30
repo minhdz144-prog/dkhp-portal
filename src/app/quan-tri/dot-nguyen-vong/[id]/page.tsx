@@ -1,4 +1,4 @@
-import { ArrowLeft, TriangleAlert } from "lucide-react";
+import { ArrowLeft, ListOrdered, TriangleAlert } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -46,9 +46,9 @@ export default async function PreferencePeriodDetailPage({ params, searchParams 
         <Button variant="ghost" size="sm" render={<Link href="/quan-tri/dot-nguyen-vong" />}>
           <ArrowLeft className="size-4" aria-hidden="true" /> Đợt nguyện vọng
         </Button>
-        <PageHeader title={d.name} description={`${d.semester?.name ?? ""} · ${status} · ${d.wishCount} nguyện vọng`} />
+        <PageHeader icon={ListOrdered} title={d.name} description={`${d.semester?.name ?? ""} · ${status} · ${d.wishCount} nguyện vọng`} />
 
-        <section aria-labelledby="thong-tin-dot" className="space-y-1 rounded-xl border bg-surface p-4 text-sm">
+        <section aria-labelledby="thong-tin-dot" className="space-y-1 rounded-2xl border bg-surface p-4 text-sm">
           <h2 id="thong-tin-dot" className="sr-only">
             Thông tin đợt
           </h2>

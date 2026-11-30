@@ -16,7 +16,7 @@ const DEVICES: GuideDevice[] = ["may", "dt"];
 
 const board = (page: Page) => ({
   status: page.getByRole("status").filter({ hasText: "đang mở" }),
-  choose: (code: string) => page.getByRole("button", { name: `Chọn lớp ${code}` }),
+  choose: (code: string) => page.getByRole("button", { name: `Chọn lớp ${code}`, exact: true }),
   tab: (name: RegExp | string) => page.getByRole("tab", { name }),
 });
 

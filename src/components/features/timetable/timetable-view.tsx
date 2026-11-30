@@ -30,7 +30,7 @@ export function TimetableView({ data, emptyTitle, emptyDescription, emptyAction,
       <div data-guide="tkb.lich">
         <WeekTimetable items={data.items} today={data.today} currentWeek={data.currentWeek} />
       </div>
-      <section aria-labelledby="ds-lop" className="rounded-xl border bg-surface">
+      <section aria-labelledby="ds-lop" className="rounded-2xl border bg-surface">
         <h2 id="ds-lop" className="border-b px-4 py-3 text-sm font-semibold">
           Danh sách lớp
         </h2>
@@ -50,7 +50,7 @@ export function TimetableView({ data, emptyTitle, emptyDescription, emptyAction,
 
 function Stat({ label, value, hint }: { label: string; value: string; hint?: string }) {
   return (
-    <div className="rounded-xl border bg-surface p-4">
+    <div className="rounded-2xl border bg-surface p-4">
       <dt className="text-xs text-muted-foreground">{label}</dt>
       <dd className="mt-1 text-lg font-semibold tabular-nums">{value}</dd>
       {hint && <dd className="text-xs text-muted-foreground">{hint}</dd>}

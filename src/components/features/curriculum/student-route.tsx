@@ -64,7 +64,7 @@ export function StudentRoute({ progress }: { progress: CurriculumProgress | null
         </p>
       </div>
       <div className="h-2 overflow-hidden rounded-full bg-surface-muted" aria-hidden="true">
-        <div className="h-full rounded-full bg-primary" style={{ width: `${Math.min(100, percent)}%` }} />
+        <div className="fx-fill h-full rounded-full bg-primary" style={{ width: `${Math.min(100, percent)}%` }} />
       </div>
       <RouteLine stations={stations} label={label} className="hidden md:block" />
       <div className="space-y-2 md:hidden">

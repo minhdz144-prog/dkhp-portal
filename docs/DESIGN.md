@@ -2,46 +2,59 @@
 
 > Bắt buộc đọc trước khi làm bất kỳ giao diện nào (mọi agent). Không đặt giá trị màu/khoảng cách/bo góc tùy ý — dùng token bên dưới.
 
-## 0. Ngôn ngữ v3 — "App hiện đại" (T7.01, Minh chọn 13/11) — ĐỌC TRƯỚC
-Thay v2 "Báo + tuyến" (lý do: nền giấy/thẻ/dải vàng cùng tông → phẳng; trang đăng ký 14+ nút màu chính; tiêu đề serif kiểu báo nặng nề trên điện thoại). Kế hoạch: `plans/261113-1954-ui-v3-modern-app/plan.md`.
+## 0. Ngôn ngữ v4 — "làm mới hẳn" (Gđ 15, Minh chọn 30/11) — ĐỌC TRƯỚC
+Thay v3 "App hiện đại" sau khi người dùng thật (bạn của Minh) chê giao diện "lỗi thời" — Minh chọn hướng B (làm mới hẳn) thay vì đánh bóng. Spike `25cf376` + `9c666b0` (nhánh `ui-v4`), kế hoạch `plans/261130-1729-giao-dien-v4/plan.md` (red team 20 phát hiện, Minh nhận cả 20). Áp cho cả 3 khu vực + trang công khai/đăng nhập.
 
-**8 nguyên tắc:**
-1. **Lớp rõ:** nền ngà sáng (`--background`) → thẻ trắng (`--surface`) viền 1px + `shadow-xs`. **Không lồng thẻ trong thẻ.**
-2. **Một hành động chính mỗi màn** (Button `default`); hành động phụ dùng `secondary` (nền teal nhạt) / `outline` / `ghost`. Đo được bằng E2E: `main [data-slot="button"][data-variant="default"]` hiển thị ≤ 1 ở màn ăn điểm (KHÔNG đếm `[data-variant]` trơn — `Badge`, `TabsList`, `DropdownMenuItem` cũng sinh `data-variant="default"`).
-3. **Việc gấp lên đầu** theo lịch học vụ (đợt đăng ký đang mở, hôm nay học gì).
-4. **Bento có thứ bậc:** ô lớn cho thông tin chính, ô nhỏ cho số liệu; không chia đều mọi thứ.
-5. **Một họ chữ sans** (Be Vietnam Pro) — thứ bậc bằng cỡ/độ đậm (`h1`: `text-2xl sm:text-3xl font-semibold tracking-tight`; `h2`: `text-lg font-semibold`); số liệu `font-semibold tabular-nums`. `font-heading`/`font-serif` vẫn tồn tại nhưng trỏ cùng font sans (không còn Newsreader).
-6. **Đồ họa mang dữ liệu** (tuyến – ga, thanh sĩ số, biểu đồ) — giữ; không icon/ảnh trang trí vô nghĩa.
-7. **Chuyển động có nghĩa** ≤ 200 ms: chỉ khi bấm link điều hướng (type `nav`) + xác nhận đăng ký thành công. `router.refresh()`, Back/Forward, redirect: KHÔNG hiệu ứng. Tắt khi `prefers-reduced-motion`. Cách làm: mỗi `page.tsx` bọc JSX bằng `PageTransition` (React `<ViewTransition>`, KHÔNG `key`, không đặt ở layout, không `template.tsx` — giữ state `<Activity>`); link menu gắn `transitionTypes={NAV_TRANSITION}`. Đo thực tế (T7.02): trang khu vực là động → nội dung mới tới sau `loading.tsx` trong transition KHÔNG type ⇒ chỉ thấy hiệu ứng RA (trang cũ mờ 120 ms); ảnh "root" (khung) không hiệu ứng.
-8. **Chạm ≥ 44px** trên điện thoại; không cuộn ngang ở 375px.
+**8 nguyên tắc** (1–5, 8 giữ tinh thần v3; 6–7 viết lại cho hiệu ứng):
+1. **Lớp rõ:** nền xám lạnh (`--background`) + 2 vệt màu loang (teal trái, coral phải) ở đầu trang (`body`, cuộn theo trang — KHÔNG `background-attachment: fixed`) → thẻ trắng (`--surface`) **bo 20px** (`rounded-2xl`), viền 1px `--border` **ĐẶC** (không `border/70` — 1,18:1 dưới ngưỡng), bóng mềm nhiều lớp (`shadow-xs`; ô bento nâng nhẹ khi rê — `fx-lift`). **Không lồng thẻ trong thẻ.**
+2. **Một hành động chính mỗi màn** (Button `default`, v4 có quầng sáng teal + vệt sáng lướt khi rê); hành động phụ `secondary`/`outline`/`ghost`. Đo bằng E2E `main [data-slot="button"][data-variant="default"]` (như v3). Dải chào KHÔNG chứa nút chính.
+3. **Việc gấp lên đầu** theo lịch học vụ.
+4. **Đầu trang tổng quan = `AreaHero`** (`@/components/features/shell/area-hero`): gradient `spotlight → spotlight-2`, lời chào là `<h1>` DUY NHẤT (vùng `region` mang tên lời chào), ≤ 3 ô số liệu (`<dl>`). SV: tín chỉ tích lũy · học kỳ này · học phí. GV: lớp đang dạy · hôm nay · chưa khóa điểm. PĐT: chỉ dòng học kỳ + lời chào NGUYÊN VĂN "Xin chào, {tên}. Thiết lập học kỳ, mở lớp học phần…" (`check-guard` + `auth.setup` dò câu này). Trang thường: `PageHeader` có chip biểu tượng (`icon`, cùng biểu tượng mục menu).
+5. **Một họ chữ sans** (Be Vietnam Pro); `h1` trang thường `text-2xl sm:text-3xl font-bold tracking-tight`, `h1` dải chào `text-3xl sm:text-4xl font-bold`; số liệu `tabular-nums`.
+6. **Đồ họa mang dữ liệu** (tuyến – ga, thanh sĩ số, biểu đồ theo khóa dùng `--line-*`/`--primary`). Quầng sáng, vệt sáng ở dải chào là trang trí `aria-hidden`.
+7. **Chuyển động HỮU HẠN (phương án A — WCAG 2.2.2):** mọi hiệu ứng tự chạy **dừng trong ≤ 5 s** (không `infinite`), chỉ `transform`/`opacity`: `.stagger` (khối hiện lần lượt 420 ms, trễ ≤ 240 ms — **CHỈ 3 trang tổng quan**: `<Activity>` chạy lại animation khi Back) · `fx-fill` (thanh tô dần 1,4 s — KHÔNG dùng ở `SeatMeter`) · `fx-ping` (sóng lan 2 nhịp = 4,4 s, gốc `opacity:0` → dừng rồi không thành chấm đặc) · `fx-sheen` (vệt sáng quét 1 lần) · `fx-float` (quầng trôi 1 nhịp ≤ 5 s). `fx-lift`/`fx-shine` chỉ khi rê chuột. **Giảm chuyển động:** `*` rút `animation-duration` + **`animation-delay: 0s`** + `transition-duration`; `.fx-ping` `display:none`. Chuyển trang giữ nguyên v3 (≤ 200 ms, chỉ link `nav`, `PageTransition` không `key`). Kiểm: `tests/unit/fx-css.test.ts` (đọc `globals.css`) + E2E "v4 chung" (`getAnimations()` sau 9 s = rỗng).
+8. **Chạm ≥ 44px** trên điện thoại; không cuộn ngang ở 375px. Bottom nav SV giữ nguyên chiều cao (gắn cứng 4 nơi).
 
-**Token v3** (bổ sung bảng mục 2; tương phản đo bằng `tests/unit/design-tokens.test.ts` — test đọc thẳng `globals.css`):
+**Vùng tối `.inverse`** (sidebar máy tính, Sheet menu điện thoại, dải chào): lớp phạm vi định nghĩa lại `--foreground`, `--muted-foreground`, `--border`, `--ring` (TRẮNG), `--popover*`, `--accent*`, `--muted` cho con cháu → tiêu đề/mô tả/nút Đóng/vòng focus đọc được trên nền tối. Giống nhau 2 chế độ. Mục menu tối: vòng focus `ring-sidebar-ring`.
+
+**Lớp chồng (red team #3):** test màu phẳng không thấy chữ trên lớp bán trong suốt → `design-tokens.test` có hàm `blend()` đo trường hợp XẤU NHẤT: header kính mờ `bg-background/85` đè dải chào (85% nền + 15% `spotlight-2`) và ô số liệu = `spotlight` + quầng `spotlight-glow` 25% + trắng 10%. Test quét tĩnh cả độ đục trong `app-shell.tsx`/`area-hero.tsx` (đổi độ đục là test đỏ). Ô số liệu KHÔNG `backdrop-blur`.
+
+**In:** bản in LUÔN dùng token sáng — khối `.dark` và biến thể `dark:` chỉ áp `@media not print`.
+
+**Token v4** (thay đổi so với v3; chế độ tối giữ nguyên v3 trừ sidebar):
 | Token | Light | Dark | Ghi chú |
 |---|---|---|---|
-| `--background` (= `--paper`) | `#FAF9F6` | `#0C1113` | ngà sáng / đêm |
-| `--surface` (= card, popover) | `#FFFFFF` | `#131A1D` | thẻ — chênh nền 1,05:1 (sáng) · 1,08:1 (tối) → tách lớp |
-| `--surface-muted` (= `--muted`) | `#F3F1EC` | `#1A2226` | nền phụ, track tab, hover hàng bảng |
-| `--border` (= `--rule`, bí danh) | `#E5E1D8` | `#253136` | mép thẻ 1,30:1 / 1,32:1 trên mặt thẻ |
-| `--accent` | `#F1EEE7` | `#1C262A` | nền hover menu (KHÔNG phải màu nhấn thương hiệu) |
-| `--foreground` | `#1B1E22` (15,9:1) | `#E9E5DC` (15,1:1) | |
-| `--muted-foreground` | `#4A4F57` (7,8:1 nền · 7,3:1 nền phụ) | `#A3AAB0` (8,1:1 · 6,9:1) | |
-| `--course-1..8` tối | `#104340` · `#5A2A20` · `#1C3782` · `#4F3907` · `#3B2A6B` · `#114626` · `#5B2140` · `#0A405F` | | v3 làm tối 5 màu để chữ phụ trên ô TKB ≥ 4,5:1 (v2 chỉ 3,9–4,4:1) |
-| Bóng | `--shadow-xs` thẻ · `--shadow-md` dropdown/hover · `--shadow-lg` dialog | | trung tính (bỏ pha teal) |
+| `--background` (= `--paper`) | `#F2F4F7` | `#0C1113` | xám lạnh / đêm + 2 vệt loang (body) |
+| `--surface` (= card, popover) | `#FFFFFF` | `#131A1D` | thẻ trắng bo 20px |
+| `--surface-muted` (= `--muted`, `--accent`) | `#EEF1F5` | `#1A2226` | nền phụ, đầu bảng, hover |
+| `--border` | `#DFE4EA` | `#253136` | viền ĐẶC |
+| `--foreground` · `--muted-foreground` | `#0F172A` · `#475569` | `#E9E5DC` · `#A3AAB0` | chữ slate |
+| `--sidebar` · `--sidebar-accent` · `--sidebar-ring` | `#0C1B1D` · `#17393A` · `#2DD4BF` | `#070E10` · `#123130` · `#2DD4BF` | sidebar TỐI cả 2 chế độ |
+| `--spotlight` → `--spotlight-2` | `#0B504B` → `#0B3B38` | (giống) | dải chào; `--spotlight-muted` `#E6F4F2` |
+| `--spotlight-glow` | `#14B8A6` | (giống) | quầng ≤ 25% — CỐ ĐỊNH (không coral/primary vì đổi theo chế độ) |
+| Bóng | `--shadow-xs` thẻ · `--shadow-md` rê/dropdown · `--shadow-lg` dialog, dải chào | | nhiều lớp, mềm |
+| Bo góc | ô nhập/chọn/tab `rounded-xl` · thẻ/bảng `rounded-2xl` · dialog/dải chào `rounded-3xl` | | |
 
-**Component thương hiệu (giữ tên + prop từ v2, đổi ruột):**
+**Component thương hiệu:**
 | Cần | Dùng |
 |---|---|
-| Đầu trang công khai | `Masthead` (dòng nhỏ ấn phẩm · ngày → tiêu đề → mô tả), `Kicker` (nhãn nhỏ `text-xs` chữ phụ, không in hoa) — `@/components/brand/editorial` |
-| Phân cách | `border-b` / `border-t` (v3 đã gỡ `DoubleRule` ở T7.06) · ô bento: `bentoCell` (`@/components/features/shell/area-overview`) |
-| Tuyến – ga | `RouteLine`, `StationDot` (`@/components/features/route/route-line`); dữ liệu: `stationStates`, `timelinePosition` (`@/lib/route`) |
-| Ảnh bìa tin không ảnh | `NewsCover` (`@/components/features/news/news-cover`), `extractDocNumber` (`@/lib/news-cover`) |
+| Đầu trang tổng quan | `AreaHero` + `OverviewSkeleton` (khung tải có hình dải chào — không chớp sáng → tối) — `@/components/features/shell/area-hero` |
+| Đầu trang thường | `PageHeader` (`title`, `description`, `actions`, `icon`) — `@/components/features/shell/page-header` |
+| Đầu trang công khai | `Masthead`, `Kicker` — `@/components/brand/editorial` |
+| Ô bento | `bentoCell` (`@/components/features/shell/area-overview`) |
+| Tuyến – ga | `RouteLine`, `StationDot` (`@/components/features/route/route-line`); dữ liệu `stationStates`, `timelinePosition` (`@/lib/route`) |
+| Ảnh bìa tin không ảnh | `NewsCover` (`@/components/features/news/news-cover`) |
+| Huy hiệu trạng thái | `Badge` `success`/`warning`/`info` — viên thuốc có chấm đầu (chấm trang trí, trạng thái nói bằng CHỮ) |
 
 ### Ngoại lệ có chủ đích: slide đầu trang chủ (24/11, Minh chọn — kiểu EduTalk)
-Trang chủ mở bằng `HeroCarousel` (`@/components/features/public/hero-carousel`, dữ liệu `@/lib/home-hero`): 5 ảnh của trường (ntt.edu.vn, đã cắt logo/dải liên hệ in sẵn) + H1 lớn đổi theo slide. **Lệch nguyên tắc 6–7 có chủ đích:** ảnh trang trí (không mang dữ liệu) và mờ chéo ảnh 700 ms / chữ 500 ms (> 200 ms) — CHỈ ở khối này.
+Trang chủ mở bằng `HeroCarousel` (`@/components/features/public/hero-carousel`, dữ liệu `@/lib/home-hero`): 5 ảnh của trường (ntt.edu.vn, đã cắt logo/dải liên hệ in sẵn) + H1 lớn đổi theo slide. **Lệch nguyên tắc 6–7 có chủ đích:** ảnh trang trí (không mang dữ liệu) và mờ chéo ảnh/chữ dài hơn chuyển trang — CHỈ ở khối này; tự chuyển dừng được bằng nút Tạm dừng (WCAG 2.2.2).
 - **Bố cục:** máy tính — chữ ở cột trái trên nền `--hero` (teal đậm ĐẶC), ảnh ở nửa phải (`lg:w-1/2 xl:w-[58%]`) trong suốt tới `--hero-fade-start` (20%) rồi rõ dần tới `--hero-fade-end` (55%) → chữ không bao giờ nằm trên phần ảnh đã hiện (E2E đo ở 1024/1280/1440/1920px). Điện thoại — ảnh trên, chữ dưới. Token `--hero`, `--hero-foreground`, `--hero-muted` giống nhau ở 2 chế độ (dải luôn tối).
 - **Việc gấp vẫn trên mép gấp:** thẻ "Lịch đăng ký học phần" thành THANH NGANG nổi (`-mt-10`, `shadow-md`) đè mép dưới dải — thẻ nằm TRONG dải sẽ che mặt người trong ảnh. Nút chính duy nhất của trang vẫn là "Đăng nhập để đăng ký"; nút của slide là `outline` tô màu riêng (trắng / chữ `--hero`) — `outline` không đặt màu chữ nên kế thừa chữ trắng của dải (E2E đo tương phản bắt được).
 - **Hành vi:** HTML máy chủ = slide 1 đủ chữ + 1 ảnh (`fetchPriority="high"`); tắt JS vẫn đọc được, nút điều khiển ẩn (`invisible` + `inert`, giữ chỗ). Tự chuyển 6 s; dừng khi bấm Tạm dừng (WCAG 2.2.2) / tự chọn slide / focus BÀN PHÍM vào dải / rê chuột (tạm thời) / tab ẩn; giảm chuyển động → không tự chuyển, không có nút Tạm dừng. Đang tự chuyển thì `aria-live="off"`. 1 `<h1>`; khung chữ cao cố định (`min-h-[Nlh]`) → đổi slide không xô nội dung. Chỉ tải ảnh slide đang xem + slide kế.
 - **Chân trang** đổi theo (Minh chọn): "Ntt.site là sản phẩm khóa luận tốt nghiệp, không phải cổng thông tin chính thức của Trường Đại học Nguyễn Tất Thành."
+
+### Lịch sử: v3 "App hiện đại" (T7.01, 13/11 → 30/11/2026)
+Thay v2 (nền giấy/thẻ/dải vàng cùng tông → phẳng; 14+ nút màu chính ở trang đăng ký; serif nặng trên điện thoại). Nền ngà sáng `#FAF9F6` → thẻ trắng viền `#E5E1D8`, chữ `#1B1E22`/`#4A4F57`, sidebar sáng, đầu trang tổng quan là lời chào chữ thường; chuyển động chỉ ≤ 200 ms khi chuyển trang/đăng ký xong. v4 GIỮ: 1 nút chính/màn, bento, tuyến – ga, `PageTransition`, token chế độ tối, 8 màu học phần. Ảnh v3: `docs/anh-giao-dien/v3/`. Kế hoạch v3: `plans/261113-1954-ui-v3-modern-app/plan.md`.
 
 ### Lịch sử: v2 "Báo + tuyến" (T5.01, 10/11 → 13/11/2026)
 Hai ẩn dụ: **báo học vụ** cho cổng công khai (đầu báo, tin đầu trang, nhãn chuyên mục in hoa coral) và **bản đồ tuyến** cho khu sau đăng nhập (học kỳ = ga). Nguyên tắc v2: đường kẻ trước thẻ sau, tiêu đề serif Newsreader, bất đối xứng 2fr/1fr, hình minh họa mang dữ liệu. v3 GIỮ ý "hình minh họa mang dữ liệu" + tuyến – ga; BỎ serif, đường kẻ đôi, nền giấy cùng tông thẻ. Ảnh v2: `docs/anh-giao-dien/v2/`. Quay lại v2: tag git `v2-final`.
@@ -56,7 +69,7 @@ Hai ẩn dụ: **báo học vụ** cho cổng công khai (đầu báo, tin đầ
 
 ## 2. Token (CSS variables trong `src/app/globals.css`)
 
-> Giá trị v3 (T7.01). Nguồn sự thật là `globals.css`; mọi cặp chữ/nền dưới đây được `tests/unit/design-tokens.test.ts` đo tự động.
+> Giá trị v3 (T7.01); v4 (Gđ 15) đổi nền/viền/chữ chế độ SÁNG + sidebar + dải chào — bảng "Token v4" ở mục 0 ưu tiên hơn bảng này. Nguồn sự thật là `globals.css`; mọi cặp chữ/nền dưới đây được `tests/unit/design-tokens.test.ts` đo tự động.
 
 | Token | Light | Dark | Ghi chú |
 |---|---|---|---|

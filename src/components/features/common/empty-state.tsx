@@ -23,12 +23,13 @@ export function EmptyState({
   return (
     <div
       className={cn(
-        "flex flex-col items-center justify-center gap-3 rounded-xl border border-dashed bg-card px-6 py-12 text-center",
+        "flex flex-col items-center justify-center gap-3 rounded-2xl border border-dashed bg-card px-6 py-12 text-center",
         className,
       )}
     >
-      <span className="flex size-14 items-center justify-center rounded-full bg-primary-subtle text-primary">
-        <Icon className="size-7" aria-hidden="true" />
+      {/* v4: biểu tượng trong vòng gradient nhạt (trang trí) */}
+      <span className="flex size-16 items-center justify-center rounded-full bg-gradient-to-br from-primary-subtle to-surface text-primary shadow-xs ring-8 ring-primary-subtle/40">
+        <Icon className="size-7" strokeWidth={1.75} aria-hidden="true" />
       </span>
       <h3 className="text-base font-semibold">{title}</h3>
       {description && <p className="max-w-sm text-sm text-muted-foreground">{description}</p>}

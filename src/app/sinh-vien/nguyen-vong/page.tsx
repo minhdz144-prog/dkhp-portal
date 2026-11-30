@@ -36,7 +36,7 @@ export default async function PreferencePage() {
     return (
       <PageTransition>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader title="Nguyện vọng đăng ký" />
+          <PageHeader icon={ListOrdered} title="Nguyện vọng đăng ký" />
           <EmptyState
             icon={ListOrdered}
             title="Chưa có đợt nguyện vọng cho bạn"
@@ -57,7 +57,7 @@ export default async function PreferencePage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-7xl space-y-6 p-4 sm:p-6">
-        <PageHeader
+        <PageHeader icon={ListOrdered}
           title="Nguyện vọng đăng ký"
           description={`${semester.name} · xếp học phần theo thứ tự ưu tiên — bốc thăm công khai, ai cũng tự kiểm được`}
         />
@@ -77,7 +77,7 @@ export default async function PreferencePage() {
                 </p>
               )}
               {period.status === "closed" && !run && (
-                <p role="status" className="rounded-xl border bg-surface-muted p-4 text-sm">
+                <p role="status" className="rounded-2xl border bg-surface-muted p-4 text-sm">
                   Đã đóng nhận nguyện vọng — chờ Phòng Đào tạo chốt danh sách.
                 </p>
               )}

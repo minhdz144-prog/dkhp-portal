@@ -18,13 +18,14 @@ const externalLinks = [
 
 const headingClass = "mb-3 text-sm font-semibold text-foreground";
 const linkClass =
-  "rounded-sm text-sm text-muted-foreground transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
+  "rounded-sm text-sm text-muted-foreground transition-colors hover:text-foreground hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
 
 /** Footer: thông tin liên hệ THẬT (từ data/ntt/site.json), liên kết, câu "cổng độc lập — không phải trang chính thức" (T7.07). */
 export function SiteFooter() {
   return (
     // v3 (T7.02): gọn 3 cột (thương hiệu + liên hệ · liên kết Ntt.site · liên kết trường), mặt trắng tách khỏi nền
-    <footer className="mt-16 border-t bg-surface">
+    // v4 (Gđ 15): chân trang TỐI (lớp .inverse — chữ phụ sáng, viền, vòng focus trắng đo ở design-tokens.test)
+    <footer className="inverse mt-16 bg-sidebar text-sidebar-foreground print:bg-transparent print:text-foreground">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-10 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="space-y-4">
           <Logo withTagline />
@@ -37,7 +38,7 @@ export function SiteFooter() {
             <p className="font-medium text-foreground">{site.contact.unit.join(" – ")}</p>
             {site.contact.hotline && (
               <p className="flex gap-2">
-                <Phone className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                <Phone className="mt-0.5 size-4 shrink-0 text-sidebar-primary" aria-hidden="true" />
                 <span>
                   Hotline{" "}
                   <a href={`tel:${site.contact.hotline.replace(/\s/g, "")}`} className={`${linkClass} tabular-nums`}>
@@ -51,7 +52,7 @@ export function SiteFooter() {
             )}
             {site.contact.email && (
               <p className="flex gap-2">
-                <Mail className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                <Mail className="mt-0.5 size-4 shrink-0 text-sidebar-primary" aria-hidden="true" />
                 <a href={`mailto:${site.contact.email}`} className={linkClass}>
                   {site.contact.email}
                 </a>
@@ -59,7 +60,7 @@ export function SiteFooter() {
             )}
             {site.campuses.map((c) => (
               <p key={c.name} className="flex gap-2">
-                <MapPin className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                <MapPin className="mt-0.5 size-4 shrink-0 text-sidebar-primary" aria-hidden="true" />
                 <span>
                   <span className="font-medium text-foreground">{c.name}:</span> {c.address}
                 </span>

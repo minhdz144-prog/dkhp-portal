@@ -28,6 +28,9 @@ async function deleteIfPresent(page: Page, url: string, buttonName: string) {
     await waitForHydration(del.first());
     await openDialog(page, del.first());
     await page.getByRole("dialog").getByRole("button", { name: "Xóa", exact: true }).click();
+    // Gđ 15: tải lại NGAY sau khi bấm có thể hủy Server Action xóa giữa chừng (video v4 lần đầu để sót "Đợt 2" → các take
+    // sinh viên sau đó hỏng dây chuyền) → chờ hộp thoại đóng = action đã xong
+    await expect(page.getByRole("dialog")).toHaveCount(0, { timeout: 15_000 });
   }
   await page.reload();
   await page.waitForLoadState("networkidle");
@@ -158,7 +161,8 @@ test("phan-bo-nguyen-vong-may", async ({ browser }) => {
       await dry.getByRole("button", { name: "Chạy thử" }).click();
       await expect(dry.getByText(/^Đã chạy \d+\/5 lần/)).toBeVisible({ timeout: 30_000 });
       await dry.getByRole("table").scrollIntoViewIfNeeded();
-      await rec.pause(2200);
+      // Gđ 15: rút các khoảng dừng (video v4 dài 45,4 s > trần 45 s của guide.test — thời gian tính/ghi của máy chủ dao động)
+      await rec.pause(1700);
 
       await rec.step("chot");
       await page.getByRole("button", { name: "Chốt danh sách" }).scrollIntoViewIfNeeded();
@@ -166,7 +170,7 @@ test("phan-bo-nguyen-vong-may", async ({ browser }) => {
       await rec.pause(900);
       await page.getByRole("dialog").getByRole("button", { name: "Chốt danh sách" }).click();
       await expect(page.getByRole("heading", { name: /^Danh sách đã chốt/ })).toBeVisible();
-      await rec.pause(1800);
+      await rec.pause(1400);
 
       await rec.step("phan-bo");
       await page.getByRole("button", { name: "Phân bổ chính thức" }).click();
@@ -187,7 +191,7 @@ test("phan-bo-nguyen-vong-may", async ({ browser }) => {
       await audit.scrollIntoViewIfNeeded();
       await audit.getByRole("button", { name: "Kiểm toán" }).click();
       await expect(audit.getByLabel("Khớp", { exact: true })).toHaveCount(6, { timeout: 60_000 });
-      await rec.pause(2400);
+      await rec.pause(1900);
     },
   );
 });

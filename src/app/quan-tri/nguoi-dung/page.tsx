@@ -37,7 +37,7 @@ export default async function UsersPage({ searchParams }: PageProps<"/quan-tri/n
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader
+        <PageHeader icon={Users}
           title="Người dùng"
           description="Tài khoản sinh viên và giảng viên. Mật khẩu cấp mới / đặt lại chỉ hiển thị một lần và phải đổi ở lần đăng nhập đầu."
           actions={<CreateUserDialog key={kind} kind={kind} majors={options.majors} faculties={options.faculties} policy={policy} />}
@@ -79,7 +79,7 @@ export default async function UsersPage({ searchParams }: PageProps<"/quan-tri/n
           )
         ) : (
           <div className="space-y-4">
-            <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+            <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
               <Table>
                 <TableHeader>
                   <TableRow>

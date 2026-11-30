@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 /** Dữ liệu của tôi (T11.02, chỉ trang Tài khoản của SV) — form thường gửi tới route handler, không cần React chạy. */
 export function MyDataSection() {
   return (
-    <section aria-labelledby="du-lieu" className="rounded-xl border bg-surface p-5 lg:col-span-2">
+    <section aria-labelledby="du-lieu" className="rounded-2xl border bg-surface p-5 lg:col-span-2">
       <h2 id="du-lieu" className="mb-1 text-sm font-semibold">
         Dữ liệu của tôi
       </h2>

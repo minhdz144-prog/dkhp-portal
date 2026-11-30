@@ -33,7 +33,7 @@ export default async function CurriculumProgressPage() {
     return (
       <PageTransition>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader title="Chương trình đào tạo" />
+          <PageHeader icon={Route} title="Chương trình đào tạo" />
           <EmptyState
             icon={Route}
             title="Chưa có chương trình đào tạo"
@@ -59,7 +59,7 @@ export default async function CurriculumProgressPage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Chương trình đào tạo" description={p.name} />
+        <PageHeader icon={Route} title="Chương trình đào tạo" description={p.name} />
 
         {p.source === "mo-phong" && (
           <p className="rounded-lg bg-warning-subtle px-4 py-3 text-sm">
@@ -97,7 +97,7 @@ export default async function CurriculumProgressPage() {
             />
           </TabsContent>
           <TabsContent value="danh-sach" className="mt-6 space-y-6">
-            <section className="rounded-xl border bg-surface p-5" aria-label="Tiến độ tích lũy">
+            <section className="rounded-2xl border bg-surface p-5" aria-label="Tiến độ tích lũy">
               <div className="flex flex-wrap items-end justify-between gap-2">
                 <p className="text-sm text-muted-foreground">Tín chỉ đã tích lũy</p>
                 <p className="text-2xl font-bold tabular-nums">
@@ -151,7 +151,7 @@ export default async function CurriculumProgressPage() {
                     />
                     <section
                       className={cn(
-                        "rounded-xl border bg-surface",
+                        "rounded-2xl border bg-surface",
                         isCurrent && "border-primary shadow-sm",
                       )}
                       aria-labelledby={`hk-${s.index}`}

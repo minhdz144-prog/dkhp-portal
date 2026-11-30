@@ -56,7 +56,7 @@ export default async function PreferencePeriodsPage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader
+        <PageHeader icon={ListOrdered}
           title="Đợt nguyện vọng"
           description="Sinh viên xếp học phần theo thứ tự ưu tiên; khi đóng: chốt danh sách → bốc thăm công khai → xếp lớp lần lượt từng người — ai cũng tự kiểm được."
           actions={dialogProps && periods.length > 0 ? <PreferencePeriodFormDialog {...dialogProps} /> : undefined}
@@ -77,7 +77,7 @@ export default async function PreferencePeriodsPage() {
             action={<PreferencePeriodFormDialog {...dialogProps} />}
           />
         ) : (
-          <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+          <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
             <Table>
               <TableHeader>
                 <TableRow>

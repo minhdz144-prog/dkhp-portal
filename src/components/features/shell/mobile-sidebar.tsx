@@ -8,7 +8,10 @@ import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTr
 import { ROLE_LABEL, type Role } from "@/lib/roles";
 import { AreaNavList } from "./app-sidebar";
 
-/** Menu khu vực trên màn hình < lg: nút ☰ mở Sheet; chọn mục thì tự đóng. */
+/**
+ * Menu khu vực trên màn hình < lg: nút ☰ mở Sheet; chọn mục thì tự đóng. v4 (Gđ 15): Sheet TỐI như sidebar máy tính —
+ * lớp `.inverse` cho tiêu đề/mô tả/nút Đóng/vòng focus đọc được trên nền tối (red team #4, E2E "v4 chung").
+ */
 export function MobileSidebar({ role }: { role: Role }) {
   const [open, setOpen] = useState(false);
   return (
@@ -16,8 +19,8 @@ export function MobileSidebar({ role }: { role: Role }) {
       <SheetTrigger render={<Button variant="ghost" size="icon" className="lg:hidden" aria-label="Mở menu" />}>
         <Menu className="size-5" aria-hidden="true" />
       </SheetTrigger>
-      <SheetContent side="left" className="w-72 gap-0 p-0">
-        <SheetHeader className="flex-row items-center gap-2.5 border-b px-4 py-3">
+      <SheetContent side="left" className="inverse w-72 gap-0 border-sidebar-border bg-sidebar p-0 text-sidebar-foreground">
+        <SheetHeader className="flex-row items-center gap-2.5 border-b border-sidebar-border px-4 py-3">
           <LogoMark />
           <div>
             <SheetTitle>Ntt.site</SheetTitle>

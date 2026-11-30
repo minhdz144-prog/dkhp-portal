@@ -30,7 +30,7 @@ export default async function AdminNewsPage({ searchParams }: PageProps<"/quan-t
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Tin tức" description="Đăng thông báo đào tạo; sửa, ẩn hoặc xóa tin. Thay đổi hiện ngay trên cổng công khai." actions={<NewsFormDialog />} />
+        <PageHeader icon={Megaphone} title="Tin tức" description="Đăng thông báo đào tạo; sửa, ẩn hoặc xóa tin. Thay đổi hiện ngay trên cổng công khai." actions={<NewsFormDialog />} />
         <form method="get" role="search" className="flex flex-wrap items-end gap-2">
           <label className="grid gap-1 text-sm">
             <span className="font-medium">Chuyên mục</span>
@@ -60,7 +60,7 @@ export default async function AdminNewsPage({ searchParams }: PageProps<"/quan-t
           )
         ) : (
           <div className="space-y-4">
-            <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+            <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
               <Table>
                 <TableHeader>
                   <TableRow>

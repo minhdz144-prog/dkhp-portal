@@ -65,7 +65,7 @@ export default async function ClassSectionsPage({ searchParams }: PageProps<"/qu
     return (
       <PageTransition>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader title="Lớp học phần" />
+          <PageHeader icon={School} title="Lớp học phần" />
           <EmptyState
             icon={CalendarPlus}
             title="Chưa có học kỳ nào"
@@ -98,7 +98,7 @@ export default async function ClassSectionsPage({ searchParams }: PageProps<"/qu
     <PageTransition>
       <ClassCancelProvider allowed={win.allowed} blockedReason={blockedReason} candidates={bulk}>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader
+          <PageHeader icon={School}
             title="Lớp học phần"
             description="Mở lớp, phân công giảng viên, lịch học và sĩ số — dữ liệu đầu vào của luật trùng lịch và sĩ số."
             actions={
@@ -187,7 +187,7 @@ export default async function ClassSectionsPage({ searchParams }: PageProps<"/qu
             )
           ) : (
             <div className="space-y-4">
-              <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+              <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
                 <Table>
                   <TableHeader>
                     <TableRow>

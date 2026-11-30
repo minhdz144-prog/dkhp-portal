@@ -30,5 +30,16 @@ export function PeriodStatus({ openAt, closeAt }: { openAt: string; closeAt: str
     unknown: { label: "—", className: "bg-surface-muted text-muted-foreground" },
   } as const;
   const s = map[status as keyof typeof map];
-  return <span className={cn("rounded-full px-2.5 py-0.5 text-xs font-semibold", s.className)}>{s.label}</span>;
+  return (
+    <span className={cn("inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-semibold", s.className)}>
+      {status === "open" && (
+        // v4: chấm "trực tiếp" — sóng lan ra quanh chấm (trang trí, aria-hidden)
+        <span aria-hidden="true" className="relative inline-flex size-1.5">
+          <span className="fx-ping" />
+          <span className="relative size-1.5 rounded-full bg-current" />
+        </span>
+      )}
+      {s.label}
+    </span>
+  );
 }

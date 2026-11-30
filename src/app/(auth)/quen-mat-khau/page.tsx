@@ -24,7 +24,7 @@ export default function ForgotPasswordPage() {
           <p className="mt-2 text-sm text-muted-foreground">
             Nhận mã 8 số qua email trường cấp rồi tự đặt mật khẩu mới. Mật khẩu hiện tại vẫn dùng được cho tới khi bạn nhập đúng mã.
           </p>
-          <div className="mt-6 rounded-xl border bg-surface p-5 shadow-xs sm:p-6">
+          <div className="mt-6 rounded-2xl border bg-surface p-5 shadow-xs sm:p-6">
             <ForgotPasswordForm />
           </div>
           <p className="mt-6 text-center text-xs text-balance text-muted-foreground">

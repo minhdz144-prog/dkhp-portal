@@ -29,11 +29,14 @@ export function ErrorState({
     <div
       role="alert"
       className={cn(
-        "flex flex-col items-center justify-center gap-3 rounded-xl border border-destructive/30 bg-danger-subtle px-6 py-12 text-center",
+        "flex flex-col items-center justify-center gap-3 rounded-2xl border border-destructive/30 bg-danger-subtle px-6 py-12 text-center",
         className,
       )}
     >
-      <CircleAlert className="size-10 text-destructive" aria-hidden="true" />
+      {/* v4: biểu tượng trong vòng nhạt (trang trí) */}
+      <span className="flex size-16 items-center justify-center rounded-full bg-surface text-destructive shadow-xs ring-8 ring-destructive/10">
+        <CircleAlert className="size-8" strokeWidth={1.75} aria-hidden="true" />
+      </span>
       <h3 className="text-base font-semibold">{title}</h3>
       <p className="max-w-sm text-sm text-muted-foreground">{description}</p>
       {onRetry && (

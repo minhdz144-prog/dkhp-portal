@@ -82,3 +82,62 @@ test.describe("Cổng công khai", () => {
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
   });
 });
+
+// v4 (Gđ 15, review #1): chân trang TỐI (.inverse) — khi IN trình duyệt bỏ nền → chữ sáng thành chữ trắng trên giấy trắng,
+// mất câu "không phải cổng thông tin chính thức". Bản in phải chữ tối trên nền sáng (cả khi đang ở chế độ tối).
+test.describe("in trang công khai", () => {
+  test.use({ colorScheme: "dark" });
+  test("chân trang khi in: chữ tối trên nền sáng, câu tuyên bố còn", async ({ page }) => {
+    await page.goto("/");
+    const footer = page.locator("footer");
+    await expect(footer).toContainText("không phải cổng thông tin chính thức");
+    await page.emulateMedia({ media: "print" });
+    const [text, bg] = await footer.getByText(/sản phẩm khóa luận tốt nghiệp/).evaluate((el) => {
+      let n: Element | null = el;
+      let bgColor = "rgb(255, 255, 255)";
+      for (; n; n = n.parentElement) {
+        const c = getComputedStyle(n).backgroundColor;
+        if (!/rgba\(.*,\s*0\)$|transparent/.test(c)) {
+          bgColor = c;
+          break;
+        }
+      }
+      return [getComputedStyle(el).color, bgColor];
+    });
+    const lum = (c: string) => {
+      const [r, g, b] = (c.match(/[\d.]+/g) ?? []).slice(0, 3).map((v) => {
+        const x = Number(v) / 255;
+        return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    expect(lum(bg), `nền bản in ${bg}`).toBeGreaterThan(0.75);
+    expect(lum(text), `chữ bản in ${text}`).toBeLessThan(0.2);
+  });
+});
+
+// v4 (Gđ 15, T15.05): trang đăng nhập 2 cột — dải gradient tối bên trái (trang trí aria-hidden), form bên phải; form KHÔNG đổi
+test.describe("đăng nhập v4", () => {
+  test("1440px: 2 cột (dải gradient + form), 1 nút chính là Đăng nhập; 375px: 1 cột, không cuộn ngang", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/dang-nhap");
+    const band = page.getByRole("complementary");
+    await expect(band).toBeVisible();
+    expect(await band.evaluate((el) => getComputedStyle(el).backgroundImage)).toContain("gradient");
+    expect(await band.locator("[aria-hidden=\"true\"]").count(), "quầng sáng trang trí phải aria-hidden").toBeGreaterThan(0);
+    const [b, m] = await Promise.all([band.boundingBox(), page.getByRole("main").boundingBox()]);
+    expect(b!.x + b!.width, "dải gradient nằm BÊN TRÁI form").toBeLessThanOrEqual(m!.x + 1);
+    const primary = page.locator("main [data-slot=\"button\"][data-variant=\"default\"]").filter({ visible: true });
+    await expect(primary).toHaveCount(1);
+    await expect(primary).toHaveText("Đăng nhập");
+    await expect(page.getByText("Dùng tài khoản Ntt.site được cấp, không dùng mật khẩu cổng của trường.")).toBeVisible();
+    await shot(page, "52-dang-nhap-v4");
+
+    await page.setViewportSize({ width: 375, height: 800 });
+    await page.goto("/dang-nhap");
+    await expect(page.getByRole("heading", { level: 1, name: "Đăng nhập" })).toBeVisible();
+    await expect(band).toBeHidden();
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+});

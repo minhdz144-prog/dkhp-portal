@@ -14,7 +14,7 @@ const at = (iso: string) => formatDateTimeVN(new Date(iso));
 /** Thời gian, đối tượng, mã cam kết + 2 câu giải thích. */
 export function PeriodFacts({ period }: { period: PreferencePeriod }) {
   return (
-    <section aria-labelledby="dot-nguyen-vong" className="space-y-2 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="dot-nguyen-vong" className="space-y-2 rounded-2xl border bg-surface p-4">
       <h2 id="dot-nguyen-vong" className="text-base font-semibold">
         {period.name}
       </h2>
@@ -63,7 +63,7 @@ export function PreferenceSummary({ period, wish, board }: { period: PreferenceP
         {wish.courses.map((w, i) => {
           const c = course.get(w.courseId);
           return (
-            <li key={w.courseId} className="flex gap-3 rounded-xl border bg-surface p-3 text-sm">
+            <li key={w.courseId} className="flex gap-3 rounded-2xl border bg-surface p-3 text-sm">
               <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-subtle font-semibold text-primary">{i + 1}</span>
               <span className="min-w-0">
                 <span className="font-medium">
@@ -87,7 +87,7 @@ export function PreferenceSummary({ period, wish, board }: { period: PreferenceP
 export function FrozenStatus({ run }: { run: PublicRun }) {
   const r = run.randomness;
   return (
-    <section aria-labelledby="da-chot" className="space-y-2 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="da-chot" className="space-y-2 rounded-2xl border bg-surface p-4">
       <h2 id="da-chot" className="text-base font-semibold">
         Danh sách đã chốt
       </h2>
@@ -172,7 +172,7 @@ export function PreferenceResultView({ result }: { result: PreferenceResult }) {
       </p>
       <ol className="space-y-2">
         {result.courses.map((c) => (
-          <li key={c.courseId} className="flex gap-3 rounded-xl border bg-surface p-3 text-sm">
+          <li key={c.courseId} className="flex gap-3 rounded-2xl border bg-surface p-3 text-sm">
             {c.status === "received" ? (
               c.apply === "failed" ? (
                 <CircleAlert className="mt-0.5 size-5 shrink-0 text-warning" aria-label="Được chia nhưng không ghi được" />

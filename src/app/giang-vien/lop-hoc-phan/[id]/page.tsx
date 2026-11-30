@@ -1,4 +1,4 @@
-import { ArrowLeft, Users } from "lucide-react";
+import { ArrowLeft, School, Users } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -28,6 +28,7 @@ export default async function SectionGradesPage({ params }: PageProps<"/giang-vi
           <ArrowLeft className="size-4" aria-hidden="true" /> Lớp học phần
         </Button>
         <PageHeader
+          icon={School}
           title={`${roster.section.code} · ${roster.section.courseName}`}
           description={`${roster.section.courseCode} · ${roster.section.credits} tín chỉ · học kỳ ${roster.section.semesterCode} · ${roster.rows.length} sinh viên`}
         />

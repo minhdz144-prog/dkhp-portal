@@ -12,7 +12,7 @@ export default function Loading() {
         <Skeleton className="h-10 w-36" />
       </div>
       <Skeleton className="h-10 w-full max-w-md" />
-      <div className="space-y-2 rounded-xl border bg-card p-4">
+      <div className="space-y-2 rounded-2xl border bg-card p-4">
         {Array.from({ length: 8 }, (_, i) => (
           <Skeleton key={i} className="h-9 w-full" />
         ))}

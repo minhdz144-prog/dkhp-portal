@@ -10,7 +10,14 @@
    - `coral`   = màu nhấn thương hiệu (chỉ trang trí/nền nhấn)
    ═══════════════════════════════════════════════════════════════════════════ */
 
-@custom-variant dark (&:is(.dark *));
+/* Bản IN luôn dùng token SÁNG (red team #14, Gđ 15): biến thể dark: và khối token .dark chỉ áp trên MÀN HÌNH. */
+@custom-variant dark {
+  @media not print {
+    &:is(.dark *) {
+      @slot;
+    }
+  }
+}
 
 @theme inline {
   --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
@@ -66,6 +73,12 @@
   --color-hero: var(--hero);
   --color-hero-foreground: var(--hero-foreground);
   --color-hero-muted: var(--hero-muted);
+  /* v4: dải chào gradient ở đầu trang tổng quan */
+  --color-spotlight: var(--spotlight);
+  --color-spotlight-2: var(--spotlight-2);
+  --color-spotlight-foreground: var(--spotlight-foreground);
+  --color-spotlight-muted: var(--spotlight-muted);
+  --color-spotlight-glow: var(--spotlight-glow);
 
   /* Màu theo học phần cho thời khóa biểu (gán theo hash(mã HP) % 8) */
   --color-course-1: var(--course-1);
@@ -91,6 +104,7 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-muted: var(--sidebar-muted);
 
   /* Thang bo góc cố định: sm 8px (input, chip) · lg 12px (thẻ, nút) · xl 16px (dialog, hero) */
   --radius-xs: 0.375rem;
@@ -103,28 +117,28 @@
   --radius-4xl: 2rem;
 }
 
-/* Bóng đổ trung tính (v3): xs = thẻ (cùng viền 1px) · md = dropdown/hover · lg = dialog */
+/* Bóng đổ v4 (mềm, nhiều lớp — chiều sâu thay cho viền đậm): xs = thẻ · md = dropdown/hover · lg = dialog, dải chào */
 @theme {
-  --shadow-xs: 0 1px 2px rgb(24 24 27 / 0.05);
-  --shadow-sm: 0 1px 2px rgb(24 24 27 / 0.05), 0 1px 3px rgb(24 24 27 / 0.05);
-  --shadow-md: 0 4px 12px -2px rgb(24 24 27 / 0.08), 0 2px 4px -2px rgb(24 24 27 / 0.05);
-  --shadow-lg: 0 16px 32px -8px rgb(24 24 27 / 0.14), 0 6px 12px -6px rgb(24 24 27 / 0.08);
+  --shadow-xs: 0 1px 2px rgb(15 23 42 / 0.04), 0 2px 8px -2px rgb(15 23 42 / 0.06);
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.05), 0 4px 12px -4px rgb(15 23 42 / 0.08);
+  --shadow-md: 0 12px 28px -10px rgb(15 23 42 / 0.18), 0 4px 10px -4px rgb(15 23 42 / 0.08);
+  --shadow-lg: 0 24px 48px -12px rgb(15 23 42 / 0.25), 0 8px 16px -8px rgb(15 23 42 / 0.1);
 }
 
 :root {
   --radius: 0.75rem;
 
-  /* v3 "App hiện đại": nền ngà sáng → thẻ trắng viền 1px (tách lớp rõ, DESIGN.md mục 0).
+  /* v4 (30/11, Minh chọn hướng B): nền xám lạnh + vệt màu loang (body) → thẻ trắng bóng mềm, viền nhạt.
      surface = mặt thẻ/bảng; paper = bí danh cũ của background (v2). */
-  --paper: #faf9f6;
-  --background: #faf9f6;
+  --paper: #f2f4f7;
+  --background: #f2f4f7;
   --surface: #ffffff;
-  --surface-muted: #f3f1ec;
-  --foreground: #1b1e22;
+  --surface-muted: #eef1f5;
+  --foreground: #0f172a;
   --card: #ffffff;
-  --card-foreground: #1b1e22;
+  --card-foreground: #0f172a;
   --popover: #ffffff;
-  --popover-foreground: #1b1e22;
+  --popover-foreground: #0f172a;
   --rule: var(--border); /* v3: đường kẻ = viền (bí danh, giữ cho lớp border-rule cũ) */
 
   /* Màu tuyến cho bản đồ / dòng thời gian (đồ họa: tương phản ≥ 3:1 trên giấy) */
@@ -138,10 +152,10 @@
   --primary-subtle: #e6f4f2;
   --secondary: #e6f4f2;
   --secondary-foreground: #115e59;
-  --muted: #f3f1ec;
-  --muted-foreground: #4a4f57; /* ≈ 7.3:1 trên surface-muted */
-  --accent: #f1eee7; /* nền hover menu */
-  --accent-foreground: #1b1e22;
+  --muted: #eef1f5;
+  --muted-foreground: #475569; /* ≈ 6.7:1 trên surface-muted */
+  --accent: #eef1f5; /* nền hover menu */
+  --accent-foreground: #0f172a;
 
   --coral: #f97360;
   --coral-subtle: #fff1ee;
@@ -163,8 +177,17 @@
   --hero-foreground: #ffffff;
   --hero-muted: #cde6e2;
 
-  --border: #e5e1d8;
-  --input: #8a8578; /* viền ô nhập ≥ 3:1 (WCAG 1.4.11) */
+  /* v4: dải chào gradient (spotlight → spotlight-2) ở đầu trang tổng quan — giống nhau 2 chế độ.
+     Đầu sáng của gradient đủ tối để chữ phụ còn ≥ 4.5:1 ở trường hợp chồng XẤU NHẤT: quầng spotlight-glow 25% + ô trắng 10%
+     (design-tokens.test, hàm blend). Quầng là token CỐ ĐỊNH (không dùng coral/primary — 2 màu này đổi theo chế độ). */
+  --spotlight: #0b504b;
+  --spotlight-glow: #14b8a6;
+  --spotlight-2: #0b3b38;
+  --spotlight-foreground: #ffffff;
+  --spotlight-muted: #e6f4f2;
+
+  --border: #dfe4ea;
+  --input: #7c8796; /* viền ô nhập ≥ 3:1 (WCAG 1.4.11) */
   --ring: #0f766e;
 
   --course-1: #ccfbf1;
@@ -182,16 +205,19 @@
   --chart-4: #d97706;
   --chart-5: #7c3aed;
 
-  --sidebar: #faf9f6;
-  --sidebar-foreground: #1b1e22;
-  --sidebar-primary: #0f766e;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #e6f4f2;
-  --sidebar-accent-foreground: #115e59;
-  --sidebar-border: #e5e1d8;
-  --sidebar-ring: #0f766e;
+  /* v4: sidebar máy tính TỐI (xanh mực) ở cả 2 chế độ — mục đang xem sáng lên (accent + vạch nhấn) */
+  --sidebar: #0c1b1d;
+  --sidebar-foreground: #e6eeed;
+  --sidebar-muted: #9fb3b3;
+  --sidebar-primary: #2dd4bf;
+  --sidebar-primary-foreground: #042f2e;
+  --sidebar-accent: #17393a;
+  --sidebar-accent-foreground: #5eead4;
+  --sidebar-border: #1e3436;
+  --sidebar-ring: #2dd4bf;
 }
 
+@media not print {
 .dark {
   --paper: #0c1113;
   --background: #0c1113;
@@ -252,14 +278,45 @@
   --chart-4: #fbbf24;
   --chart-5: #a78bfa;
 
-  --sidebar: #0c1113;
-  --sidebar-foreground: #e9e5dc;
+  --sidebar: #070e10;
+  --sidebar-foreground: #e6eeed;
+  --sidebar-muted: #93a7a8;
   --sidebar-primary: #2dd4bf;
   --sidebar-primary-foreground: #042f2e;
-  --sidebar-accent: #0f2e2b;
-  --sidebar-accent-foreground: #99f6e4;
-  --sidebar-border: #253136;
+  --sidebar-accent: #123130;
+  --sidebar-accent-foreground: #5eead4;
+  --sidebar-border: #182a2c;
   --sidebar-ring: #2dd4bf;
+}
+}
+
+/* v4 — VÙNG NỀN TỐI (sidebar, Sheet menu điện thoại, dải chào): lớp phạm vi định nghĩa lại token chữ/viền/focus/hover cho
+   con cháu (red team #4) — vòng focus TRẮNG, chữ phụ sáng. Giống nhau ở 2 chế độ (vùng tối luôn tối). Đo ở design-tokens.test.
+   @layer base: lớp text-* đặt trên CHÍNH phần tử gốc vẫn thắng (review Gđ 15 #5); @media not print: bản in dùng
+   token sáng như mọi chỗ khác (chân trang tối in ra không thành chữ trắng trên giấy trắng — review #1). */
+@layer base {
+  @media not print {
+    .inverse {
+      --foreground: #f1f7f6;
+      --muted-foreground: #bfd0cf;
+      /* nền "khoét" của chấm ga (StationDot: bg-background) + màu tuyến bản tối → tuyến – ga đọc được trên nền tối */
+      --background: #0b3b38;
+      --line-1: #2dd4bf;
+      --line-2: #fb8a78;
+      --line-3: #fbbf24;
+      --line-4: #60a5fa;
+      --card-foreground: #f1f7f6;
+      --popover: #0c1b1d;
+      --popover-foreground: #f1f7f6;
+      --muted: #17393a;
+      --accent: #17393a;
+      --accent-foreground: #f1f7f6;
+      --border: #3d5b5e;
+      --input: #6f8a8c;
+      --ring: #ffffff;
+      color: var(--foreground);
+    }
+  }
 }
 
 @layer base {
@@ -273,6 +330,16 @@
   body {
     @apply bg-background text-foreground;
     text-rendering: optimizeLegibility;
+    /* v4: 2 vệt màu loang rất nhạt (teal trái, coral phải) ở đầu trang — chiều sâu, không mang chữ nào trực tiếp */
+    background-image:
+      radial-gradient(48rem 28rem at 0% -8%, color-mix(in srgb, var(--primary) 9%, transparent), transparent 70%),
+      radial-gradient(40rem 26rem at 100% -6%, color-mix(in srgb, var(--coral) 8%, transparent), transparent 70%);
+    background-repeat: no-repeat;
+  }
+  @media print {
+    body {
+      background-image: none;
+    }
   }
   /* Tiêu đề trang/mục (v3): cùng họ sans, thứ bậc bằng cỡ + độ đậm, giãn chữ âm nhẹ cho gọn. */
   h1,
@@ -291,6 +358,7 @@
     *::before,
     *::after {
       animation-duration: 0.01ms !important;
+      animation-delay: 0s !important; /* v4: không để khối .stagger ẩn 60–240 ms (red team #9) */
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
@@ -387,6 +455,147 @@
     .hero-photo {
       mask-image: linear-gradient(to right, transparent var(--hero-fade-start), #000 var(--hero-fade-end));
     }
+  }
+}
+
+/* v4: khối con hiện LẦN LƯỢT khi vào trang (trồi nhẹ + rõ dần). Chỉ trang trí — nội dung có sẵn trong HTML;
+   "giảm chuyển động" → quy tắc chung ở @layer base rút thời gian về ~0. */
+@keyframes v4-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@layer components {
+  .stagger > * {
+    animation: v4-rise 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .stagger > :nth-child(2) {
+    animation-delay: 60ms;
+  }
+  .stagger > :nth-child(3) {
+    animation-delay: 120ms;
+  }
+  .stagger > :nth-child(4) {
+    animation-delay: 180ms;
+  }
+  .stagger > :nth-child(n + 5) {
+    animation-delay: 240ms;
+  }
+}
+
+/* v4 — HIỆU ỨNG "bắt mắt" (Minh 30/11), CSS thuần, không thư viện. Chỉ đổi transform/opacity (GPU, không xô bố cục).
+   PHƯƠNG ÁN A (Minh chọn, Gđ 15): mọi hiệu ứng tự chạy đều HỮU HẠN, tổng ≤ 5 s rồi dừng (WCAG 2.2.2 mức A) — kiểm ở
+   tests/unit/fx-css.test.ts. "Giảm chuyển động" → quy tắc chung ở @layer base rút thời gian + độ trễ về 0; sóng lan ẩn hẳn. */
+@keyframes fx-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -20px, 0) scale(1.1);
+  }
+}
+@keyframes fx-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes fx-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  80%,
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+@keyframes fx-sheen {
+  from {
+    transform: translateX(-160%) skewX(-18deg);
+  }
+  to {
+    transform: translateX(360%) skewX(-18deg);
+  }
+}
+@layer components {
+  /* quầng sáng trôi 1 nhịp khi vào trang (dải chào) rồi đứng yên ở chỗ cũ (khung 0% = 100%) */
+  .fx-float {
+    animation: fx-float 4.5s ease-in-out 1;
+  }
+  .fx-float-slow {
+    animation: fx-float 5s ease-in-out 1 reverse;
+  }
+  /* thanh tiến độ tô từ trái sang khi vào trang */
+  .fx-fill {
+    transform-origin: left center;
+    animation: fx-fill 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+  }
+  /* vòng sóng lan ra quanh điểm "đang ở" / "đang mở" (màu = currentColor) — 2 nhịp rồi dừng. Gốc TRONG SUỐT: dừng rồi
+     không thành chấm đặc che vòng ◉ của ga "đang ở" (red team #10). */
+  .fx-ping {
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    background: currentColor;
+    opacity: 0;
+    animation: fx-ping 2.2s cubic-bezier(0, 0, 0.2, 1) 2;
+    pointer-events: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fx-ping {
+      display: none;
+    }
+  }
+  /* vệt sáng quét ngang 1 lần khi vào trang */
+  .fx-sheen {
+    position: relative;
+    overflow: hidden;
+  }
+  .fx-sheen::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 35%;
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.14), transparent);
+    animation: fx-sheen 1.6s ease-out 0.6s 1 both;
+    pointer-events: none;
+  }
+  /* thẻ nâng nhẹ khi rê chuột (bóng đậm hơn: lớp hover:shadow-md ở component — utility shadow-* đè được @layer components) */
+  .fx-lift {
+    transition:
+      transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.3s ease;
+  }
+  .fx-lift:hover {
+    transform: translateY(-3px);
+  }
+  /* nút chính: vệt sáng lướt qua khi rê chuột */
+  .fx-shine {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .fx-shine::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.3) 50%, transparent 65%);
+    transform: translateX(-120%);
+    transition: transform 0.7s ease;
+    pointer-events: none;
+  }
+  .fx-shine:hover::after {
+    transform: translateX(120%);
   }
 }
 

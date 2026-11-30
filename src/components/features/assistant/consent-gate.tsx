@@ -33,7 +33,7 @@ export function ConsentGate({ version, onLater, compact }: { version: string; on
     });
 
   return (
-    <section aria-labelledby={headingId} className="space-y-3 rounded-xl border bg-surface p-4 text-sm">
+    <section aria-labelledby={headingId} className="space-y-3 rounded-2xl border bg-surface p-4 text-sm">
       <h2 id={headingId} className="flex items-center gap-2 text-base font-semibold">
         <ShieldCheck className="size-5 text-primary" aria-hidden="true" />
         Trước khi bắt đầu

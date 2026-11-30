@@ -49,7 +49,7 @@ export default async function PeriodsPage({ searchParams }: PageProps<"/quan-tri
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
         <FirstVisitHint screen="dot-dang-ky" />
-        <PageHeader
+        <PageHeader icon={CalendarClock}
           title="Đợt đăng ký"
           description="Thời gian mở/đóng, hạn hủy và đối tượng được đăng ký (luật 1)."
           actions={semesterOptions.length > 0 ? <PeriodFormDialog {...dialogProps} /> : undefined}
@@ -66,7 +66,7 @@ export default async function PeriodsPage({ searchParams }: PageProps<"/quan-tri
           <EmptyState icon={CalendarClock} title="Chưa có đợt đăng ký nào" description="Tạo đợt để sinh viên bắt đầu đăng ký học phần." action={<PeriodFormDialog {...dialogProps} />} />
         ) : (
           <div className="space-y-4">
-            <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+            <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
               <Table>
                 <TableHeader>
                   <TableRow>

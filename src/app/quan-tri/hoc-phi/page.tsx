@@ -54,7 +54,7 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
     return (
       <PageTransition>
         <div className={WRAP}>
-          <PageHeader title="Công nợ học phí" />
+          <PageHeader icon={Wallet} title="Công nợ học phí" />
           <EmptyState
             icon={CalendarRange}
             title={data ? "Chưa có học kỳ nào" : "Không tìm thấy học kỳ"}
@@ -74,7 +74,7 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
   return (
     <PageTransition>
       <div className={WRAP}>
-        <PageHeader
+        <PageHeader icon={Wallet}
           title="Công nợ học phí"
           description="Phải thu tính từ các lớp sinh viên đang đăng ký × đơn giá tín chỉ của học kỳ."
           actions={
@@ -167,7 +167,7 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
               )
             ) : (
               <div className="space-y-4">
-                <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+                <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
                   <Table>
                     <TableHeader>
                       <TableRow>
@@ -231,7 +231,7 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
 
 function Tile({ label, value, hint, strong }: { label: string; value: number; hint?: string; strong?: boolean }) {
   return (
-    <div className={cn("rounded-xl border bg-surface p-4", strong && "border-primary bg-primary-subtle")}>
+    <div className={cn("rounded-2xl border bg-surface p-4", strong && "border-primary bg-primary-subtle")}>
       <dt className="text-xs text-muted-foreground">{label}</dt>
       <dd className={cn("mt-1 text-xl font-bold tabular-nums", strong && "text-primary")}>{formatVnd(value)}</dd>
       {hint && <dd className="text-xs text-muted-foreground">{hint}</dd>}

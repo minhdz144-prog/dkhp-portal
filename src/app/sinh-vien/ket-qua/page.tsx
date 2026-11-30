@@ -21,7 +21,7 @@ export default async function ResultsPage() {
     return (
       <PageTransition>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader title="Kết quả học tập" />
+          <PageHeader icon={GraduationCap} title="Kết quả học tập" />
           <EmptyState icon={GraduationCap} title="Chưa có kết quả học tập" description="Điểm sẽ hiện khi giảng viên nhập điểm học phần." />
         </div>
       </PageTransition>
@@ -32,7 +32,7 @@ export default async function ResultsPage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Kết quả học tập" description={`${t.student.code} · ${t.student.name} · ${t.student.majorName} · khóa ${t.student.cohort}`} />
+        <PageHeader icon={GraduationCap} title="Kết quả học tập" description={`${t.student.code} · ${t.student.name} · ${t.student.majorName} · khóa ${t.student.cohort}`} />
 
         {t.summary && (
           <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -43,7 +43,7 @@ export default async function ResultsPage() {
           </dl>
         )}
 
-        <section aria-labelledby="gpa-chart" className="rounded-xl border bg-surface p-4">
+        <section aria-labelledby="gpa-chart" className="rounded-2xl border bg-surface p-4">
           <h2 id="gpa-chart" className="mb-3 text-sm font-semibold">
             Điểm trung bình hệ 4 theo học kỳ
           </h2>
@@ -51,7 +51,7 @@ export default async function ResultsPage() {
             {chronological.map((s) => (
               <li key={s.code} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1">
                 <span className="text-xs font-medium tabular-nums">{fmt(s.term?.gpa4)}</span>
-                <span className="w-full max-w-12 rounded-t-md bg-primary" style={{ height: `${((s.term?.gpa4 ?? 0) / 4) * 100}%` }} aria-hidden="true" />
+                <span className="w-full max-w-12 rounded-t-lg bg-primary" style={{ height: `${((s.term?.gpa4 ?? 0) / 4) * 100}%` }} aria-hidden="true" />
                 <span className="w-full truncate text-center text-[11px] text-muted-foreground" title={s.name}>
                   {s.code.replace(/^\d{2}(\d{2})-\d{2}(\d{2})-/, "$1-$2 ")}
                 </span>
@@ -62,8 +62,8 @@ export default async function ResultsPage() {
 
         <div className="space-y-3">
           {t.semesters.map((s, i) => (
-            <details key={s.code} open={i < 2} className="group rounded-xl border bg-surface shadow-sm">
-              <summary className="flex cursor-pointer list-none flex-wrap items-center gap-x-4 gap-y-1 rounded-xl px-4 py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
+            <details key={s.code} open={i < 2} className="group rounded-2xl border bg-surface shadow-sm">
+              <summary className="flex cursor-pointer list-none flex-wrap items-center gap-x-4 gap-y-1 rounded-2xl px-4 py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
                 <span className="font-semibold">{s.name}</span>
                 <span className="text-sm text-muted-foreground tabular-nums">
                   TB học kỳ {fmt(s.term?.gpa4)} (hệ 4) · {fmt(s.term?.gpa10)} (hệ 10) · tích lũy {fmt(s.cumulative?.gpa4)}
@@ -114,9 +114,9 @@ export default async function ResultsPage() {
 
 function Stat({ label, value, hint, strong, warn }: { label: string; value: string; hint?: string; strong?: boolean; warn?: boolean }) {
   return (
-    <div className={cn("rounded-xl border bg-surface p-4", strong && "border-primary bg-primary-subtle")}>
+    <div className={cn("rounded-2xl border bg-surface p-4 shadow-xs sm:p-5", strong && "border-primary bg-gradient-to-br from-primary-subtle to-surface")}>
       <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd className={cn("mt-1 text-2xl font-bold tabular-nums", strong && "text-primary", warn && "text-warning")}>{value}</dd>
+      <dd className={cn("mt-1 text-3xl font-bold tracking-tight tabular-nums", strong && "text-primary", warn && "text-warning")}>{value}</dd>
       {hint && <dd className="text-xs text-muted-foreground">{hint}</dd>}
     </div>
   );

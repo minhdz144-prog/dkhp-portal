@@ -1,4 +1,4 @@
-import { BellOff } from "lucide-react";
+import { Bell, BellOff } from "lucide-react";
 import Link from "next/link";
 import { EmptyState } from "@/components/features/common/empty-state";
 import { PageHeader } from "@/components/features/shell/page-header";
@@ -13,7 +13,7 @@ export async function NotificationPage({ user }: { user: CurrentUser }) {
   const { items, unread } = await listMyNotifications(user, 100);
   return (
     <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
-      <PageHeader
+      <PageHeader icon={Bell}
         title="Thông báo của tôi"
         description="Thông báo cá nhân về đăng ký học phần, điểm và tài khoản. Tự xóa sau 90 ngày."
         actions={<MarkAllReadButton disabled={unread === 0} />}
@@ -21,7 +21,7 @@ export async function NotificationPage({ user }: { user: CurrentUser }) {
       {items.length === 0 ? (
         <EmptyState icon={BellOff} title="Chưa có thông báo nào" description="Khi bạn đăng ký học phần hoặc có điểm mới, thông báo sẽ hiện ở đây." />
       ) : (
-        <ul className="divide-y rounded-xl border bg-surface">
+        <ul className="divide-y rounded-2xl border bg-surface">
           {items.map((n) => {
             const content = (
               <>

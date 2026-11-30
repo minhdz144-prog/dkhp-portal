@@ -43,6 +43,35 @@ test("giảng viên: lớp được phân công → nhập điểm (tính ngay) 
   await expect(page.getByText(/Đã lưu điểm|Không có thay đổi/).last()).toBeVisible();
 });
 
+test("v4: tổng quan GV có dải chào (lời chào h1 + 3 số liệu) — Gđ 15", async ({ page }) => {
+  await page.goto("/giang-vien");
+  const hero = page.getByRole("main").getByRole("region", { name: /Xin chào/ });
+  await expect(hero.getByRole("heading", { level: 1 })).toContainText("Xin chào");
+  for (const label of ["Lớp đang dạy", "Hôm nay", "Chưa khóa điểm"]) {
+    await expect(hero.getByRole("term").filter({ hasText: label })).toBeVisible();
+  }
+  await expect(page.locator("h1")).toHaveCount(1);
+  // số lớp đang dạy = số thẻ lớp chưa hủy ở trang Lớp học phần
+  const taught = Number((await hero.getByRole("definition").first().innerText()).match(/\d+/)?.[0]);
+  await page.goto("/giang-vien/lop-hoc-phan");
+  const cards = page.locator('a[href^="/giang-vien/lop-hoc-phan/"]');
+  await expect(cards.first()).toBeVisible();
+  const cancelled = await cards.filter({ hasText: "Đã hủy" }).count();
+  expect(taught).toBe((await cards.count()) - cancelled);
+});
+
+test("v4: trang lớp có thanh tiến độ 'Đã nhập điểm' khớp số SV đủ điểm — Gđ 15", async ({ page }) => {
+  await page.goto("/giang-vien/lop-hoc-phan");
+  await page.locator('a[href^="/giang-vien/lop-hoc-phan/"]').first().click();
+  const bar = page.getByRole("progressbar", { name: "Đã nhập điểm" });
+  await expect(bar).toBeVisible();
+  const summary = (await page.getByText(/^Đủ điểm \d+\/\d+/).innerText()).match(/Đủ điểm (\d+)\/(\d+)/)!;
+  await expect(bar).toHaveAttribute("aria-valuenow", summary[1]);
+  await expect(bar).toHaveAttribute("aria-valuemax", summary[2]);
+  // thanh nằm NGOÀI bảng điểm (row nth(1) vẫn là SV đầu tiên — lecturer.spec/giang-vien.record)
+  expect(await bar.evaluate((el) => !!el.closest("table"))).toBe(false);
+});
+
 test("lịch dạy", async ({ page }) => {
   await page.goto("/giang-vien/lich-day");
   await expect(page.getByText("Tuần học hiện tại")).toBeVisible();

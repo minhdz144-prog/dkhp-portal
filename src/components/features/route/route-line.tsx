@@ -69,6 +69,7 @@ export function RouteLine({
 
 const LINE_BORDER = { 1: "border-line-1", 2: "border-line-2", 3: "border-line-3", 4: "border-line-4" } as const;
 const LINE_BG = { 1: "bg-line-1", 2: "bg-line-2", 3: "bg-line-3", 4: "bg-line-4" } as const;
+const LINE_TEXT = { 1: "text-line-1", 2: "text-line-2", 3: "text-line-3", 4: "text-line-4" } as const;
 
 /** Ga: ● đã qua · ◉ đang ở · ○ sắp tới · ⊘ bị chặn. Ô 16px để đường nối (2px) đi qua tâm. */
 export function StationDot({ state, line = 1, className }: { state: StationState; line?: 1 | 2 | 3 | 4; className?: string }) {
@@ -84,6 +85,8 @@ export function StationDot({ state, line = 1, className }: { state: StationState
         className,
       )}
     >
+      {/* v4: vòng sóng lan ra quanh ga đang ở (trang trí — giảm chuyển động thì đứng yên) */}
+      {state === "current" && <span className={cn("fx-ping -z-10", LINE_TEXT[line])} />}
       {state === "current" && <span className={cn("size-1.5 rounded-full", LINE_BG[line])} />}
       {state === "blocked" && <span className="h-0.5 w-2 rotate-45 rounded bg-destructive" />}
     </span>

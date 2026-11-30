@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BookOpenCheck, CalendarClock, SearchX } from "lucide-react";
+import { BookOpenCheck, CalendarClock, GraduationCap, SearchX, Wallet } from "lucide-react";
 import { Kicker, Masthead } from "@/components/brand/editorial";
 import { Logo } from "@/components/brand/logo";
 import { ThemeToggle } from "@/components/brand/theme-toggle";
@@ -7,6 +7,8 @@ import { EmptyState } from "@/components/features/common/empty-state";
 import { NewsCover } from "@/components/features/news/news-cover";
 import { RouteLine } from "@/components/features/route/route-line";
 import { ErrorState } from "@/components/features/common/error-state";
+import { AreaHero } from "@/components/features/shell/area-hero";
+import { bentoCell } from "@/components/features/shell/area-overview";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -28,11 +30,13 @@ const SWATCHES = [
   { name: "primary", className: "bg-primary", note: "Teal — nút, link, trạng thái chọn" },
   { name: "primary-subtle", className: "bg-primary-subtle", note: "Nền chip, hàng đang chọn" },
   { name: "coral", className: "bg-coral", note: "Nhấn thương hiệu (chỉ trang trí)" },
-  { name: "background", className: "bg-background border", note: "Nền trang ngà sáng" },
+  { name: "background", className: "bg-background border", note: "Nền trang xám lạnh + 2 vệt màu loang" },
   { name: "surface", className: "bg-surface border", note: "Mặt thẻ, bảng — tách lớp khỏi nền" },
   { name: "border", className: "bg-border", note: "Viền thẻ, đường phân cách" },
   { name: "line-1…4", className: "bg-[linear-gradient(90deg,var(--line-1)_25%,var(--line-2)_25%_50%,var(--line-3)_50%_75%,var(--line-4)_75%)]", note: "Màu tuyến: bản đồ, dòng thời gian" },
   { name: "muted", className: "bg-muted", note: "Nền phụ" },
+  { name: "spotlight → spotlight-2", className: "bg-gradient-to-br from-spotlight to-spotlight-2", note: "Dải chào trang tổng quan (vùng tối .inverse)" },
+  { name: "sidebar", className: "bg-sidebar", note: "Sidebar + menu điện thoại (vùng tối .inverse)" },
   { name: "success", className: "bg-success", note: "Thành công" },
   { name: "warning", className: "bg-warning", note: "Cảnh báo" },
   { name: "danger", className: "bg-danger", note: "Lỗi" },
@@ -76,16 +80,28 @@ export default function DesignSystemPage() {
           </p>
         </div>
 
-        <Section title="Ngôn ngữ v3 — App hiện đại">
-          <p className="max-w-2xl text-sm text-muted-foreground">
-            Một họ chữ sans, nền ngà sáng → thẻ trắng viền mảnh, hình tuyến – ga vẽ từ dữ liệu thật.
-            <strong className="font-semibold text-foreground">Một nút chính mỗi màn</strong> (màu teal); hành động phụ dùng nút{" "}
-            <code className="rounded bg-muted px-1.5 py-0.5">secondary</code>. 8 nguyên tắc:{" "}
-            <code className="rounded bg-muted px-1.5 py-0.5">docs/DESIGN.md</code> mục 0.
+        <Section title="Ngôn ngữ v4 — làm mới hẳn (Gđ 15)">
+          <p className="max-w-3xl text-sm text-muted-foreground">
+            Nền xám lạnh có vệt màu loang → thẻ trắng bo 20px, bóng mềm nhiều lớp; vùng tối (sidebar, menu điện thoại, dải chào)
+            dùng lớp <code className="rounded bg-muted px-1.5 py-0.5">.inverse</code> (chữ phụ sáng, vòng focus trắng).{" "}
+            <strong className="font-semibold text-foreground">Một nút chính mỗi màn</strong> (teal). Hiệu ứng trang trí{" "}
+            <strong className="font-semibold text-foreground">tự dừng trong ≤ 5 giây</strong> (WCAG 2.2.2), chỉ đổi transform/opacity; bật
+            “giảm chuyển động” thì đứng yên. Chi tiết: <code className="rounded bg-muted px-1.5 py-0.5">docs/DESIGN.md</code> mục 0.
           </p>
-          <Masthead headingLevel={2} edition="Cổng đào tạo · Trường ĐH Nguyễn Tất Thành" title="Thông báo đào tạo" lead="Đầu trang: dòng nhỏ (ấn phẩm · ngày) → tiêu đề → mô tả." />
-          <div className="grid gap-8 lg:grid-cols-[2fr_1fr]">
-            <div className="space-y-3">
+          <AreaHero
+            headingLevel={2}
+            id="mau-dai-chao"
+            kicker="Khu vực Sinh viên · thứ hai, 30/11/2026"
+            title="Xin chào, Nguyễn Văn A"
+            intro="Dải chào đầu trang tổng quan: lời chào là tiêu đề duy nhất, tối đa 3 ô số liệu."
+            stats={[
+              { icon: GraduationCap, label: "Tín chỉ tích lũy", value: "96 / 150" },
+              { icon: BookOpenCheck, label: "Học kỳ này", value: "6 lớp · 18 tín chỉ" },
+              { icon: Wallet, label: "Học phí", value: "Đã đủ" },
+            ]}
+          />
+          <div className="grid gap-4 lg:grid-cols-3">
+            <div className={`${bentoCell} space-y-3 lg:col-span-2`}>
               <Kicker>Lộ trình của bạn</Kicker>
               <RouteLine
                 label="Ví dụ tuyến 8 học kỳ"
@@ -93,16 +109,17 @@ export default function DesignSystemPage() {
               />
             </div>
             <div className="grid grid-cols-2 gap-3">
-              <NewsCover category="dao-tao" publishedAt="2026-11-04T02:00:00Z" text="thông báo số 357/TB-NTT ngày 04/11/2026" className="aspect-[4/3] rounded-lg" />
-              <NewsCover category="tot-nghiep" publishedAt="2026-09-25T02:00:00Z" className="aspect-[4/3] rounded-lg" />
+              <NewsCover category="dao-tao" publishedAt="2026-11-04T02:00:00Z" text="thông báo số 357/TB-NTT ngày 04/11/2026" className="aspect-[4/3] rounded-2xl" />
+              <NewsCover category="tot-nghiep" publishedAt="2026-09-25T02:00:00Z" className="aspect-[4/3] rounded-2xl" />
             </div>
           </div>
+          <Masthead headingLevel={2} edition="Cổng đào tạo · Trường ĐH Nguyễn Tất Thành" title="Thông báo đào tạo" lead="Đầu trang công khai: dòng nhỏ (ấn phẩm · ngày) → tiêu đề → mô tả." />
         </Section>
 
         <Section title="Màu sắc">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {SWATCHES.map((s) => (
-              <div key={s.name} className="overflow-hidden rounded-lg border bg-card shadow-sm">
+              <div key={s.name} className="overflow-hidden rounded-2xl border bg-card shadow-xs">
                 <div className={`h-16 ${s.className}`} />
                 <div className="p-3">
                   <p className="font-mono text-sm font-medium">{s.name}</p>
@@ -198,7 +215,7 @@ export default function DesignSystemPage() {
         </Section>
 
         <Section title="Màu học phần — thời khóa biểu">
-          <div className="overflow-x-auto rounded-xl border bg-card p-3">
+          <div className="overflow-x-auto rounded-2xl border bg-card p-3">
             <div className="grid min-w-[640px] grid-cols-5 gap-2">
               {["Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6"].map((d, day) => (
                 <div key={d} className="space-y-2">

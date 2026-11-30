@@ -55,7 +55,7 @@ export function LotteryVerify({ periodId }: { periodId: string }) {
   const allOk = outcome?.checks.every((c) => c.ok) ?? false;
 
   return (
-    <section aria-labelledby="tu-kiem" className="space-y-3 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="tu-kiem" className="space-y-3 rounded-2xl border bg-surface p-4">
       <h2 id="tu-kiem" className="flex items-center gap-2 text-base font-semibold">
         <ShieldCheck className="size-5 text-primary" aria-hidden="true" /> Tự kiểm tra bốc thăm
       </h2>

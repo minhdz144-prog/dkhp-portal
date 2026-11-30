@@ -46,7 +46,7 @@ export function ReceiptPanel({ periodId, periodName, wish }: { periodId: string;
   };
 
   return (
-    <section aria-labelledby="bien-nhan" className="space-y-2 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="bien-nhan" className="space-y-2 rounded-2xl border bg-surface p-4">
       <h3 id="bien-nhan" className="text-sm font-semibold">
         Biên nhận nguyện vọng
       </h3>

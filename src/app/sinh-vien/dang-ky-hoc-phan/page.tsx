@@ -1,4 +1,4 @@
-import { CalendarX2 } from "lucide-react";
+import { BookOpenCheck, CalendarX2 } from "lucide-react";
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { EmptyState } from "@/components/features/common/empty-state";
@@ -26,7 +26,7 @@ export default async function RegistrationPage() {
     return (
       <PageTransition>
         <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-          <PageHeader title="Đăng ký học phần" />
+          <PageHeader icon={BookOpenCheck} title="Đăng ký học phần" />
           <EmptyState
             icon={CalendarX2}
             title="Chưa có học kỳ để đăng ký"
@@ -41,7 +41,7 @@ export default async function RegistrationPage() {
     <PageTransition>
       <div className="mx-auto w-full max-w-7xl space-y-6 p-4 sm:p-6">
         <FirstVisitHint screen="dang-ky-hoc-phan" />
-        <PageHeader
+        <PageHeader icon={BookOpenCheck}
           title="Đăng ký học phần"
           description={`${board.semester.name} · ${board.student.studentCode}${board.student.semesterIndex ? ` · học kỳ thứ ${board.student.semesterIndex} của khóa ${board.student.cohort}` : ""} · ${board.semester.minCredits}–${board.semester.maxCredits} tín chỉ`}
         />

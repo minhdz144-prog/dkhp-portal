@@ -192,7 +192,11 @@ export async function recordGuide(browser: Browser, opts: GuideOptions, body: (r
       },
       async point(locator) {
         await locator.scrollIntoViewIfNeeded();
-        await locator.hover({ position: { x: 3, y: 3 } });
+        // Gđ 15: điểm (3, 3) nằm NGOÀI góc bo 20px của thẻ v4 → phần tử cha nhận cú rê (Playwright báo "intercepts pointer
+        // events"). Lấy điểm gần góc trên-trái nhưng TRONG phần bo: lùi vào 30% bán kính tối đa (14px), không quá nửa cạnh.
+        const box = await locator.boundingBox();
+        const inset = (side: number) => Math.max(3, Math.min(14, side / 2));
+        await locator.hover({ position: box ? { x: inset(box.width), y: inset(box.height) } : { x: 3, y: 3 } });
       },
     };
     try {

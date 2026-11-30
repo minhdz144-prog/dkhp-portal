@@ -14,6 +14,23 @@ test("bảng điều khiển + nhật ký", async ({ page }) => {
   await shot(page, "31-pdt-nhat-ky");
 });
 
+test("v4: bảng điều khiển có dải chào (h1 'Xin chào' + câu dấu hiệu của check-guard), KPI có chip biểu tượng — Gđ 15", async ({ page }) => {
+  await page.goto("/quan-tri");
+  const hero = page.getByRole("main").getByRole("region", { name: /Xin chào/ });
+  await expect(hero.getByRole("heading", { level: 1 })).toContainText("Xin chào");
+  // scripts/check-guard.ts dò câu này để biết NỘI DUNG trang quản trị có lộ không — mất câu = guard đỏ
+  await expect(hero).toContainText("Thiết lập học kỳ, mở lớp học phần");
+  await expect(page.locator("h1")).toHaveCount(1);
+  // dải chào PĐT KHÔNG lặp nhãn KPI (ui-v3.spec khoanh nhãn KPI trong <dl> — strict mode)
+  await expect(hero.locator("dl")).toHaveCount(0);
+  const kpis = page.getByRole("main").locator("dl").first().locator(":scope > div");
+  await expect(kpis).toHaveCount(4);
+  for (const kpi of await kpis.all()) {
+    await expect(kpi.locator('svg[aria-hidden="true"]')).toHaveCount(1);
+  }
+  await expect(page.locator('main [data-slot="button"][data-variant="default"]').filter({ visible: true })).toHaveCount(0);
+});
+
 test("học phần: thêm → sửa → xóa qua hộp thoại", async ({ page }) => {
   await page.goto("/quan-tri/hoc-phan");
   const dialog = await openDialog(page, page.getByRole("button", { name: "Thêm học phần" }).first());

@@ -1,3 +1,4 @@
+import { CalendarDays } from "lucide-react";
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { EmptyState } from "@/components/features/common/empty-state";
@@ -17,7 +18,7 @@ export default async function LecturerSchedulePage() {
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <PageHeader title="Lịch dạy" description={data ? data.semester.name : "Lịch dạy của học kỳ hiện tại."} />
+        <PageHeader icon={CalendarDays} title="Lịch dạy" description={data ? data.semester.name : "Lịch dạy của học kỳ hiện tại."} />
         {data ? (
           <TimetableView data={data} icsHref="/giang-vien/lich-day/lich.ics" emptyTitle="Chưa được phân công lớp" emptyDescription="Học kỳ này bạn chưa được phân công lớp học phần nào." />
         ) : (

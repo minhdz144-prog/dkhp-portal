@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { AUTH, cancelAllEnrollments, shot } from "./helpers";
+import { AUTH, cancelAllEnrollments, shot, waitForHydration } from "./helpers";
 
 /**
  * Luồng chính của khóa luận: sinh viên đăng ký → xem cảnh báo → gửi → hủy (HOÀN TÁC, không đổi dữ liệu demo).
@@ -107,6 +107,21 @@ test("thời khóa biểu, kết quả học tập, tiến độ CTĐT, tài kho
   await page.getByLabel("Nhập lại mật khẩu mới").fill("khac");
   await page.getByRole("button", { name: "Đổi mật khẩu" }).click();
   await expect(page.getByText("Mật khẩu mới tối thiểu 8 ký tự.")).toBeVisible();
+});
+
+test("v4: nút Bỏ chọn nói rõ lớp nào, không aria-pressed (Gđ 15, red team #20)", async ({ page }) => {
+  await page.goto("/sinh-vien/dang-ky-hoc-phan");
+  const pick = page.getByRole("button", { name: "Chọn lớp IT3201-03" });
+  await waitForHydration(pick);
+  await pick.click(); // chỉ CHỌN, không gửi → không đổi dữ liệu
+  const unpick = page.getByRole("button", { name: "Bỏ chọn lớp IT3201-03", exact: true });
+  await expect(unpick).toBeVisible();
+  // nút Chọn / Bỏ chọn là 2 nút KHÁC NHAU thay chỗ nhau (không phải 1 nút bật/tắt) → không mang aria-pressed
+  await expect(unpick).not.toHaveAttribute("aria-pressed");
+  await expect(page.locator("li").filter({ hasText: "IT3201-03" }).filter({ has: unpick }).first()).toBeVisible();
+  await unpick.click();
+  await expect(pick).toBeVisible();
+  await expect(pick).not.toHaveAttribute("aria-pressed");
 });
 
 test("sinh viên không vào được khu quản trị", async ({ page }) => {

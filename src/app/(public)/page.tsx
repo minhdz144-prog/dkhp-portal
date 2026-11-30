@@ -129,7 +129,7 @@ function LookupCards({ counts }: { counts?: Record<LookupHref, number> }) {
   return (
     <ul className="grid gap-4 md:grid-cols-3">
       {lookups.map(({ href, title, text, icon: Icon, unit }) => (
-        <li key={href} className={cn(bentoCell, "group relative flex gap-4 transition-shadow hover:shadow-md")}>
+        <li key={href} className={cn(bentoCell, "group relative flex gap-4")}>
           <Icon className="mt-0.5 size-6 shrink-0 text-primary" strokeWidth={1.75} aria-hidden="true" />
           <div>
             <Link href={href} className="font-semibold after:absolute after:inset-0 group-hover:underline focus-visible:outline-none group-focus-within:underline">

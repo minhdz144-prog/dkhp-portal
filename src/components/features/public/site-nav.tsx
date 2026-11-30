@@ -7,9 +7,9 @@ import { NAV_TRANSITION } from "@/components/features/shell/page-transition";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { isNavActive, PUBLIC_NAV } from "@/lib/public-nav";
 
-// v3 (T7.02): menu dạng viên thuốc — mục đang xem nền phụ + chữ màu chữ chính
+// v3 (T7.02): menu dạng viên thuốc; v4 (Gđ 15): mục đang xem nền teal nhạt + chữ teal (primary trên primary-subtle ≥ 4.5:1)
 const linkClass =
-  "inline-flex h-9 items-center gap-1 rounded-full px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-surface-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 aria-[current=page]:bg-surface-muted aria-[current=page]:text-foreground data-[active=true]:bg-surface-muted data-[active=true]:text-foreground";
+  "inline-flex h-9 items-center gap-1 rounded-full px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-surface-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 aria-[current=page]:bg-primary-subtle aria-[current=page]:font-semibold aria-[current=page]:text-primary data-[active=true]:bg-primary-subtle data-[active=true]:text-primary";
 
 /** Menu desktop (≥ xl — T8.02: 7 mục không vừa ở lg). Client Component chỉ vì cần `usePathname` để đánh dấu mục đang xem. */
 function SiteNavItems({ pathname }: { pathname: string }) {

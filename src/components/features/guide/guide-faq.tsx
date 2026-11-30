@@ -7,7 +7,7 @@ import { GUIDE_FAQ } from "@/lib/guide/faq";
  */
 export function GuideFaq() {
   return (
-    <div className="divide-y rounded-xl border bg-surface">
+    <div className="divide-y rounded-2xl border bg-surface">
       {GUIDE_FAQ.map((f) => (
         <details key={f.id} id={`hoi-${f.id}`} className="group px-4 sm:px-5">
           <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 rounded-sm py-3 font-medium focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none [&::-webkit-details-marker]:hidden">

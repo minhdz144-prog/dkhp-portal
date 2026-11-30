@@ -27,7 +27,7 @@ export default function FirstPasswordPage() {
             Mật khẩu được cấp chỉ dùng để vào lần đầu. Hãy đặt mật khẩu của riêng bạn để dùng tiếp — trang này chờ bạn tối đa 30 phút
             kể từ lúc đăng nhập.
           </p>
-          <div className="mt-6 rounded-xl border bg-surface p-5 shadow-xs sm:p-6">
+          <div className="mt-6 rounded-2xl border bg-surface p-5 shadow-xs sm:p-6">
             <FirstPasswordForm />
           </div>
         </div>

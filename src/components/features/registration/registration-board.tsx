@@ -254,7 +254,7 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
           tabIndex={-1}
           aria-live="polite"
           aria-label="Kết quả đăng ký"
-          className={cn("rounded-xl border p-4 outline-none focus-visible:ring-2 focus-visible:ring-ring", allOk ? "border-success/30 bg-success-subtle" : "border-warning/40 bg-warning-subtle")}
+          className={cn("rounded-2xl border p-4 outline-none focus-visible:ring-2 focus-visible:ring-ring", allOk ? "border-success/30 bg-success-subtle" : "border-warning/40 bg-warning-subtle")}
         >
           <div className="mb-2 flex items-center justify-between gap-3">
             <h2 className="flex items-center gap-2 text-sm font-semibold">
@@ -314,7 +314,7 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
           </div>
 
           {visibleCourses.length === 0 ? (
-            <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed bg-card px-6 py-12 text-center">
+            <div className="flex flex-col items-center gap-3 rounded-2xl border border-dashed bg-card px-6 py-12 text-center">
               <SearchX className="size-8 text-muted-foreground" aria-hidden="true" />
               <p className="font-semibold">Không có lớp phù hợp bộ lọc</p>
               <Button
@@ -361,9 +361,9 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
 
         <TabsContent value="da-dang-ky" className="mt-4">
           {enrolledSections.length === 0 ? (
-            <p className="rounded-xl border border-dashed p-8 text-center text-sm text-muted-foreground">Bạn chưa đăng ký lớp nào trong học kỳ này.</p>
+            <p className="rounded-2xl border border-dashed p-8 text-center text-sm text-muted-foreground">Bạn chưa đăng ký lớp nào trong học kỳ này.</p>
           ) : (
-            <ul className="divide-y rounded-xl border bg-surface">
+            <ul className="divide-y rounded-2xl border bg-surface shadow-xs">
               {enrolledSections.map((s) => {
                 const c = courseById.get(s.courseId)!;
                 return (
@@ -393,7 +393,7 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
         <aside
           aria-label="Thời khóa biểu xem trước"
           className={cn(
-            "space-y-3 max-xl:mt-4 xl:flex xl:min-h-0 xl:flex-1 xl:flex-col xl:rounded-xl xl:border xl:bg-surface xl:p-3 xl:shadow-xs",
+            "space-y-3 max-xl:mt-4 xl:flex xl:min-h-0 xl:flex-1 xl:flex-col xl:rounded-2xl xl:border xl:bg-surface xl:p-3 xl:shadow-xs",
             tab !== "tkb" && "max-xl:hidden",
           )}
         >
@@ -415,7 +415,7 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
 
         {/* Thanh tín chỉ + nút chính: dưới xl dính đáy (trên bottom nav ở mobile); ≥ xl nằm cuối cột phải */}
         <section aria-label="Tổng tín chỉ" className="sticky bottom-20 z-20 max-xl:mt-5 md:bottom-4 xl:static">
-        <div className="flex flex-wrap items-center gap-3 rounded-xl border bg-surface/95 p-3 shadow-lg backdrop-blur sm:p-4 xl:shadow-xs">
+        <div className="flex flex-wrap items-center gap-3 rounded-2xl border bg-surface/95 p-3 shadow-lg backdrop-blur sm:p-4 xl:shadow-sm">
           <div className="min-w-0 flex-1">
             <p className="text-sm">
               <span className={cn("text-lg font-bold tabular-nums", overMax && "text-destructive")}>{totalCredits}</span>
@@ -468,7 +468,7 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
               const c = courseById.get(s.courseId)!;
               const v = plannedViolations.get(s.id) ?? [];
               return (
-                <li key={s.id} className="rounded-lg border p-3 text-sm">
+                <li key={s.id} className="rounded-xl border p-3 text-sm">
                   <p className="font-medium">
                     <span className="font-mono">{s.code}</span> · {c.name} <span className="text-muted-foreground tabular-nums">({c.credits} TC)</span>
                   </p>
@@ -483,7 +483,7 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
             })}
           </ul>
           {(hasBlocking || plannedSections.some((s) => (plannedViolations.get(s.id)?.length ?? 0) > 0)) && (
-            <p role="alert" className="rounded-lg bg-warning-subtle px-3 py-2 text-sm">
+            <p role="alert" className="rounded-xl bg-warning-subtle px-3 py-2 text-sm">
               Có lớp đang vi phạm luật đăng ký — các lớp này sẽ bị từ chối. Bạn vẫn có thể gửi để đăng ký các lớp còn lại.
             </p>
           )}

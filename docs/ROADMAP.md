@@ -63,7 +63,8 @@
 - [x] **Giai đoạn 14 — Học phí + thanh toán VNPay sandbox** (Minh giao 29/11, nhánh `hoc-phi` — ✅ 30/11 đã gộp `master`): học phí tạm tính (đơn giá 1 tín chỉ + hạn nộp) · công nợ chỉ đọc (phiếu báo SV, công nợ PĐT + CSV) · thanh toán VNPay sandbox (1 hàm xác nhận cho IPN/trả về/querydr, lệnh chờ không kẹt, hoàn tay, đối soát). Đã trả thẻ thử với VNPay sandbox THẬT ở máy (30/11); querydr của sandbox trả lỗi 99 phía VNPay.
   - [x] P1 học phí tạm tính (đơn giá + hạn nộp của học kỳ, "N TC × đơn giá" ở trang đăng ký).
   - [x] P2 công nợ CHỈ ĐỌC (phiếu báo SV in được, công nợ PĐT + CSV) — **điểm cắt 1: deploy được P1 + P2**.
-  - [ ] P3 thanh toán VNPay sandbox — mã + kiểm thử XONG bằng cổng giả lập (E2E E9–E18, đột biến 15/15); CÒN spike với sandbox thật (cần mã sandbox của Minh) trước khi gộp `master`.
+  - [x] P3 thanh toán VNPay sandbox — cổng giả lập (E2E E9–E18, đột biến 15/15) + spike sandbox THẬT 30/11 đạt (chuỗi trả về + IPN thật trên https://nttsite.site).
+- [ ] **Giai đoạn 15 — Giao diện v4 "làm mới hẳn"** (Minh chọn hướng B 30/11 sau góp ý người dùng thật; nhánh `ui-v4`, chưa gộp `master`) — `AreaHero` dải chào 3 vai trò, vùng tối `.inverse`, primitive v4, hiệu ứng CSS hữu hạn ≤ 5 s (WCAG 2.2.2), tương phản lớp chồng đo bằng `blend()`; đăng nhập 2 cột; phần dưới slide trang chủ CẮT theo kế hoạch — `plans/261130-1729-giao-dien-v4/plan.md`, TASKS T15.01–T15.06. Còn: E2E lượt 2, 18 video, ảnh v4, Minh duyệt gộp + lên bản thật, Lighthouse (Minh đo tay).
 - **Điểm kiểm tra:** tổng duyệt bảo vệ với link demo ổn định.
 
 ---

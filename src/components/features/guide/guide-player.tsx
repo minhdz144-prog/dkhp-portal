@@ -212,7 +212,7 @@ export function GuidePlayer({
               ref={frameRef}
               style={frameStyle}
               className={cn(
-                "relative mx-auto w-full scroll-mt-20 overflow-hidden rounded-xl border bg-surface-muted",
+                "relative mx-auto w-full scroll-mt-20 overflow-hidden rounded-2xl border bg-surface-muted",
                 dt ? "aspect-(--ar-dt) max-w-(--max-w-dt) md:aspect-(--ar-may) md:max-w-none" : "aspect-(--ar-may)",
               )}
             >

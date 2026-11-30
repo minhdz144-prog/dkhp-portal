@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { BookPlus, SearchX } from "lucide-react";
+import { BookPlus, BookText, SearchX } from "lucide-react";
 import Link from "next/link";
 import { CourseFormDialog } from "@/components/features/admin/course/course-form-dialog";
 import { DeleteCourseButton } from "@/components/features/admin/course/delete-course-button";
 import { Pagination } from "@/components/features/admin/data-table/pagination";
 import { SearchForm } from "@/components/features/admin/data-table/search-form";
 import { EmptyState } from "@/components/features/common/empty-state";
+import { PageHeader } from "@/components/features/shell/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -37,15 +38,12 @@ export default async function CoursesPage({ searchParams }: PageProps<"/quan-tri
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
-        <header className="flex flex-wrap items-end justify-between gap-4">
-          <div className="space-y-1">
-            <h1 className="text-2xl font-bold tracking-tight">Học phần</h1>
-            <p className="text-sm text-muted-foreground">
-              Danh mục học phần, số tín chỉ và học phần tiên quyết — dùng khi mở lớp và kiểm tra đăng ký.
-            </p>
-          </div>
-          <CourseFormDialog courseOptions={courseOptions} facultyOptions={facultyOptions} />
-        </header>
+        <PageHeader
+          icon={BookText}
+          title="Học phần"
+          description="Danh mục học phần, số tín chỉ và học phần tiên quyết — dùng khi mở lớp và kiểm tra đăng ký."
+          actions={<CourseFormDialog courseOptions={courseOptions} facultyOptions={facultyOptions} />}
+        />
 
         <SearchForm defaultValue={query.q} placeholder="Tìm theo mã hoặc tên học phần…" label="Tìm học phần" />
 
@@ -71,7 +69,7 @@ export default async function CoursesPage({ searchParams }: PageProps<"/quan-tri
           )
         ) : (
           <div className="space-y-4">
-            <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+            <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
               <Table>
                 <TableHeader>
                   <TableRow>

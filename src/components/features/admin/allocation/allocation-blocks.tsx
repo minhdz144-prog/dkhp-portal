@@ -37,7 +37,7 @@ const tierText = (tier: string | number) => (Number(tier) === 0 ? "Cả đợt" 
 export function RunOverview({ run }: { run: RunSummary }) {
   const r = run.randomness;
   return (
-    <section aria-labelledby="lan-chay" className="space-y-2 rounded-xl border bg-surface p-4">
+    <section aria-labelledby="lan-chay" className="space-y-2 rounded-2xl border bg-surface p-4">
       <h2 id="lan-chay" className="text-base font-semibold">
         Danh sách đã chốt · {RUN_STATUS_LABEL[run.status] ?? run.status}
       </h2>
@@ -75,7 +75,7 @@ export function DemandTable({ rows }: { rows: DemandRow[] }) {
       {rows.length === 0 ? (
         <p className="text-sm text-muted-foreground">Chưa có nguyện vọng nào.</p>
       ) : (
-        <div className="overflow-hidden rounded-xl border bg-card">
+        <div className="overflow-hidden rounded-2xl border bg-card">
           <Table>
             <TableHeader>
               <TableRow>
@@ -127,7 +127,7 @@ export function RunStats({ run }: { run: RunSummary }) {
           ["Có phương án hòa", String(s.studentsWithTies)],
           ["Bị cắt tìm kiếm", String(s.truncated)],
         ].map(([k, v]) => (
-          <div key={k} className="rounded-xl border bg-surface p-3">
+          <div key={k} className="rounded-2xl border bg-surface p-3">
             <dt className="text-xs text-muted-foreground">{k}</dt>
             <dd className="text-lg font-semibold tabular-nums">{v}</dd>
           </div>
@@ -190,7 +190,7 @@ export async function ResultsTable({ periodId, runId, query }: { periodId: strin
           Lọc
         </Button>
       </form>
-      <div className="overflow-x-auto rounded-xl border bg-card">
+      <div className="overflow-x-auto rounded-2xl border bg-card">
         <Table>
           <TableHeader>
             <TableRow>

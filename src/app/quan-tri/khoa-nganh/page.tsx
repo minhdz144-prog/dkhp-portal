@@ -1,4 +1,4 @@
-import { ExternalLink } from "lucide-react";
+import { Building2, ExternalLink } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MajorDialog } from "@/components/features/admin/catalog/major-dialog";
@@ -26,7 +26,7 @@ export default async function CatalogPage({ searchParams }: PageProps<"/quan-tri
   return (
     <PageTransition>
       <div className="mx-auto w-full max-w-6xl space-y-8 p-4 sm:p-6">
-        <PageHeader title="Khoa – ngành" description="Đơn vị đào tạo và ngành. Gán ngành cho khoa để trang Khoa/Viện công khai hiển thị đúng." />
+        <PageHeader icon={Building2} title="Khoa – ngành" description="Đơn vị đào tạo và ngành. Gán ngành cho khoa để trang Khoa/Viện công khai hiển thị đúng." />
 
         <section aria-labelledby="nganh" className="space-y-3">
           <div className="flex flex-wrap items-end justify-between gap-3">
@@ -43,7 +43,7 @@ export default async function CatalogPage({ searchParams }: PageProps<"/quan-tri
               </Button>
             </form>
           </div>
-          <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+          <div className="overflow-hidden rounded-2xl border bg-card shadow-xs">
             <Table>
               <TableHeader>
                 <TableRow>
@@ -92,7 +92,7 @@ export default async function CatalogPage({ searchParams }: PageProps<"/quan-tri
           </h2>
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {faculties.map((f) => (
-              <li key={f.id} className="flex items-start gap-3 rounded-xl border bg-surface p-4 text-sm">
+              <li key={f.id} className="flex items-start gap-3 rounded-2xl border bg-surface p-4 text-sm">
                 <div className="min-w-0 flex-1">
                   <p className="font-medium">{f.name}</p>
                   <p className="text-xs text-muted-foreground">
