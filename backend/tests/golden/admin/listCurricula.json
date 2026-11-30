@@ -1,0 +1,96 @@
+{
+  "fn": "listCurricula",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "id": "6af4b978edf4593a36747405",
+      "majorCode": "7480201",
+      "majorName": "Công nghệ thông tin",
+      "cohort": 2026,
+      "totalCredits": 124,
+      "semesters": 8,
+      "courses": 43,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1lP1XSmy-4HXvFEQyyuh5Q3ta9YcN6fd_/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a36747404",
+      "majorCode": "7480201",
+      "majorName": "Công nghệ thông tin",
+      "cohort": 2025,
+      "totalCredits": 124,
+      "semesters": 8,
+      "courses": 43,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1lP1XSmy-4HXvFEQyyuh5Q3ta9YcN6fd_/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a36747403",
+      "majorCode": "7480201",
+      "majorName": "Công nghệ thông tin",
+      "cohort": 2024,
+      "totalCredits": 124,
+      "semesters": 8,
+      "courses": 43,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1lP1XSmy-4HXvFEQyyuh5Q3ta9YcN6fd_/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a36747402",
+      "majorCode": "7480201",
+      "majorName": "Công nghệ thông tin",
+      "cohort": 2023,
+      "totalCredits": 124,
+      "semesters": 8,
+      "courses": 43,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1lP1XSmy-4HXvFEQyyuh5Q3ta9YcN6fd_/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a36747401",
+      "majorCode": "7480103",
+      "majorName": "Kỹ thuật phần mềm",
+      "cohort": 2026,
+      "totalCredits": 123,
+      "semesters": 8,
+      "courses": 44,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1a5vwAL8FOUxYy4lCsjlErsuFYv-Rla3F/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a36747400",
+      "majorCode": "7480103",
+      "majorName": "Kỹ thuật phần mềm",
+      "cohort": 2025,
+      "totalCredits": 123,
+      "semesters": 8,
+      "courses": 44,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1a5vwAL8FOUxYy4lCsjlErsuFYv-Rla3F/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a367473ff",
+      "majorCode": "7480103",
+      "majorName": "Kỹ thuật phần mềm",
+      "cohort": 2024,
+      "totalCredits": 123,
+      "semesters": 8,
+      "courses": 44,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1a5vwAL8FOUxYy4lCsjlErsuFYv-Rla3F/view?usp=sharing"
+    },
+    {
+      "id": "6af4b978edf4593a367473fe",
+      "majorCode": "7480103",
+      "majorName": "Kỹ thuật phần mềm",
+      "cohort": 2023,
+      "totalCredits": 123,
+      "semesters": 8,
+      "courses": 44,
+      "source": "mo-phong",
+      "officialUrl": "https://drive.google.com/file/d/1a5vwAL8FOUxYy4lCsjlErsuFYv-Rla3F/view?usp=sharing"
+    }
+  ]
+}

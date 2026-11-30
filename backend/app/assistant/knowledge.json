@@ -1,0 +1,137 @@
+{
+  "source": "src/lib/guide/content.ts + faq.ts — sinh bằng `npm run assistant:knowledge`, KHÔNG sửa tay",
+  "items": [
+    {
+      "id": "dang-nhap",
+      "kind": "guide",
+      "title": "Đăng nhập",
+      "summary": "Dùng mã sinh viên (hoặc mã giảng viên) và mật khẩu Ntt.site được cấp.",
+      "steps": [
+        "Mở trang Đăng nhập: Bấm Đăng nhập ở góc trên của trang chủ.",
+        "Nhập mã: Gõ mã sinh viên hoặc mã giảng viên vào ô đầu tiên.",
+        "Nhập mật khẩu: Gõ mật khẩu Ntt.site được cấp — không dùng mật khẩu cổng của trường.",
+        "Vào trang Tổng quan: Bấm Đăng nhập. Trang Tổng quan hiện lịch đăng ký, buổi học hôm nay và lộ trình của bạn."
+      ],
+      "href": "/huong-dan#dang-nhap"
+    },
+    {
+      "id": "dang-ky-hoc-phan",
+      "kind": "guide",
+      "title": "Đăng ký học phần",
+      "summary": "Chọn lớp, xem trước lỗi và thời khóa biểu ngay trên màn hình, rồi gửi một lần.",
+      "steps": [
+        "Xem đợt đăng ký: Dải trên cùng cho biết đợt đang mở và còn bao lâu thì đóng.",
+        "Chọn lớp: Bấm Chọn ở lớp muốn học. Lớp trùng lịch, thiếu môn tiên quyết hay vượt tín chỉ được báo ngay, trước khi gửi.",
+        "Xem trước thời khóa biểu: Lớp đang chọn hiện ngay trên thời khóa biểu xem trước, cạnh các lớp đã đăng ký.",
+        "Gửi đăng ký: Bấm Đăng ký rồi xác nhận. Hệ thống kiểm tra lại từng lớp và báo kết quả từng lớp.",
+        "Hủy khi đổi ý: Mở thẻ Đã đăng ký và bấm Hủy đăng ký — được hủy tới hạn hủy của đợt."
+      ],
+      "href": "/huong-dan#dang-ky-hoc-phan"
+    },
+    {
+      "id": "xep-tkb-tu-dong",
+      "kind": "guide",
+      "title": "Xếp thời khóa biểu tự động",
+      "summary": "Để hệ thống tìm các cách xếp lớp không trùng lịch theo ngày bạn muốn nghỉ.",
+      "steps": [
+        "Mở thẻ Xếp tự động: Hệ thống tìm sẵn các cách xếp không trùng lịch cho học phần trong kế hoạch học kỳ.",
+        "Chọn ngày muốn trống: Chọn thứ muốn nghỉ; các phương án được xếp lại. Không trống được ngày đó thì hệ thống nói rõ lý do.",
+        "So sánh phương án: Mỗi phương án ghi số buổi, ngày trống và giờ chờ giữa các buổi.",
+        "Áp dụng phương án: Bấm Áp dụng: các lớp được đưa vào danh sách đang chọn. Kiểm tra lại rồi gửi đăng ký như thường lệ."
+      ],
+      "href": "/huong-dan#xep-tkb-tu-dong"
+    },
+    {
+      "id": "hang-cho",
+      "kind": "guide",
+      "title": "Danh sách chờ",
+      "summary": "Lớp đã đầy vẫn có thể xếp hàng — có người hủy, chỗ được chuyển cho người đầu hàng.",
+      "steps": [
+        "Gặp lớp đã đầy: Lớp hết chỗ có nút Vào danh sách chờ thay cho nút Chọn.",
+        "Vào danh sách chờ: Bạn thấy vị trí của mình trong hàng. Khi có người hủy, chỗ được chuyển thẳng cho người đầu hàng và bạn nhận thông báo.",
+        "Rời hàng khi không cần: Bấm Rời danh sách chờ để nhường lượt cho người sau."
+      ],
+      "href": "/huong-dan#hang-cho"
+    },
+    {
+      "id": "thoi-khoa-bieu",
+      "kind": "guide",
+      "title": "Thời khóa biểu",
+      "summary": "Xem lịch học theo tuần và đưa lịch vào ứng dụng lịch trên điện thoại.",
+      "steps": [
+        "Xem lịch theo tuần: Mỗi buổi ghi tiết, giờ và phòng học. Buổi mờ là tuần đó không học.",
+        "Xem danh sách lớp: Cuối trang là danh sách lớp đã đăng ký, kèm số tín chỉ và giảng viên.",
+        "Thêm vào lịch: Bấm Thêm vào lịch (.ics) để đưa lịch học vào Google Calendar, Outlook hoặc lịch điện thoại."
+      ],
+      "href": "/huong-dan#thoi-khoa-bieu"
+    },
+    {
+      "id": "ket-qua-lo-trinh",
+      "kind": "guide",
+      "title": "Kết quả học tập và lộ trình",
+      "summary": "Xem điểm, điểm trung bình và dự kiến học kỳ tốt nghiệp.",
+      "steps": [
+        "Xem điểm: Bảng điểm theo từng học kỳ, điểm trung bình tích lũy hệ 4 và xếp loại.",
+        "Mở bản đồ chương trình: Mỗi học phần là một ga trên tuyến. Đường đỏ cam là chuỗi môn không được học trễ.",
+        "Thử học trễ một kỳ: Bấm một môn rồi bấm Nếu học trễ 1 kỳ? để xem ngày tốt nghiệp có bị lùi không."
+      ],
+      "href": "/huong-dan#ket-qua-lo-trinh"
+    },
+    {
+      "id": "nop-nguyen-vong",
+      "kind": "guide",
+      "title": "Nộp nguyện vọng",
+      "summary": "Xếp học phần theo thứ tự ưu tiên và chọn lớp chấp nhận — bốc thăm công khai, ai cũng tự kiểm được.",
+      "steps": [
+        "Thêm học phần: Bấm Thêm ở học phần muốn học — học phần thêm trước được ưu tiên trước.",
+        "Xếp thứ tự ưu tiên: Dùng mũi tên lên, xuống để đổi thứ tự; học phần ở trên được xét trước.",
+        "Chọn lớp và sở thích: Đánh dấu lớp chấp nhận (không chọn = lớp nào cũng được) và sở thích lịch học.",
+        "Lưu nguyện vọng: Bấm Lưu nguyện vọng: bạn nhận mã biên nhận và xem trước nếu bạn bốc thăm lượt đầu.",
+        "Tải biên nhận: Bấm Tải biên nhận (.json) và giữ lại — khi có kết quả, dùng tệp này để tự kiểm tra bốc thăm."
+      ],
+      "href": "/huong-dan#nop-nguyen-vong"
+    },
+    {
+      "id": "hoi-trung-lich",
+      "kind": "faq",
+      "title": "Lớp tôi chọn bị trùng lịch thì sao?",
+      "answer": "Màn hình đăng ký báo Trùng lịch ngay khi bạn chọn, trước khi gửi. Chọn lớp khác của cùng học phần, hoặc bỏ lớp đang trùng rồi chọn lại. Lúc gửi, hệ thống kiểm tra lại mọi điều kiện nên không thể đăng ký hai lớp trùng giờ.",
+      "href": "/huong-dan#hoi-trung-lich"
+    },
+    {
+      "id": "hoi-hang-cho",
+      "kind": "faq",
+      "title": "Lớp đã đầy thì danh sách chờ hoạt động thế nào?",
+      "answer": "Lớp hết chỗ có nút Vào danh sách chờ (chỉ khi bạn đạt mọi điều kiện khác). Mỗi học phần chờ được một lớp. Khi có người hủy, chỗ được chuyển thẳng cho người đầu hàng — không ai chen ngang được — và bạn nhận thông báo khi được xếp vào lớp.",
+      "href": "/huong-dan#hoi-hang-cho"
+    },
+    {
+      "id": "hoi-quen-mat-khau",
+      "kind": "faq",
+      "title": "Tôi quên mật khẩu thì làm sao?",
+      "answer": "Nếu trang đăng nhập có liên kết Quên mật khẩu: bấm vào đó, nhập mã đăng nhập, rồi nhập mã 8 số gửi tới email trường cấp của bạn (hết hạn sau 10 phút) để tự đặt mật khẩu mới. Không có liên kết đó, không nhận được mã, hoặc tài khoản chưa có email: hãy báo người đã cấp tài khoản Ntt.site cho bạn. Người quản trị Ntt.site đặt lại được và đưa bạn mật khẩu tạm (chỉ hiện một lần, phải đổi ngay khi vào lần đầu). Nhập sai mật khẩu 5 lần liên tiếp thì tài khoản tạm khóa 15 phút để chống dò mật khẩu.",
+      "href": "/huong-dan#hoi-quen-mat-khau"
+    },
+    {
+      "id": "hoi-tai-khoan",
+      "kind": "faq",
+      "title": "Tài khoản Ntt.site do ai cấp? Có dùng chung với cổng của trường không?",
+      "answer": "Tài khoản do Ntt.site cấp, tách biệt với tài khoản trên các cổng của trường. Không dùng mật khẩu cổng của trường để đăng nhập ở đây, và đừng nhập mật khẩu đó vào Ntt.site.",
+      "href": "/huong-dan#hoi-tai-khoan"
+    },
+    {
+      "id": "hoi-cong-chinh-thuc",
+      "kind": "faq",
+      "title": "Ntt.site có phải cổng chính thức của trường không?",
+      "answer": "Không. Ntt.site là cổng độc lập, không phải trang chính thức của Trường ĐH Nguyễn Tất Thành. Thông báo lấy từ cổng của trường đều ghi nguồn và liên kết bài gốc; thông tin chính thức xem tại trang của trường.",
+      "href": "/huong-dan#hoi-cong-chinh-thuc"
+    },
+    {
+      "id": "hoi-video",
+      "kind": "faq",
+      "title": "Video hướng dẫn có giống màn hình tôi thấy không?",
+      "answer": "Video được quay tự động trên chính Ntt.site bằng dữ liệu mẫu, nên tên lớp, ngày giờ có thể khác học kỳ của bạn; các bước bấm thì giống hệt.",
+      "href": "/huong-dan#hoi-video"
+    }
+  ]
+}

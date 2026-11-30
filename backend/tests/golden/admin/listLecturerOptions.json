@@ -1,0 +1,108 @@
+{
+  "fn": "listLecturerOptions",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "id": "6af4b97aedf4593a36747438",
+      "code": "gv001",
+      "name": "TS. Đặng Thanh Hương"
+    },
+    {
+      "id": "6af4b97aedf4593a36747439",
+      "code": "gv002",
+      "name": "TS. Lê Thanh Hoa"
+    },
+    {
+      "id": "6af4b97aedf4593a3674743a",
+      "code": "gv003",
+      "name": "ThS. Bùi Ngọc Hân"
+    },
+    {
+      "id": "6af4b97aedf4593a3674743b",
+      "code": "gv004",
+      "name": "ThS. Võ Bảo Tâm"
+    },
+    {
+      "id": "6af4b97aedf4593a3674743c",
+      "code": "gv005",
+      "name": "TS. Huỳnh Minh Anh"
+    },
+    {
+      "id": "6af4b97aedf4593a3674743d",
+      "code": "gv006",
+      "name": "ThS. Phạm Thu Lan"
+    },
+    {
+      "id": "6af4b97aedf4593a3674743e",
+      "code": "gv007",
+      "name": "ThS. Phạm Thanh Châu"
+    },
+    {
+      "id": "6af4b97aedf4593a3674743f",
+      "code": "gv008",
+      "name": "PGS.TS. Đặng Bảo Anh"
+    },
+    {
+      "id": "6af4b97aedf4593a36747440",
+      "code": "gv009",
+      "name": "TS. Đặng Hoàng Thịnh"
+    },
+    {
+      "id": "6af4b97aedf4593a36747441",
+      "code": "gv010",
+      "name": "ThS. Ngô Anh Hải"
+    },
+    {
+      "id": "6af4b97aedf4593a36747442",
+      "code": "gv011",
+      "name": "ThS. Phạm Thành Kiên"
+    },
+    {
+      "id": "6af4b97aedf4593a36747443",
+      "code": "gv012",
+      "name": "ThS. Dương Bảo Trâm"
+    },
+    {
+      "id": "6af4b97aedf4593a36747444",
+      "code": "gv013",
+      "name": "ThS. Lê Quốc Trung"
+    },
+    {
+      "id": "6af4b97aedf4593a36747445",
+      "code": "gv014",
+      "name": "ThS. Lâm Phương Nhi"
+    },
+    {
+      "id": "6af4b97aedf4593a36747446",
+      "code": "gv015",
+      "name": "ThS. Lý Văn Lộc"
+    },
+    {
+      "id": "6af4b97aedf4593a36747447",
+      "code": "gv016",
+      "name": "TS. Lê Minh My"
+    },
+    {
+      "id": "6af4b97aedf4593a36747448",
+      "code": "gv017",
+      "name": "ThS. Nguyễn Khánh Châu"
+    },
+    {
+      "id": "6af4b97aedf4593a36747449",
+      "code": "gv018",
+      "name": "ThS. Trương Thị Hương"
+    },
+    {
+      "id": "6af4b97aedf4593a3674744a",
+      "code": "gv019",
+      "name": "PGS.TS. Lâm Thu Vy"
+    },
+    {
+      "id": "6af4b97aedf4593a3674744b",
+      "code": "gv020",
+      "name": "TS. Lý Thu Hằng"
+    }
+  ]
+}

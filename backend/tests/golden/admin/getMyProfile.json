@@ -1,0 +1,20 @@
+{
+  "fn": "getMyProfile",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "label": "Họ và tên",
+      "value": "Quản trị Phòng Đào tạo"
+    },
+    {
+      "label": "Tên đăng nhập",
+      "value": "phongdaotao"
+    },
+    {
+      "label": "Vai trò",
+      "value": "Phòng Đào tạo"
+    }
+  ]
+}

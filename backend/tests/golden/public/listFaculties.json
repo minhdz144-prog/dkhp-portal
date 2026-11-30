@@ -1,0 +1,178 @@
+{
+  "fn": "listFaculties",
+  "actor": null,
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "slug": "khoa-cong-nghe-thong-tin",
+      "name": "Khoa Công nghệ thông tin",
+      "type": "khoa",
+      "website": "https://cntt.ntt.edu.vn/",
+      "majors": [
+        {
+          "code": "7480201",
+          "name": "Công nghệ thông tin"
+        },
+        {
+          "code": "7480103",
+          "name": "Kỹ thuật phần mềm"
+        }
+      ]
+    },
+    {
+      "slug": "khoa-du-lich",
+      "name": "Khoa Du lịch",
+      "type": "khoa",
+      "website": "https://dlvnh.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-duoc",
+      "name": "Khoa Dược",
+      "type": "khoa",
+      "website": "https://kd.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-khoa-hoc-ung-dung-va-cong-nghe",
+      "name": "Khoa Khoa học Ứng dụng và Công nghệ",
+      "type": "khoa",
+      "website": "https://fast.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-kien-truc-noi-that-my-thuat-ung-dung",
+      "name": "Khoa Kiến trúc - Nội thất - Mỹ thuật ứng dụng",
+      "type": "khoa",
+      "website": "https://kientrucdesign.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-ky-thuat-cong-nghe",
+      "name": "Khoa Kỹ thuật - Công nghệ",
+      "type": "khoa",
+      "website": "https://fet.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-ky-thuat-xay-dung",
+      "name": "Khoa Kỹ thuật Xây dựng",
+      "type": "khoa",
+      "website": "https://ce.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-ky-thuat-xet-nghiem-y-hoc",
+      "name": "Khoa Kỹ thuật xét nghiệm y học",
+      "type": "khoa",
+      "website": "https://ktxnyh.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-luat",
+      "name": "Khoa Luật",
+      "type": "khoa",
+      "website": "https://kl.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-ngoai-ngu",
+      "name": "Khoa Ngoại ngữ",
+      "type": "khoa",
+      "website": "https://nn.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-quan-tri-kinh-doanh",
+      "name": "Khoa Quản trị kinh doanh",
+      "type": "khoa",
+      "website": "https://fba.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-rang-ham-mat",
+      "name": "Khoa Răng Hàm Mặt",
+      "type": "khoa",
+      "website": "https://khoaranghammat.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-truyen-thong-sang-tao",
+      "name": "Khoa Truyền thông sáng tạo",
+      "type": "khoa",
+      "website": "https://ttst.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-tai-chinh-ke-toan",
+      "name": "Khoa Tài chính - Kế toán",
+      "type": "khoa",
+      "website": "https://ffa.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-tam-ly-giao-duc",
+      "name": "Khoa Tâm lý - Giáo dục",
+      "type": "khoa",
+      "website": "https://khgd.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-y",
+      "name": "Khoa Y",
+      "type": "khoa",
+      "website": "https://ky.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-y-hoc-co-truyen-quan-ly-y-te",
+      "name": "Khoa Y học cổ truyền - Quản lý Y tế",
+      "type": "khoa",
+      "website": "https://qlyt.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-am-nhac-dien-anh",
+      "name": "Khoa Âm nhạc - Điện ảnh",
+      "type": "khoa",
+      "website": "https://an.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "khoa-dieu-duong",
+      "name": "Khoa Điều Dưỡng",
+      "type": "khoa",
+      "website": "https://kd.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "trung-tam-ngoai-ngu",
+      "name": "Trung tâm Ngoại ngữ",
+      "type": "trung-tam",
+      "website": "https://ttnn.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "trung-tam-tin-hoc",
+      "name": "Trung tâm Tin học",
+      "type": "trung-tam",
+      "website": "https://www.facebook.com/nttc.vn/",
+      "majors": []
+    },
+    {
+      "slug": "vien-e-learning",
+      "name": "Viện E-learning",
+      "type": "vien",
+      "website": "https://nei.ntt.edu.vn/",
+      "majors": []
+    },
+    {
+      "slug": "vien-dao-tao-quoc-te-ntt",
+      "name": "Viện Đào tạo Quốc tế NTT",
+      "type": "vien",
+      "website": "https://niie.edu.vn/",
+      "majors": []
+    }
+  ]
+}

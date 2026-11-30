@@ -1,0 +1,9 @@
+{
+  "fn": "getSectionRoster",
+  "actor": "lecturer",
+  "args": [
+    "6af4b98bedf4593a367494a6"
+  ],
+  "now": null,
+  "output": null
+}

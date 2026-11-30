@@ -1,0 +1,51 @@
+{
+  "fn": "relatedNews",
+  "actor": null,
+  "args": [
+    "dao-tao",
+    "thong-bao-ve-viec-nghi-le-ngay-nha-giao-viet-nam-20-11-va-ngay-van-hoa-viet-nam-24-11"
+  ],
+  "now": null,
+  "output": [
+    {
+      "slug": "thong-bao-ve-lich-lam-viec-phong-quan-ly-dao-tao-ngay-29-10-2026",
+      "title": "Về lịch làm việc Phòng Quản lý đào tạo ngày 29/10/2026",
+      "tag": "THÔNG BÁO",
+      "category": "dao-tao",
+      "publishedAt": "2026-10-27T17:00:00.000Z",
+      "excerpt": "Về lịch làm việc Phòng Quản lý đào tạo ngày 29/10/2026",
+      "thumbnail": "/images/tin-tuc/thong-bao-ve-lich-lam-viec-phong-quan-ly-dao-tao-ngay-29-10-2026-1.png",
+      "views": 279
+    },
+    {
+      "slug": "thong-bao-ve-viec-dieu-chinh-lich-lam-viec-ngay-27-10-2026",
+      "title": "Về việc điều chỉnh lịch làm việc ngày 27/10/2026",
+      "tag": "THÔNG BÁO",
+      "category": "dao-tao",
+      "publishedAt": "2026-10-25T17:00:00.000Z",
+      "excerpt": "Về việc điều chỉnh lịch làm việc ngày 27/10/2026",
+      "thumbnail": "/images/tin-tuc/thong-bao-ve-viec-dieu-chinh-lich-lam-viec-ngay-27-10-2026-1.png",
+      "views": 290
+    },
+    {
+      "slug": "thong-bao-ve-viec-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-dot-2-nam-2026",
+      "title": "Về việc phát chứng chỉ giáo dục Quốc phòng và an ninh đợt 2 năm 2026",
+      "tag": "THÔNG BÁO",
+      "category": "dao-tao",
+      "publishedAt": "2026-09-15T17:00:00.000Z",
+      "excerpt": "Nhà trường ban hành thông báo số 278/TB-NTT ngày 16/09/2026 về việc phát chứng chỉ giáo dục Quốc phòng và an ninh đợt 2 năm 2026",
+      "thumbnail": null,
+      "views": 1777
+    },
+    {
+      "slug": "thong-bao-ve-viec-dieu-chinh-thoi-gian-cong-bo-ket-qua-gia-han-thoi-gian-dong-hoc-phisinh-vien-thuoc-nhom-2-hoc-ky-1-nam-hoc-2026-2027",
+      "title": "Về việc điều chỉnh thời gian công bố kết quả gia hạn thời gian đóng học phí sinh viên thuộc nhóm 2 học kỳ 1 năm học 2026-2027",
+      "tag": "THÔNG BÁO",
+      "category": "dao-tao",
+      "publishedAt": "2026-08-25T17:00:00.000Z",
+      "excerpt": "Nhà trường ban hành thông báo số 255/TB-NTT ngày 26/08/2026 về việc điều chỉnh thời gian công bố kết quả gia hạn thời gian đóng học phí sinh viên thuộc nhóm 2 học kỳ 1 năm học 2026-2027",
+      "thumbnail": null,
+      "views": 3135
+    }
+  ]
+}

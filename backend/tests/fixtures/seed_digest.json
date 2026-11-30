@@ -1,0 +1,90 @@
+{
+  "faculties": {
+    "count": 23,
+    "sha256": "5ab99580554a8c707f97e5d37953bbe5c103890e22d72d3fe7676c2612037baf",
+    "types": "6a55d57bef1f2f629db86271624ee801ef96c2711bbb75a294a90a87e677b0e7"
+  },
+  "majors": {
+    "count": 57,
+    "sha256": "3416052c48a03dcb64b1fde486c44b20333ab275bfe74559d968d26c504ca638",
+    "types": "5f4eeedcd3d09323e476e3658abe8ff84ff48d5486d17b6af29ed01677761f48"
+  },
+  "news": {
+    "count": 48,
+    "sha256": "30d653b1550dde5ce28261b6b6dad56fd57ffaa425a424e36a8e6abb13e4f050",
+    "types": "6cd827e7b9c20da9a932dbffdd8eb6d7594745279969517316454eca73a7c785"
+  },
+  "courses": {
+    "count": 58,
+    "sha256": "68830b8c521b14f25d749215b8ef2382ce5b9b6b36a9a5d65a93ec1697e7279a",
+    "types": "e13a66b6d452546a68c619a659477b94b713b2a6026af2d9b6b7c0b8baa20b73"
+  },
+  "curriculums": {
+    "count": 8,
+    "sha256": "1309f6e0502a211e3f45cae0eac3eed66979636cf6f0aeee91f241c76f9754c9",
+    "types": "ffe25becdd7bb0133ca0cb96853a06ac958a6dd6c92fb640306cecf5249413be"
+  },
+  "semesters": {
+    "count": 8,
+    "sha256": "ef75c8411e0b7daa80c40f49a325cf8ab5d277211d1f79fbad698917eb845e04",
+    "types": "e3b6ba70048dba044aa772bfabc3708c61694e3d60f2ae901e060863e8aa9eba"
+  },
+  "user": {
+    "count": 325,
+    "sha256": "ffda0d5ff4736899ee7ac40719cc785ae2f14e85666e11cc4d757af8a2cc0162",
+    "types": "3fb7bc4056d71385cef3a22ec6f708c51754b149a949267536ee44af59461225"
+  },
+  "account": {
+    "count": 325,
+    "sha256": "a3ff3c8fc9aa93b67dc22a2ca5d2d14aa9dcfe681fbcb901fd89972d3bcc0fb4",
+    "types": "25404fad8f9031a4675b1f8c7f7b018ee38a246a5eb4afcd01245349c6a438b6"
+  },
+  "lecturers": {
+    "count": 20,
+    "sha256": "40a4bae332f22539f7c298e9099a7dfaaed2c85e055e005641d22cb7e27ba399",
+    "types": "1da97bdb3b499fb0b1edf2e1c86a23ca0eb4510a8aeaf3aedeeee6fc632c8b68"
+  },
+  "students": {
+    "count": 304,
+    "sha256": "8c7c597d5403478fe2c9e8aaa2a6cc787a6a2c8c44376f55189a3d0b584239a5",
+    "types": "944bd6ab018659a6aa4e4b443fcdb49ba6352a29b23293f2e311642bb2ac395b"
+  },
+  "grades": {
+    "count": 7334,
+    "sha256": "88eeef8d346dfa4cb93bce691774964320bc7d99d85b08ce26a303d8375fb1f3",
+    "types": "d07409bbf419f9e04b3372e2d0917790a13a3d68985c7d9f695249060cd07ade"
+  },
+  "classsections": {
+    "count": 66,
+    "sha256": "adf9678a325836e6742da0c0bfd990101e0735a2fb0dde97a51e5519fb143fa3",
+    "types": "1a0046f86724f219c5af2b0bfeaa7c951d0fcdef35db37438ccf577a53ca1b32"
+  },
+  "enrollments": {
+    "count": 963,
+    "sha256": "b2694eb0214a1df2841cc2b5c8a39bc5f4fc66f5b5731bcee2487b22c1dd6ac8",
+    "types": "51b1afd00ed29c7ef3aef574565b47e2ada059a0950e65eeaf5e3b8b20c5b63a"
+  },
+  "registrationperiods": {
+    "count": 1,
+    "sha256": "a2b80e60bfcb59c0bd9c278c22b9ab1c1c228bbfbc29417e1267b2b104627fbf",
+    "types": "aa1d00d7e3921e05bf4c4678116dac23e0a3008e4ae6db0b45175817e6f57815"
+  },
+  "auditlogs": {
+    "count": 0
+  },
+  "notifications": {
+    "count": 0
+  },
+  "waitlistentries": {
+    "count": 0
+  },
+  "auth_sessions": {
+    "count": 0
+  },
+  "login_attempts": {
+    "count": 0
+  },
+  "loginlocks": {
+    "count": 0
+  }
+}

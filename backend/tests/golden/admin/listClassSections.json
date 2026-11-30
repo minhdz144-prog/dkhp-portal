@@ -1,0 +1,841 @@
+{
+  "fn": "listClassSections",
+  "actor": "admin",
+  "args": [
+    {
+      "semesterId": "6af4b978edf4593a3674740d",
+      "q": "",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b98bedf4593a367494a6",
+        "code": "CS2001-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473b6",
+        "courseCode": "CS2001",
+        "courseName": "Lý thuyết đồ thị",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747448",
+        "lecturerName": "ThS. Nguyễn Khánh Châu",
+        "capacity": 40,
+        "enrolledCount": 8,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 6,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.103"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494a7",
+        "code": "CS2001-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473b6",
+        "courseCode": "CS2001",
+        "courseName": "Lý thuyết đồ thị",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747449",
+        "lecturerName": "ThS. Trương Thị Hương",
+        "capacity": 40,
+        "enrolledCount": 15,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 7,
+            "startPeriod": 10,
+            "endPeriod": 12,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.102"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494a8",
+        "code": "CS3002-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473bc",
+        "courseCode": "CS3002",
+        "courseName": "Xử lý ảnh số",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674744a",
+        "lecturerName": "PGS.TS. Lâm Thu Vy",
+        "capacity": 40,
+        "enrolledCount": 16,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 4,
+            "startPeriod": 4,
+            "endPeriod": 6,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.104"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494a9",
+        "code": "CS3002-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473bc",
+        "courseCode": "CS3002",
+        "courseName": "Xử lý ảnh số",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674744b",
+        "lecturerName": "TS. Lý Thu Hằng",
+        "capacity": 40,
+        "enrolledCount": 8,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 5,
+            "startPeriod": 1,
+            "endPeriod": 3,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494aa",
+        "code": "CS3901-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473be",
+        "courseCode": "CS3901",
+        "courseName": "Xử lý ngôn ngữ tự nhiên",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747438",
+        "lecturerName": "TS. Đặng Thanh Hương",
+        "capacity": 40,
+        "enrolledCount": 15,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 2,
+            "startPeriod": 1,
+            "endPeriod": 3,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.103"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494ab",
+        "code": "CS3901-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473be",
+        "courseCode": "CS3901",
+        "courseName": "Xử lý ngôn ngữ tự nhiên",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747439",
+        "lecturerName": "TS. Lê Thanh Hoa",
+        "capacity": 40,
+        "enrolledCount": 8,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 7,
+            "startPeriod": 4,
+            "endPeriod": 6,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.103"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749482",
+        "code": "GE1002-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747390",
+        "courseCode": "GE1002",
+        "courseName": "Kinh tế chính trị Mác - Lênin",
+        "credits": 2,
+        "lecturerId": "6af4b97aedf4593a36747439",
+        "lecturerName": "TS. Lê Thanh Hoa",
+        "capacity": 40,
+        "enrolledCount": 23,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 2,
+            "startPeriod": 1,
+            "endPeriod": 3,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749483",
+        "code": "GE1002-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747390",
+        "courseCode": "GE1002",
+        "courseName": "Kinh tế chính trị Mác - Lênin",
+        "credits": 2,
+        "lecturerId": "6af4b97aedf4593a36747439",
+        "lecturerName": "TS. Lê Thanh Hoa",
+        "capacity": 40,
+        "enrolledCount": 24,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 3,
+            "startPeriod": 1,
+            "endPeriod": 3,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749484",
+        "code": "GE1002-03",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747390",
+        "courseCode": "GE1002",
+        "courseName": "Kinh tế chính trị Mác - Lênin",
+        "credits": 2,
+        "lecturerId": "6af4b97aedf4593a3674743a",
+        "lecturerName": "ThS. Bùi Ngọc Hân",
+        "capacity": 40,
+        "enrolledCount": 0,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 7,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749485",
+        "code": "GE1004-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a3674739c",
+        "courseCode": "GE1004",
+        "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "lecturerId": "6af4b97aedf4593a3674743b",
+        "lecturerName": "ThS. Võ Bảo Tâm",
+        "capacity": 40,
+        "enrolledCount": 18,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 2,
+            "startPeriod": 4,
+            "endPeriod": 6,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749486",
+        "code": "GE1004-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a3674739c",
+        "courseCode": "GE1004",
+        "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "lecturerId": "6af4b97aedf4593a3674743c",
+        "lecturerName": "TS. Huỳnh Minh Anh",
+        "capacity": 40,
+        "enrolledCount": 30,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 5,
+            "startPeriod": 10,
+            "endPeriod": 12,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749487",
+        "code": "GE1004-03",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a3674739c",
+        "courseCode": "GE1004",
+        "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "lecturerId": "6af4b97aedf4593a3674743d",
+        "lecturerName": "ThS. Phạm Thu Lan",
+        "capacity": 40,
+        "enrolledCount": 0,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 6,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749488",
+        "code": "GE1102-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747391",
+        "courseCode": "GE1102",
+        "courseName": "Tiếng Anh 2",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674743e",
+        "lecturerName": "ThS. Phạm Thanh Châu",
+        "capacity": 40,
+        "enrolledCount": 23,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 4,
+            "startPeriod": 4,
+            "endPeriod": 6,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a36749489",
+        "code": "GE1102-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747391",
+        "courseCode": "GE1102",
+        "courseName": "Tiếng Anh 2",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674743f",
+        "lecturerName": "PGS.TS. Đặng Bảo Anh",
+        "capacity": 40,
+        "enrolledCount": 24,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 5,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a3674948a",
+        "code": "GE1102-03",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747391",
+        "courseCode": "GE1102",
+        "courseName": "Tiếng Anh 2",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747440",
+        "lecturerName": "TS. Đặng Hoàng Thịnh",
+        "capacity": 40,
+        "enrolledCount": 0,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 3,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494ac",
+        "code": "IS2001-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473b7",
+        "courseCode": "IS2001",
+        "courseName": "Phân tích và thiết kế hệ thống thông tin",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674743a",
+        "lecturerName": "ThS. Bùi Ngọc Hân",
+        "capacity": 40,
+        "enrolledCount": 8,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 3,
+            "startPeriod": 10,
+            "endPeriod": 12,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.101"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494ad",
+        "code": "IS2001-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473b7",
+        "courseCode": "IS2001",
+        "courseName": "Phân tích và thiết kế hệ thống thông tin",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674743c",
+        "lecturerName": "TS. Huỳnh Minh Anh",
+        "capacity": 40,
+        "enrolledCount": 14,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 2,
+            "startPeriod": 4,
+            "endPeriod": 6,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.104"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494ae",
+        "code": "IS3002-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473bb",
+        "courseCode": "IS3002",
+        "courseName": "Hệ thống thông tin quản lý",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674743c",
+        "lecturerName": "TS. Huỳnh Minh Anh",
+        "capacity": 40,
+        "enrolledCount": 16,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 4,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.103"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494af",
+        "code": "IS3002-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473bb",
+        "courseCode": "IS3002",
+        "courseName": "Hệ thống thông tin quản lý",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a3674743d",
+        "lecturerName": "ThS. Phạm Thu Lan",
+        "capacity": 40,
+        "enrolledCount": 8,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 7,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.103"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a3674948b",
+        "code": "IT1102-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a36747394",
+        "courseCode": "IT1102",
+        "courseName": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747441",
+        "lecturerName": "ThS. Ngô Anh Hải",
+        "capacity": 40,
+        "enrolledCount": 24,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 5,
+            "startPeriod": 7,
+            "endPeriod": 9,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.102"
+          }
+        ],
+        "waitingCount": 0
+      }
+    ],
+    "total": 66,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 4
+  }
+}

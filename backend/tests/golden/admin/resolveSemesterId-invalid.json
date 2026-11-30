@@ -1,0 +1,9 @@
+{
+  "fn": "resolveSemesterId",
+  "actor": "admin",
+  "args": [
+    "000000000000000000000000"
+  ],
+  "now": null,
+  "output": "6af4b978edf4593a3674740d"
+}

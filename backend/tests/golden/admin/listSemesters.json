@@ -1,0 +1,134 @@
+{
+  "fn": "listSemesters",
+  "actor": "admin",
+  "args": [
+    {
+      "q": "",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b978edf4593a3674740d",
+        "code": "2026-2027-HK2",
+        "name": "Học kỳ 2 năm học 2026–2027",
+        "academicYear": "2026-2027",
+        "term": 2,
+        "startDate": "2027-02-14T17:00:00.000Z",
+        "endDate": "2027-06-30T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": true,
+        "classCount": 66,
+        "periodCount": 1,
+        "tuitionPerCredit": 1000000,
+        "tuitionDueAt": "2027-03-15T16:59:59.000Z"
+      },
+      {
+        "id": "6af4b978edf4593a3674740c",
+        "code": "2026-2027-HK1",
+        "name": "Học kỳ 1 năm học 2026–2027",
+        "academicYear": "2026-2027",
+        "term": 1,
+        "startDate": "2026-08-31T17:00:00.000Z",
+        "endDate": "2027-01-20T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674740b",
+        "code": "2025-2026-HK2",
+        "name": "Học kỳ 2 năm học 2025–2026",
+        "academicYear": "2025-2026",
+        "term": 2,
+        "startDate": "2026-02-14T17:00:00.000Z",
+        "endDate": "2026-06-30T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674740a",
+        "code": "2025-2026-HK1",
+        "name": "Học kỳ 1 năm học 2025–2026",
+        "academicYear": "2025-2026",
+        "term": 1,
+        "startDate": "2025-08-31T17:00:00.000Z",
+        "endDate": "2026-01-20T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747409",
+        "code": "2024-2025-HK2",
+        "name": "Học kỳ 2 năm học 2024–2025",
+        "academicYear": "2024-2025",
+        "term": 2,
+        "startDate": "2025-02-14T17:00:00.000Z",
+        "endDate": "2025-06-30T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747408",
+        "code": "2024-2025-HK1",
+        "name": "Học kỳ 1 năm học 2024–2025",
+        "academicYear": "2024-2025",
+        "term": 1,
+        "startDate": "2024-08-31T17:00:00.000Z",
+        "endDate": "2025-01-20T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747407",
+        "code": "2023-2024-HK2",
+        "name": "Học kỳ 2 năm học 2023–2024",
+        "academicYear": "2023-2024",
+        "term": 2,
+        "startDate": "2024-02-14T17:00:00.000Z",
+        "endDate": "2024-06-30T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747406",
+        "code": "2023-2024-HK1",
+        "name": "Học kỳ 1 năm học 2023–2024",
+        "academicYear": "2023-2024",
+        "term": 1,
+        "startDate": "2023-08-31T17:00:00.000Z",
+        "endDate": "2024-01-20T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      }
+    ],
+    "total": 8,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

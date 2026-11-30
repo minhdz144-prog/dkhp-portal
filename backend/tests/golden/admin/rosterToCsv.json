@@ -1,0 +1,9 @@
+{
+  "fn": "rosterToCsv",
+  "actor": "admin",
+  "args": [
+    "6af4b98bedf4593a367494a6"
+  ],
+  "now": null,
+  "output": "﻿Lớp CS2001-01 — CS2001 Lý thuyết đồ thị (3 TC) — học kỳ 2026-2027-HK2\r\nSTT,MSSV,Họ và tên,Lớp sinh hoạt,Chuyên cần (10%),Giữa kỳ (30%),Cuối kỳ (60%),Tổng kết,Điểm chữ\r\n1,2551020024,Vũ Anh Bảo,25DTH2,,,,,\r\n2,2551020010,Hồ Ngọc Giang,25DTH1,,,,,\r\n3,2551020030,Trần Công Hiếu,25DTH2,,,,,\r\n4,2551020008,Võ Nhật Hiếu,25DTH1,,,,,\r\n5,2551020026,Đinh Tuấn Hoàng,25DTH2,,,,,\r\n6,2551020020,Đỗ Thu Nhi,25DTH2,,,,,\r\n7,2551020007,Dương Thanh Oanh,25DTH1,,,,,\r\n8,2551020038,Hoàng Hoàng Phúc,25DTH2,,,,,\r\n"
+}

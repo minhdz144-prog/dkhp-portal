@@ -1,0 +1,40 @@
+{
+  "fn": "getMyProfile",
+  "actor": "student",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "label": "Họ và tên",
+      "value": "Đinh Hoài Diệp"
+    },
+    {
+      "label": "Tên đăng nhập",
+      "value": "2451010001"
+    },
+    {
+      "label": "Vai trò",
+      "value": "Sinh viên"
+    },
+    {
+      "label": "Mã sinh viên",
+      "value": "2451010001"
+    },
+    {
+      "label": "Ngành",
+      "value": "Kỹ thuật phần mềm (7480103)"
+    },
+    {
+      "label": "Khóa",
+      "value": "2024"
+    },
+    {
+      "label": "Lớp sinh hoạt",
+      "value": "24DPM1"
+    },
+    {
+      "label": "Tình trạng",
+      "value": "Đang học"
+    }
+  ]
+}

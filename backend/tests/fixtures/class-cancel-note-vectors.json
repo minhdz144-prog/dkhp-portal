@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "about": "Bộ ca DÙNG CHUNG cho ClassCancelInput (Pydantic, backend/app/schemas/admin.py) ≡ classCancelInputSchema (Zod, src/validations/class-cancel.ts). Ghi chú: NFC → cắt 2 đầu như trim() của JS → chặn Unicode Cc/Cf/Co/Cn/Cs/Zl/Zp → ≤ 200 (UTF-16); lý do khác ⇒ ≥ 5.",
+  "base": {
+    "reason": "room_unavailable",
+    "note": "",
+    "confirmCode": "",
+    "expectedEnrolled": 0
+  },
+  "cases": [
+    {
+      "name": "lý do có sẵn, không ghi chú",
+      "input": {
+        "reason": "room_unavailable"
+      },
+      "ok": true,
+      "out": {
+        "note": ""
+      }
+    },
+    {
+      "name": "lý do khác bắt buộc ghi chú",
+      "input": {
+        "reason": "other",
+        "note": ""
+      },
+      "ok": false
+    },
+    {
+      "name": "lý do khác 4 ký tự sau khi cắt khoảng trắng",
+      "input": {
+        "reason": "other",
+        "note": "  abcd  "
+      },
+      "ok": false
+    },
+    {
+      "name": "lý do khác đủ 5 ký tự, cắt 2 đầu",
+      "input": {
+        "reason": "other",
+        "note": "  Phòng hỏng  "
+      },
+      "ok": true,
+      "out": {
+        "note": "Phòng hỏng"
+      }
+    },
+    {
+      "name": "tiếng Việt dựng sẵn",
+      "input": {
+        "reason": "lecturer_unavailable",
+        "note": "Giảng viên nghỉ ốm dài ngày"
+      },
+      "ok": true,
+      "out": {
+        "note": "Giảng viên nghỉ ốm dài ngày"
+      }
+    },
+    {
+      "name": "tổ hợp (NFD) → dựng sẵn (NFC)",
+      "input": {
+        "reason": "other",
+        "note": "Nghiền cứu lại"
+      },
+      "ok": true,
+      "out": {
+        "note": "Nghiền cứu lại"
+      }
+    },
+    {
+      "name": "dấu cách cứng ở giữa (Zs) được",
+      "input": {
+        "reason": "other",
+        "note": "Phòng A.101"
+      },
+      "ok": true,
+      "out": {
+        "note": "Phòng A.101"
+      }
+    },
+    {
+      "name": "đúng 200 ký tự",
+      "input": {
+        "reason": "other",
+        "note": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "ok": true,
+      "out": {
+        "note": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    },
+    {
+      "name": "201 ký tự",
+      "input": {
+        "reason": "other",
+        "note": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "ok": false
+    },
+    {
+      "name": "emoji tính 2 (UTF-16): 100 emoji = 200",
+      "input": {
+        "reason": "other",
+        "note": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+      },
+      "ok": true,
+      "out": {
+        "note": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+      }
+    },
+    {
+      "name": "emoji tính 2 (UTF-16): 100 emoji + 1 = 201",
+      "input": {
+        "reason": "other",
+        "note": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀a"
+      },
+      "ok": false
+    },
+    {
+      "name": "xuống dòng ở giữa (Cc)",
+      "input": {
+        "reason": "other",
+        "note": "Dòng 1\nDòng 2"
+      },
+      "ok": false
+    },
+    {
+      "name": "tab ở giữa (Cc)",
+      "input": {
+        "reason": "other",
+        "note": "Cột\tcột"
+      },
+      "ok": false
+    },
+    {
+      "name": "xuống dòng ở cuối bị cắt như trim() của JS",
+      "input": {
+        "reason": "other",
+        "note": "Đủ năm chữ\n"
+      },
+      "ok": true,
+      "out": {
+        "note": "Đủ năm chữ"
+      }
+    },
+    {
+      "name": "đảo chiều văn bản U+202E (Cf)",
+      "input": {
+        "reason": "other",
+        "note": "abc‮def ghi chú"
+      },
+      "ok": false
+    },
+    {
+      "name": "nối không độ rộng U+200D (Cf)",
+      "input": {
+        "reason": "other",
+        "note": "ghi‍chú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "gạch nối mềm U+00AD (Cf)",
+      "input": {
+        "reason": "other",
+        "note": "ghi­chú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "BOM ở giữa U+FEFF (Cf)",
+      "input": {
+        "reason": "other",
+        "note": "ghi﻿chú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "ngăn dòng U+2028 (Zl)",
+      "input": {
+        "reason": "other",
+        "note": "ghi chú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "ngăn đoạn U+2029 (Zp)",
+      "input": {
+        "reason": "other",
+        "note": "ghi chú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "vùng dùng riêng U+E000 (Co)",
+      "input": {
+        "reason": "other",
+        "note": "ghichú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "chưa gán U+0378 (Cn)",
+      "input": {
+        "reason": "other",
+        "note": "ghi͸chú dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "lý do lạ",
+      "input": {
+        "reason": "xyz",
+        "note": "hợp lệ đủ dài"
+      },
+      "ok": false
+    },
+    {
+      "name": "mã lớp viết thường + khoảng trắng → viết hoa, cắt",
+      "input": {
+        "reason": "room_unavailable",
+        "confirmCode": "  se3005-01 "
+      },
+      "ok": true,
+      "out": {
+        "confirmCode": "SE3005-01"
+      }
+    },
+    {
+      "name": "mã lớp quá 20 ký tự",
+      "input": {
+        "reason": "room_unavailable",
+        "confirmCode": "XXXXXXXXXXXXXXXXXXXXX"
+      },
+      "ok": false
+    },
+    {
+      "name": "sĩ số lúc xem âm",
+      "input": {
+        "reason": "room_unavailable",
+        "expectedEnrolled": -1
+      },
+      "ok": false
+    },
+    {
+      "name": "sĩ số lúc xem quá 500",
+      "input": {
+        "reason": "room_unavailable",
+        "expectedEnrolled": 501
+      },
+      "ok": false
+    },
+    {
+      "name": "sĩ số lúc xem 500",
+      "input": {
+        "reason": "room_unavailable",
+        "expectedEnrolled": 500
+      },
+      "ok": true,
+      "out": {
+        "expectedEnrolled": 500
+      }
+    }
+  ]
+}

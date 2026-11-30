@@ -1,0 +1,851 @@
+{
+  "crawledAt": "2026-11-09T08:03:19.456Z",
+  "cohort": 2025,
+  "title": "Ngành đào tạo trình độ đại học - khóa 2025",
+  "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/tin-tuc/nganh-dao-tao-trinh-do-dai-hoc-khoa-2025.html",
+  "programs": [
+    {
+      "code": "7340201",
+      "name": "Tài chính - Ngân hàng",
+      "specializations": [
+        "Chuyên ngành Tài chính",
+        "Ngân hàng (Cử nhân)",
+        "Chuyên ngành Công nghệ tài chính (Cử nhân)"
+      ],
+      "nameEn": "Finance and Banking",
+      "decisionUrl": "https://drive.google.com/file/d/1TL1DAsXf7eGsOYJEEYXj9A7-yQXZgMhV/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1jEI3yxnGWVkpY2WULACwShccQpCruUZf/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1gitsHc7xUdS5NTDqsOoqCfzu6y4hfQzx/view?usp=sharing"
+    },
+    {
+      "code": "7340301",
+      "name": "Kế toán",
+      "specializations": [],
+      "nameEn": "Accounting",
+      "decisionUrl": "https://drive.google.com/file/d/1Vp_62VV3derwLTzoz_PREgVxRgFpEfiG/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1D0ERhrLAiGOYXX8XfxieQsrgVPwUbsqo/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1gitsHc7xUdS5NTDqsOoqCfzu6y4hfQzx/view?usp=sharing"
+    },
+    {
+      "code": "7320104",
+      "name": "Truyền thông đa phương tiện",
+      "specializations": [
+        "Kỹ thuật truyền thông đa phương tiện (Cử nhân)",
+        "Truyền thông doanh nghiệp (Cử nhân)",
+        "Sáng tạo nội dung truyền thông số (Cử nhân)"
+      ],
+      "nameEn": "Multimedia Communications",
+      "decisionUrl": "https://drive.google.com/file/d/1lCWtBf-bQRFDUnFkd7T8AkyZAbrHT2PG/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1tUVTnGUJgAEi0Pju523YvXp_e3CICn2_/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1XQMwvU0gsd3gWamMm1xI0WwE4LkqbKp9/view?usp=sharing"
+    },
+    {
+      "code": "7340101",
+      "name": "Quản trị kinh doanh",
+      "specializations": [
+        "Quản trị kinh doanh Dược mỹ phẩm và Thực phẩm (Cử nhân)"
+      ],
+      "nameEn": "Business Administration",
+      "decisionUrl": "https://drive.google.com/file/d/1s0vxzmbY_gtPzo5hjrFOyjKdkBSlfxd5/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/19EIXhfNrm_4veMy_ANA_EIlH8TdZulvK/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1dAq86xVPUTIyu_E7jI-NOrp6VlBF8--O/view?usp=sharing"
+    },
+    {
+      "code": "7210403",
+      "name": "Thiết kế đồ họa",
+      "specializations": [],
+      "nameEn": "Graphic Design",
+      "decisionUrl": "https://drive.google.com/file/d/1HtMrrfr26hehusx5trBCqRKclK3w5Ywh/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1hS0ULhY00EYSlxuiMHTF4Y7Pj50K_XMo/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1JIRlsZUwN-GSi5RByQp6aRM1Zx9HLgLH/view?usp=sharing"
+    },
+    {
+      "code": "7580108",
+      "name": "Thiết kế nội thất",
+      "specializations": [],
+      "nameEn": "Interior Design",
+      "decisionUrl": "https://drive.google.com/file/d/1GH_7VEaOFbjWaqMIeirAZ4raU6iyZAyd/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1bG5Y66zUgUFzDa7gMCAurkgRm0B5JAOA/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1pz8KX32ewAv_HjE8vE2kmLs1MbvHbrzC/view?usp=sharing"
+    },
+    {
+      "code": "7580101",
+      "name": "Kiến trúc",
+      "specializations": [],
+      "nameEn": "Architecture",
+      "decisionUrl": "https://drive.google.com/file/d/17ThPLd3eOt8FHH2wwyepoOvPDKqqp5do/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/10G_y6xa_2hwHh5G3xdNqN3Nt6RGVKxZs/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1hyZiLXGwCxGpccFJrMX1_yOMsDaX4w66/view?usp=sharing"
+    },
+    {
+      "code": "7510301",
+      "name": "Công nghệ kỹ thuật điện, điện tử",
+      "specializations": [
+        "Chuyên ngành Kỹ thuật điện, điện tử (Cử nhân)",
+        "Chuyên ngành Tự động hóa (Cử nhân)",
+        "Chuyên ngành Công nghệ vi mạch bán dẫn (Cử nhân)",
+        "Chuyên ngành Kỹ thuật điện, điện tử (Kỹ sư)",
+        "Chuyên ngành Tự động hóa (Kỹ sư)",
+        "Chuyên ngành Công nghệ vi mạch bán dẫn (Kỹ sư)"
+      ],
+      "nameEn": "Electrical and Electronic Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1UGVGE8T6PeLfATZs_8nUYMX8z96A7CmN/view?usp=sharing",
+      "curriculumUrl": null,
+      "descriptionUrl": null
+    },
+    {
+      "code": "7510205",
+      "name": "Công nghệ kỹ thuật ô tô",
+      "specializations": [
+        "Công nghệ kỹ thuật ô tô (Cử nhân)"
+      ],
+      "nameEn": "Automotive Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1t6Yrqa3P2bGqYo3tDQuEikgaNNau71cj/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1pHgDNAUmtZi-O01jvBsmLC2G3Y8TWa9W/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1JPircZbiyYirou7FMrIVIajXgZH_9WDg/view?usp=sharing"
+    },
+    {
+      "code": "7510205",
+      "name": "Công nghệ kỹ thuật ô tô",
+      "specializations": [
+        "Công nghệ kỹ thuật ô tô (Kỹ sư)",
+        "Công nghệ ô tô điện (Kỹ sư)"
+      ],
+      "nameEn": "Automotive Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1t6Yrqa3P2bGqYo3tDQuEikgaNNau71cj/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1UONOWvLb2d6_4aFtGwknHedyVp564i1f/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/160K6H2HuqnoUpe_HXWQ65RQjSJTOYjLc/view?usp=sharing"
+    },
+    {
+      "code": "7540101",
+      "name": "Công nghệ thực phẩm",
+      "specializations": [
+        "Chuyên ngành Dinh dưỡng và chế biến thực phẩm (cử nhân)",
+        "Chuyên ngành Đảm bảo chất lượng, an toàn và truy xuất nguồn gốc thực phẩm (cử nhân)",
+        "Chuyên ngành Dinh dưỡng và chế biến thực phẩm (kỹ sư)",
+        "Chuyên ngành Đảm bảo chất lượng, an toàn và truy xuất nguồn gốc thực phẩm, (kỹ sư)"
+      ],
+      "nameEn": "Food Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1eWdRdqsSojZEeFmygWJJwzu-hKopHwmj/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1DUwMZI6hjo8a6BG5TgiPr_CNmZDYb09Y/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1LAFCBWXQpWtOwnO5uu-m-8NEO0qW1G_O/view?usp=sharing"
+    },
+    {
+      "code": "7510401",
+      "name": "Công nghệ kỹ thuật hóa học",
+      "specializations": [
+        "Chuyên ngành Hóa học ứng dụng (cử nhân)",
+        "Chuyên ngành Hóa dược mỹ phẩm, (cử nhân)"
+      ],
+      "nameEn": "Chemical Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1y56-_eMIde3v-FnLimkIcq8Reo7auDCb/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/16Tw7Hf6AA2LFtt7RE7wJcYxW7usH09OR/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1j8P_8bXNIkPJAh3WacxfyW0UixwSRETh/view?usp=sharing"
+    },
+    {
+      "code": "7510401",
+      "name": "Công nghệ kỹ thuật hóa học",
+      "specializations": [
+        "Chuyên ngành Hóa học ứng dụng (kỹ sư)",
+        "Chuyên ngành Hóa dược mỹ phẩm (kỹ sư)"
+      ],
+      "nameEn": "Chemical Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1y56-_eMIde3v-FnLimkIcq8Reo7auDCb/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/177_q1dA92rTSNbmoT4w3rhSprpbn9alY/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1wlAIaBhRbRG5Y15c1A3gMUM1sBPV8yXC/view?usp=sharing"
+    },
+    {
+      "code": "7850101",
+      "name": "Quản lý tài nguyên và môi trường",
+      "specializations": [],
+      "nameEn": "Environmental and Resource Management",
+      "decisionUrl": "https://drive.google.com/file/d/1clSspgtEZeaIlTV5Ov-Y0wIH-7dPH_V1/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1asdOFUuxGzzVOmf7k0bE2el5XeYLaiVs/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/13-QRRrshoAe5cPQznIH1IXhXthfabjnF/view?usp=sharing"
+    },
+    {
+      "code": "7720203",
+      "name": "Hóa dược",
+      "specializations": [
+        "Chuyên ngành Hóa dược (cử nhân)",
+        "Chuyên ngành Dược liệu và hợp chất thiên nhiên (cử nhân)"
+      ],
+      "nameEn": "Pharmaceutical Chemistry",
+      "decisionUrl": "https://drive.google.com/file/d/148f9iaMfcVZcmntM5cUjO6fcqkeya-Wq/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/148f9iaMfcVZcmntM5cUjO6fcqkeya-Wq/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1QI7yYQ3Nt4BT8Qia0DUnEYK7Rwv0GCew/view?usp=sharing"
+    },
+    {
+      "code": "7440122",
+      "name": "Khoa học vật liệu",
+      "specializations": [
+        "Chuyên ngành Vật liệu tiên tiến và Công nghệ nano (cử nhân)"
+      ],
+      "nameEn": "Materials Science",
+      "decisionUrl": "https://drive.google.com/file/d/1chSwHOznS8O4V0CPwD9NfwiCewcK-5xI/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1lKIMQqdaNaLU5knqy9ARfClAQNHV3O9E/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1nKL2pJLeaQao67OyuKaNq3AX3sm3U97T/view?usp=sharing"
+    },
+    {
+      "code": "7810202",
+      "name": "Quản trị nhà hàng và dịch vụ ăn uống",
+      "specializations": [
+        "Chuyên ngành Quản trị nhà hàng và dịch vụ ăn uống (cử nhân)",
+        "Chuyên ngành Quản trị sự kiện (cử nhân)"
+      ],
+      "nameEn": "Restaurant Management and Gastronomy",
+      "decisionUrl": "https://drive.google.com/file/d/1ZeZWBJdYeDjHqZMI2lgKm_gCgpurZ0lJ/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1f-QVXO1PnjuytLpmvlp-aQDdC8RvswB6/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/174gyZpGUqj_pwgzA_N-K_pt31g0jNKsK/view?usp=sharing"
+    },
+    {
+      "code": "7810101",
+      "name": "Du lịch",
+      "specializations": [
+        "Chuyên ngành Quản lý du lịch (cử nhân)",
+        "Chuyên ngành Hướng dẫn du lịch (cử nhân)",
+        "Chuyên ngành Du lịch số (cử nhân)"
+      ],
+      "nameEn": "Tourism",
+      "decisionUrl": "https://drive.google.com/file/d/1f-QVXO1PnjuytLpmvlp-aQDdC8RvswB6/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1WgaYTR94sW5TWVbRLXS1B2G2Y_KqMDK-/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1tt1Uj6EzhOcfjb33_R3-C4TD6_tOzwIJ/view?usp=sharing"
+    },
+    {
+      "code": "7720301",
+      "name": "Điều dưỡng",
+      "specializations": [
+        "Chuyên ngành Điều dưỡng (cử nhân)",
+        "Chuyên ngành Hộ sinh (cử nhân)",
+        "Chuyên ngành Gây mê hồi sức (cử nhân)",
+        "Chuyên ngành Răng Hàm Mặt (cử nhân)"
+      ],
+      "nameEn": "Nursing",
+      "decisionUrl": "https://drive.google.com/file/d/1vEIGNVKdMt_pEj1KpuAKqJkrQ9LYPiAw/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1ttEQtfWvPmcLZKxRDwOqxVxrAwqzvT3a/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1QG5blmnI7BnmcA1LUNmccmdt2xKcp-zQ/view?usp=sharing"
+    },
+    {
+      "code": "7420201",
+      "name": "Công nghệ sinh học",
+      "specializations": [
+        "Chuyên ngành Công nghệ sinh học Y dược",
+        "Động vật (kỹ sư)",
+        "Chuyên ngành Nông nghiệp Công nghệ cao (kỹ sư)",
+        "Chuyên ngành Quản trị Công nghệ sinh học (kỹ sư)"
+      ],
+      "nameEn": "Biotechnology",
+      "decisionUrl": "https://drive.google.com/file/d/1aWcRSStIujMubvXZvmLf6zcear8SayNe/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1Dg0b3hdLZFzaOPcMtxXL0iV-jSvh9yTS/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1JGtVBKcUR2r5kIPjAgNBWJsZohoFgDuI/view?usp=sharing"
+    },
+    {
+      "code": "7640101",
+      "name": "Thú y",
+      "specializations": [
+        "Chuyên ngành Bệnh học Động vật (Bác sĩ thú y)",
+        "Chuyên ngành Dược Thú y (Bác sĩ thú y)",
+        "Chuyên ngành Thú y thủy sản (Bác sĩ thú y)",
+        "Chuyên ngành Thú cưng (Bác sĩ thú y)"
+      ],
+      "nameEn": "Veterinary Medicine",
+      "decisionUrl": "https://drive.google.com/file/d/1mmN52KChiFT37zNykvGeCtqLGp3EQlol/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1-lUQy1aZMF641rDHOet4PcmuwtP5g6tq/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1elIwx4V5CiSlx8tVTJMTXX-Ub3MvexdG/view?usp=sharing"
+    },
+    {
+      "code": "7340101",
+      "name": "Quản trị kinh doanh (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Kinh doanh sáng tạo (cử nhân)"
+      ],
+      "nameEn": "Business Administration",
+      "decisionUrl": "https://drive.google.com/file/d/11bGhwTjIrriZBoRAdcgmIK126Ma9GFKL/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1-lUQy1aZMF641rDHOet4PcmuwtP5g6tq/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1TEVsFS2CNiTbg7B2VooyINpq0auLWDti/view?usp=sharing"
+    },
+    {
+      "code": "7340101",
+      "name": "Quản trị kinh doanh (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Quản trị doanh nghiệp và công nghệ (cử nhân)"
+      ],
+      "nameEn": "Business Administration",
+      "decisionUrl": "https://drive.google.com/file/d/1di9lhKeJh_sr14z5HqrGm3gGONdV2xjZ/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1T2Qxu2n_C9xBcilHZCr98PBmeEXeUEEk/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1IT0mcaB6wzSeOSHuajX3EBh2x-aPFrPd/view?usp=sharing"
+    },
+    {
+      "code": "7480201",
+      "name": "Công nghệ thông tin (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Công nghệ và đổi mới sáng tạo (kỹ sư)"
+      ],
+      "nameEn": "Information Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1-2WNNQKFRqwZx9c5ttms8TT3576Nc6GB/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1ngxSiyFUk04IcZva1ubVnBgr--nvgJDm/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/18zrx0L1IafNWCN1pf11ugNvW9qGddqwq/view?usp=sharing"
+    },
+    {
+      "code": "7340115",
+      "name": "Marketing (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Marketing Số và Truyền thông Xã hội (cử nhân)"
+      ],
+      "nameEn": "Marketing",
+      "decisionUrl": "https://drive.google.com/file/d/1BOKnZQCRwCmlkXBs0sr_BTG95uMjmHlp/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/drive/folders/1sDdHoj3uohyaw_yIsuS6XsayTaqLqT0m",
+      "descriptionUrl": "https://drive.google.com/file/d/1eohYotyADaIRT9Mh_MhFYG9sT5Fep2Vk/view?usp=sharing"
+    },
+    {
+      "code": "7220204",
+      "name": "Ngôn ngữ Trung Quốc",
+      "specializations": [],
+      "nameEn": "Chinese Studies",
+      "decisionUrl": "https://drive.google.com/file/d/1THnQ1e5IdHp_NymUfON2jrlTdlMcRUg7/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1THnQ1e5IdHp_NymUfON2jrlTdlMcRUg7/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1PxpcNdrRtSDlULPgBC7pvoClpB9vocXs/view?usp=sharing"
+    },
+    {
+      "code": "7510605",
+      "name": "Logistics và Quản lý chuỗi cung ứng",
+      "specializations": [
+        "Chuyên ngành Công nghệ Logistics (Kỹ sư)"
+      ],
+      "nameEn": "Logistics and Supply Chain Management",
+      "decisionUrl": "https://drive.google.com/file/d/1d79oQVOvurMVLQmghaDSOtJs9tKWSoe6/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1Yn6fidgKQ23N9MgH3QxqMI8Sysx2Ymhu/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1qqtcriKX23RB9Sqo44q5TY3cbnbySLvq/view?usp=sharing"
+    },
+    {
+      "code": "7340122",
+      "name": "Thương mại điện tử",
+      "specializations": [],
+      "nameEn": "E-Commerce",
+      "decisionUrl": "https://drive.google.com/file/d/1F8TneKmpVlj74CvanmGAvLq-s4MNSvvc/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1YZ4UbtQL3_9rekEAGMvstc6YSQtBCuov/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1zGWinfPBcV0paIiHGxCa3vtsOvLdIC2K/view?usp=sharing"
+    },
+    {
+      "code": "7510203",
+      "name": "Công nghệ kỹ thuật cơ điện tử",
+      "specializations": [
+        "Chuyên ngành Công nghệ kỹ thuật cơ điện tử (Cử nhân)",
+        "Chuyên ngành Robot và trí tuệ nhân tạo (Cử nhân)"
+      ],
+      "nameEn": "Mechatronics Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1ws1Rk7doB6AEZeaWJl9WPu3D35m1uHaW/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1glBoFV8NvKFeqxPgYzFnE-S0_AgD5rw1/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1AAHdYSiWrbtoAR7tjkJrbQhHZkb0Bv_h/view?usp=sharing"
+    },
+    {
+      "code": "7340101",
+      "name": "Quản trị kinh doanh",
+      "specializations": [
+        "Chuyên ngành Kinh doanh Tổng hợp (Cử nhân)",
+        "Chuyên ngành Kinh doanh Bất động sản (Cử nhân)",
+        "Chuyên ngành Kinh doanh Thương mại (Cử nhân)"
+      ],
+      "nameEn": "Business Administration",
+      "decisionUrl": "https://drive.google.com/file/d/1-nFBX7dpOlkjMDNJpwuSdCzVFij5aEy6/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1rKm0xjQWahnmM0pZ_HSXRzg8e3oCQq-C/view",
+      "descriptionUrl": "https://drive.google.com/file/d/19onvPWSWKqlBVzTOQb5sqKdniWYyZ1AA/view?usp=sharing"
+    },
+    {
+      "code": "7340404",
+      "name": "Quản trị nhân lực",
+      "specializations": [],
+      "nameEn": "Human Resource Management",
+      "decisionUrl": "https://drive.google.com/file/d/1-nFBX7dpOlkjMDNJpwuSdCzVFij5aEy6/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1lvO2C4PSggyJOtgdgIvNulJfY7nK3Si9/view",
+      "descriptionUrl": "https://drive.google.com/file/d/16SAv_M6rSRcG4sIy6by7kUnNJvgAgNe0/view?usp=sharing"
+    },
+    {
+      "code": "7510605",
+      "name": "Logistics và Quản lý chuỗi cung ứng",
+      "specializations": [
+        "Chuyên ngành Logistics và Quản lý chuỗi cung ứng (Cử nhân)"
+      ],
+      "nameEn": "Logistics and Supply Chain Management",
+      "decisionUrl": "https://drive.google.com/file/d/1N3vKU_YHI78mnRF69dNTK16VWk0N8TdV/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/18_ST9GsdbJEjpFk6XvXAz9If84eX4MeO/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1Z1zyRy8bJY5TiL8gL7VJG1ytYm8Ulq2K/view?usp=sharing"
+    },
+    {
+      "code": "7340115",
+      "name": "Marketing",
+      "specializations": [],
+      "nameEn": "Marketing",
+      "decisionUrl": "https://drive.google.com/file/d/1H7Xn-hVB5yNerGXwjzzzMff7t2nv8RJd/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1FiTEq_KClSz6iKf-Fl92NiAnkVfMaFNk/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/18B66DKHyl-MhdYR2m6ZouhB_wGGHHpin/view?usp=sharing"
+    },
+    {
+      "code": "7340120",
+      "name": "Kinh doanh quốc tế",
+      "specializations": [],
+      "nameEn": "International Business",
+      "decisionUrl": "https://drive.google.com/file/d/12lik0r7gKnvqu1kdLbfodwHCwVRmDK0g/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1xGmGYGl13mZDJnEW4ltou2HtosADw2Le/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1-JUizEEfKCvBVFck3OJRDZaU1df2Sbw0/view?usp=sharing"
+    },
+    {
+      "code": "7380107",
+      "name": "Luật kinh tế",
+      "specializations": [],
+      "nameEn": "Economic Law",
+      "decisionUrl": "https://drive.google.com/file/d/1_qVSNf-_UkD6wh0gqfSMIfSXl_VdEAXH/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/17CtKv0IyM1D7KfQRTYGDk3zetnq9PZO7/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1su102aRbvnViDBsJtqmU4-UsJy__yadQ/view?usp=sharing"
+    },
+    {
+      "code": "7380101",
+      "name": "Luật",
+      "specializations": [
+        "Chuyên ngành Luật hành chính (Cử nhân)",
+        "Chuyên ngành Luật dân sự (Cử nhân)",
+        "Chuyên ngành Luật hình sự (Cử nhân)"
+      ],
+      "nameEn": "Law",
+      "decisionUrl": null,
+      "curriculumUrl": null,
+      "descriptionUrl": null
+    },
+    {
+      "code": "7320108",
+      "name": "Quan hệ công chúng",
+      "specializations": [],
+      "nameEn": "Public Relations",
+      "decisionUrl": "https://drive.google.com/file/d/125bQbQIlX-M5v4EQBWVeq4rmE2bylnrS/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1V6ZRTPT4X4OoqPQQ6wLQdiK0PtLGSmw1/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/184ZJ4Vs3sGRQPFwBgihSq4v0iVphZ1Q9/view?usp=sharing"
+    },
+    {
+      "code": "7480201",
+      "name": "Công nghệ thông tin",
+      "specializations": [
+        "Chuyên ngành Khoa học máy tính (Cử nhân)",
+        "Chuyên ngành Hệ thống thông tin (Cử nhân)",
+        "Chuyên ngành Kỹ thuật Công nghệ thông tin (Cử nhân)",
+        "Chuyên ngành Khoa học máy tính (Kỹ sư)",
+        "Chuyên ngành Hệ thống thông tin (Kỹ sư)",
+        "Chuyên ngành Kỹ thuật Công nghệ thông tin (Kỹ sư)"
+      ],
+      "nameEn": "Information Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1lRbclJhezy1_P8Yy_kDKyh0_ggiHc5Ot/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1lP1XSmy-4HXvFEQyyuh5Q3ta9YcN6fd_/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1wQ5vFPz6fmvVPs2CCaVYSFCZVZrUZVC0/view?usp=sharing"
+    },
+    {
+      "code": "7480103",
+      "name": "Kỹ thuật phần mềm",
+      "specializations": [
+        "Chuyên ngành Công nghệ kỹ thuật phần mềm (Cử nhân)",
+        "Chuyên ngành Quản trị dự án phần mềm (Cử nhân)",
+        "Chuyên ngành Thực tế ảo và Lập trình Games (Cử nhân)",
+        "Chuyên ngành Công nghệ kỹ thuật phần mềm (Kỹ sư)",
+        "Chuyên ngành Quản trị dự án phần mềm (Kỹ sư)",
+        "Chuyên ngành Thực tế ảo và Lập trình Games (Kỹ sư)"
+      ],
+      "nameEn": "Software Engineering",
+      "decisionUrl": "https://drive.google.com/file/d/1fRTnJpmTtRtoMwzRkmeeB7r8Xb6t5ZZO/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1a5vwAL8FOUxYy4lCsjlErsuFYv-Rla3F/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1MQYFH_Zu2x1QIympQorx7hxG9F8evUfl/view?usp=sharing"
+    },
+    {
+      "code": "7480102",
+      "name": "Mạng máy tính và truyền thông dữ liệu",
+      "specializations": [
+        "Chuyên ngành Công nghệ kỹ thuật mạng. (Cử nhân)",
+        "Chuyên ngành Quản trị hệ thống mạng. (Cử nhân)",
+        "Chuyên ngành An ninh không gian mạng (Cử nhân)",
+        "Chuyên ngành Công nghệ kỹ thuật mạng. (Kỹ sư)",
+        "Chuyên ngành Quản trị hệ thống mạng. (Kỹ sư)",
+        "Chuyên ngành An ninh không gian mạng (Kỹ sư)"
+      ],
+      "nameEn": "Computer Networks and Data Communications",
+      "decisionUrl": "https://drive.google.com/file/d/1scXjG_Ninx6MohvVvura36Vbb1l-MMsQ/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1a3gy9tqK5gPg3HDMimWYvosGvmYl479a/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1hCufovVdCzu65XYWPU4NaM1rGkkqxvPP/view?usp=sharing"
+    },
+    {
+      "code": "7480107",
+      "name": "Trí tuệ nhân tạo",
+      "specializations": [
+        "Chuyên ngành Công nghệ Trí tuệ nhân tạo (Cử nhân)",
+        "Chuyên ngành Hệ thống thông minh (Cử nhân)",
+        "Chuyên ngành Thị giác máy tinh (Cử nhân)",
+        "Chuyên ngành Công nghệ Trí tuệ nhân tạo (Kỹ sư)",
+        "Chuyên ngành Hệ thống thông minh (Kỹ sư)",
+        "Chuyên ngành Thị giác máy tinh (Kỹ sư)"
+      ],
+      "nameEn": "Artificial Intelligence",
+      "decisionUrl": "https://drive.google.com/file/d/11PEvR6nI2U-HsiJVTUF0mN9Ia1lgUk-C/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1gwH4VaXPCAwWHLaAyb1sUHp8ilzwMfR0/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1Ds5SxECd0JVCj9sWhCdt44QX1FArGfvS/view?usp=sharing"
+    },
+    {
+      "code": "7460108",
+      "name": "Khoa học dữ liệu",
+      "specializations": [
+        "Chuyên ngành Công nghệ khoa học dữ liệu (Cử nhân)",
+        "Chuyên ngành Dữ liệu tài nguyên môi trường (Cử nhân)",
+        "Chuyên ngành Quản lý và khai thác dữ liệu (Cử nhân)",
+        "Chuyên ngành Công nghệ khoa học dữ liệu (Kỹ sư)",
+        "Chuyên ngành Dữ liệu tài nguyên môi trường (Kỹ sư)",
+        "Chuyên ngành Quản lý và khai thác dữ liệu (Kỹ sư)"
+      ],
+      "nameEn": "Data Science",
+      "decisionUrl": "https://drive.google.com/file/d/1aW78z3V-KroAjD97p6l12ZxjKp_5JslN/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1nwdML2GCyZNJq-7x-2WTzxsVIG682n7-/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1DUhUY-BBtlt3W2Zd69cPyO9U-B_b4gi5/view?usp=sharing"
+    },
+    {
+      "code": "7810201",
+      "name": "Quản trị khách sạn",
+      "specializations": [],
+      "nameEn": "Hospitality Management",
+      "decisionUrl": "https://drive.google.com/file/d/1P2FPSnzij1fVdIYjZ2N0KjUMARWDws9U/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/145_zvUZnM_h_YHwCY6QuMRC6jdl8wXWI/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/18fdIMAeN12SDIW9nLerDbMUBNYYXS-_R/view?usp=sharing"
+    },
+    {
+      "code": "7310401",
+      "name": "Tâm lý học",
+      "specializations": [
+        "Chuyên ngành Tham vấn",
+        "Trị liệu (Cử nhân)",
+        "Chuyên ngành Tham vấn",
+        "Quản trị nhân sự (Cử nhân)"
+      ],
+      "nameEn": "Psychology",
+      "decisionUrl": "https://drive.google.com/file/d/1_MSPY-cDLagDLMPY7bIZ8FUusv8BR8-e/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/16oZxqSc30XG50Q_9a5WRTWsN0zIqvlUs/view?usp=drive_link",
+      "descriptionUrl": "https://drive.google.com/file/d/1OflXjjFcX8kb53VuBm1XIBdNsDNgfT_u/view?usp=sharing"
+    },
+    {
+      "code": "7140103",
+      "name": "Công nghệ giáo dục",
+      "specializations": [
+        "Chuyên ngành Ứng dụng công nghệ vào giáo dục (Cử nhân)",
+        "Chuyên ngành Thiết kế và phát triển công nghệ giáo dục (Cử nhân)",
+        "Chuyên ngành Quản trị công nghệ giáo dục (Cử nhân)"
+      ],
+      "nameEn": "Educational Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1csVt_qbCaaTjC6gPBuFwELX74VqEiJSc/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1fHwkORevuk2O52Ez0w05NeMZAomLtgss/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1aqJn6gKf6-vlor_dSMCA0Xww4FMrzVg7/view?usp=sharing"
+    },
+    {
+      "code": "7210205",
+      "name": "Thanh nhạc",
+      "specializations": [],
+      "nameEn": "Vocal Music",
+      "decisionUrl": "https://drive.google.com/file/d/1i6r9nc4u07o9hG1Y3mgBu0-7XccWhGJ6/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1MSIqPLxVoHi9dBPhT_KcuYL7OYX1E9Ea/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1O5xf6ryFyADMuDGH0bxfDKFlZvme__te/view?usp=sharing"
+    },
+    {
+      "code": "7210208",
+      "name": "Piano",
+      "specializations": [],
+      "nameEn": "Piano",
+      "decisionUrl": "https://drive.google.com/file/d/1PFvtci-TCDMl74H0IOQ-5VVexlU64n3L/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1oFh74r9S-qr1R31dksCSpAmgWUW04TvB/view?usp=drive_link",
+      "descriptionUrl": "https://drive.google.com/file/d/16REoR069ROant0xosB9iGi8UW5_nynt0/view?usp=drive_link"
+    },
+    {
+      "code": "7210234",
+      "name": "Diễn viên kịch, điện ảnh - truyền hình",
+      "specializations": [],
+      "nameEn": "Film, Television and Theatre Acting",
+      "decisionUrl": "https://drive.google.com/file/d/1xsdRVSE0zmN5-JxFLJWW0P6GydE3t1N8/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1nKg5T0XxXRFhAeRO1Akd7r6y3mG5bBQG/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1rW0hHxh3hUwjaMdNUzTWaYN7bnpTqn0u/view?usp=sharing"
+    },
+    {
+      "code": "7720201",
+      "name": "Dược học",
+      "specializations": [
+        "Chuyên ngành Quản lý và cung ứng thuốc (Dược sĩ)",
+        "Chuyên ngành Sản xuất và phát triển thuốc (Dược sĩ)",
+        "Chuyên ngành Dược lâm sàng (Dược sĩ)"
+      ],
+      "nameEn": "Pharmacy",
+      "decisionUrl": "https://drive.google.com/file/d/14oCcFIvboozu-R1yiXwOTqEiLNFT5bhU/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1JmKZcOPadbh-mWMZedQbHc6yNisEtH1e/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1aqp3ByC6HaovfS8NWwIoInmcEMbyK-GL/view?usp=sharing"
+    },
+    {
+      "code": "7720601",
+      "name": "Kỹ thuật xét nghiệm y học",
+      "specializations": [],
+      "nameEn": "Medical Laboratory Techniques",
+      "decisionUrl": "https://drive.google.com/file/d/1YeSxav_eEtPbv5PI3Pu3EpyoSR-snLZn/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1HRJgpA-JVSGgmZtMv3HJSTzFbVM5GAx0/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1cmHhUTNnLmwSC4dpk2ueQSEjBobH9Wri/view?usp=sharing"
+    },
+    {
+      "code": "7720101",
+      "name": "Y khoa",
+      "specializations": [],
+      "nameEn": "Medicine",
+      "decisionUrl": "https://drive.google.com/file/d/1YeSxav_eEtPbv5PI3Pu3EpyoSR-snLZn/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1_XvHKFmbORPDxfv3q9T63DbA7-GCsyhF/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1nxAPn3lpYdq16X60NQe_epBrq1h6aIQm/view?usp=sharing"
+    },
+    {
+      "code": "7720110",
+      "name": "Y học dự phòng",
+      "specializations": [],
+      "nameEn": "Preventive Medicine",
+      "decisionUrl": "https://drive.google.com/file/d/1_XfEIaG--9mcbEeY7ONge31oLqvjqEs6/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1zvQf3MsqfSwjiN5U3unx8jwaHXHFnD1G/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1fkKD9_rjSYs8b-UJZoUOXH6SyjEWrJXf/view?usp=sharing"
+    },
+    {
+      "code": "7520403",
+      "name": "Vật lý y khoa",
+      "specializations": [],
+      "nameEn": "Medical Physics",
+      "decisionUrl": "https://drive.google.com/file/d/18TC5QMGSqckjquFfkVfNNUluVbraI-AS/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/10anljqzyNGcpufCHZbe1iwPuxpGCYwJ8/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/149Sx4B7__pP5rhyKShMYBYEpfNBnmZPi/view?usp=sharing"
+    },
+    {
+      "code": "7520212",
+      "name": "Kỹ thuật y sinh",
+      "specializations": [],
+      "nameEn": "Biomedical Engineering",
+      "decisionUrl": "https://drive.google.com/file/d/1hdwsGZ63MGZE8xKVJreae5p1i7m2Hhhe/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1m8fD_G_g8JB2I_qVMbA7aWWsLHAzp31u/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1X35BvWgkXqRSObakCbwIbYG4MUVtPilD/view?usp=sharing"
+    },
+    {
+      "code": "7720603",
+      "name": "Kỹ thuật phục hồi chức năng",
+      "specializations": [
+        "Chuyên ngành Vật lý trị liệu (Cử nhân)"
+      ],
+      "nameEn": "Rehabilitation",
+      "decisionUrl": "https://drive.google.com/file/d/1nWCe_1-v890zS3MCeiSMtRkaEL20QmmI/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/14gTGKKEG_iDFEmkqvJWifAc9C1Dc9PHM/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1s9uo1Sg480Ge2gi5zFNG6juiiK65xNpQ/view?usp=sharing"
+    },
+    {
+      "code": "7720802",
+      "name": "Quản lý bệnh viện",
+      "specializations": [
+        "Chuyên ngành Quản trị bệnh viện (Cử nhân)",
+        "Chuyên ngành Thư ký y khoa (Cử nhân)",
+        "Chuyên ngành Công tác xã hội bệnh viện (Cử nhân)"
+      ],
+      "nameEn": "Hospital management",
+      "decisionUrl": "https://drive.google.com/file/d/1BQMCCTaWC1nZ1e4NwErqmnJMLPYm6ei0/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1NXma1-RtBWNOUo_rOyoLuDcrWoqp74Sf/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1MzlKQZtoHfCsE9PCjQMHZjg9I6OdXHa_/view?usp=sharing"
+    },
+    {
+      "code": "7720115",
+      "name": "Y học cổ truyền",
+      "specializations": [],
+      "nameEn": "Traditional Medicine",
+      "decisionUrl": "https://drive.google.com/file/d/1XpiZy_P8CXn9ujg_4Ha2i_JTgpf0BDBu/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1_oa4vl7VwlOYe4T5ndE4watMmnhH2TSv/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1BoQb5kWyL-6gkUjXHvzaZxBp-5mGWtPr/view?usp=sharing"
+    },
+    {
+      "code": "7720501",
+      "name": "Răng - Hàm - Mặt",
+      "specializations": [],
+      "nameEn": "Dentistry",
+      "decisionUrl": "https://drive.google.com/file/d/1rREZLb7GXFAjEaOVi-iffiLMUa_PVp_7/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1PWrzTE2f_4ON2d_cm6875YqlRhFcmKHJ/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1O31X5evjuOk9xxHdRgxNJAKw6szACDRC/view?usp=sharing"
+    },
+    {
+      "code": "7220201",
+      "name": "Ngôn ngữ Anh",
+      "specializations": [
+        "Chuyên ngành Phương pháp giảng dạy tiếng Anh (Cử nhân)",
+        "Chuyên ngành Biên phiên dịch (Cử nhân)",
+        "Chuyên ngành Tiếng Anh thương mại (Cử nhân)",
+        "Chuyên ngành Sư phạm mầm non (Cử nhân)"
+      ],
+      "nameEn": "English Studies",
+      "decisionUrl": "https://drive.google.com/file/d/10tqyKSJpzHZSEXp_Hf20yxvxpnPNfeJe/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1ttKB3YcbrOo5TBT6eqPlrE_UZAzhzZ55/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1juiMGHwW-MmAqbmfipdKZiDoWnmoEHHK/view?usp=sharing"
+    },
+    {
+      "code": "7310608",
+      "name": "Đông phương học",
+      "specializations": [
+        "Chuyên ngành Hàn Quốc học (Cử nhân)",
+        "Chuyên ngành Nhật Bản học (Cử nhân)"
+      ],
+      "nameEn": "Oriental Studies",
+      "decisionUrl": "https://drive.google.com/file/d/1SVewfmjH7EVDE1q0LBgYkehY5a47t-on/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1384EwvxCpfsQvyc48PINczs8l3yGLIkR/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/12Z3lgqPSTdNtpLsFVjVbBXM8BJ9Hc2bZ/view?usp=sharing"
+    },
+    {
+      "code": "7210404",
+      "name": "Thiết kế thời trang",
+      "specializations": [],
+      "nameEn": "Fashion Design",
+      "decisionUrl": "https://drive.google.com/file/d/1Sr7Iv1U6kkXkhBnxi58DjV8wrLYv6O5n/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1-qwudzIYhzQPuRo2vGeq4HmPHXOiU-Ok/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1gG1fEGb9Cuae2MQDCVUyGhtNaA1dNoKw/view?usp=sharing"
+    },
+    {
+      "code": "7810201",
+      "name": "Quản trị khách sạn (Chuẩn quốc tế)",
+      "specializations": [],
+      "nameEn": "Hospitality Management",
+      "decisionUrl": "https://drive.google.com/file/d/1ZsskoQKN8jyNkFK2kir5byV9nFgopk4X/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1CQ1fE46jxZsNykSjzSSds6XV8coJ6rwM/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1awxRP2dvip8vBBhoP85svLh8FwPV7B-C/view?usp=sharing"
+    },
+    {
+      "code": "7510605",
+      "name": "Logistics và Quản lý chuỗi cung ứng (chuẩn quốc tế)",
+      "specializations": [],
+      "nameEn": "Logistics and Supply Chain Management",
+      "decisionUrl": "https://drive.google.com/file/d/1CjxLdY25quI3WhCV9aBxkoRB2qjdPo34/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1FB5S75o_-awBAqdrhXNib0fI6R6Kpla-/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1-I84siQhTpIko6KitcwOkb8ze-gib-wB/view?usp=sharing"
+    },
+    {
+      "code": "7510205",
+      "name": "Công nghệ kỹ thuật ô tô (chuẩn quốc tế)",
+      "specializations": [],
+      "nameEn": "Automotive Engineering Technology",
+      "decisionUrl": "https://drive.google.com/file/d/12pCmWDYLePjRVCQd3N9WcSNK01vdTIYw/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1i_N_5B8N5IIWreJ7mo_49ccYrozwwVK9/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1OFfaPLqI6dyzTOAvHooc2wI9CN7q24et/view?usp=sharing"
+    },
+    {
+      "code": "7480201",
+      "name": "Công nghệ thông tin (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Kỹ thuật phần mềm (Kỹ sư)"
+      ],
+      "nameEn": "Information Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1x_4PMGtw7XQl3uaL--bn9L3HdjRQUM7X/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1xgPkOlK3FPkxMHx94n5s01G-9tiytXdZ/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1t3aJEArA4K5sj2j4lg4OdT5XHuskL99k/view?usp=sharing"
+    },
+    {
+      "code": "7340301",
+      "name": "Kế toán (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Kế toán tài chính (Cử nhân)"
+      ],
+      "nameEn": "Accounting",
+      "decisionUrl": "https://drive.google.com/file/d/1DdcFIPGk8fy2RhCO4dOnw4tGvz50i8_3/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1ZzMt3uwgGd5mY_NH3Cb0BGbS-iiCsQlq/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1oRr2pJW4XqBZtedi5KixS-33LNd5AzeW/view?usp=sharing"
+    },
+    {
+      "code": "7340101",
+      "name": "Quản trị kinh doanh (chuẩn quốc tế)",
+      "specializations": [
+        "Chuyên ngành Kinh doanh Quốc tế (Cử nhân)"
+      ],
+      "nameEn": "Business Administration",
+      "decisionUrl": "https://drive.google.com/file/d/1faYcyM0s0ZvNaNsbOVWW6LO39xpkJlSl/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1Kmok99SGIhnkXIO6jAi9NQqTpuXsXrBP/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/19xUWBwNQ6xUmvtY-wZclbjR9BWi266Mm/view?usp=sharing"
+    },
+    {
+      "code": "7340122",
+      "name": "Thương mại điện tử (chuẩn quốc tế)",
+      "specializations": [],
+      "nameEn": "E-Commerce",
+      "decisionUrl": "https://drive.google.com/file/d/1l27e0VZz_-ri3_JlwP5gdffIoj6NV1yD/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1fziS57UeKEy3dCoKu3UsVVMZyU78tUeK/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1twwgjvnO6mCjajGcwFB9MadF2b2p7a9N/view?usp=sharing"
+    },
+    {
+      "code": "7380107",
+      "name": "Luật kinh tế (chuẩn quốc tế)",
+      "specializations": [],
+      "nameEn": "Economic Law",
+      "decisionUrl": "https://drive.google.com/file/d/1bhafvroWxEY-HsCkY_c94Vmkl6lYXLEv/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1MezVVu6uaSW9lyWQWSIY2_crWD3LY-21/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1tJ_6BOL16yeWpaRVbQw9L87aQ-FxiYr_/view?usp=sharing"
+    },
+    {
+      "code": "7480201",
+      "name": "Công nghệ thông tin",
+      "specializations": [
+        "Chuyên ngành Công nghệ thông tin và dữ liệu tài nguyên môi trường (cử nhân)"
+      ],
+      "nameEn": "Information Technology",
+      "decisionUrl": "https://drive.google.com/file/d/1qm4ZM2sCnjLlbltAJiTK1lKAoRCZ_Ioe/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1fGczz48QDbqEOIQH_DFDqXy07z6ukcVr/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1dkBc_xGs6K-XPwKrCjTXQDEblCNvN6Kr/view?usp=sharing"
+    },
+    {
+      "code": "7580201",
+      "name": "Kỹ thuật xây dụng",
+      "specializations": [],
+      "nameEn": "Civil Engineering",
+      "decisionUrl": "https://drive.google.com/file/d/13WGCqLOay1f3xqlFzitsxCEy-0SNDela/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1pecp-Sw-n8k_p89lNAc7QkUI_KhfYC8S/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1-Ss6fJ_3Nf-WZVN6VhBIXC_iZrOQOM8q/view?usp=sharing"
+    },
+    {
+      "code": "7210243",
+      "name": "Biên đạo múa",
+      "specializations": [],
+      "nameEn": "Choreography",
+      "decisionUrl": "https://drive.google.com/file/d/1FW3fVZTCGzs23OXPphIpKDbnHMyLZ8cJ/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1mN94gaXT-3fyP4XT-fSKWWNR4XEgywrZ/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1NntzX3Q6Kq5tE2t-_cuBhq0cGRJxgP4n/view?usp=sharing"
+    },
+    {
+      "code": "7310109",
+      "name": "Kinh tế số",
+      "specializations": [],
+      "nameEn": "Business Economics",
+      "decisionUrl": "https://drive.google.com/file/d/1fbVPz3ZloBVDYA-6LPBe_wD_iuPvfYGE/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1Gj_IvcRA5--QbNkKKdRkUYVcuk44W0nR/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1ShEa23AqwVBqbSkREka_Qyv99RlBc5Wx/view?usp=sharing"
+    },
+    {
+      "code": "7520103",
+      "name": "Kỹ thuật cơ khí",
+      "specializations": [
+        "Công nghệ Chế tạo máy số (kỹ sư)",
+        "Cơ khí tự động (kỹ sư)"
+      ],
+      "nameEn": "Mechanical Engineering",
+      "decisionUrl": "https://drive.google.com/file/d/1AX8HHsCxANO6LNkizkDcRLy8eYU_htZM/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1SvGhqWDVcG6G2MoMpu1I23YOY8BN4Z0v/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1965feJdM97aqVHPH_z12i1uBvkBwnwWp/view?usp=sharing"
+    },
+    {
+      "code": "7520103",
+      "name": "Kỹ thuật cơ khí",
+      "specializations": [
+        "Công nghệ Chế tạo máy số (cử nhân)",
+        "Cơ khí tự động (cử nhân)"
+      ],
+      "nameEn": "Mechanical Engineering",
+      "decisionUrl": "https://drive.google.com/file/d/1AX8HHsCxANO6LNkizkDcRLy8eYU_htZM/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1X8I1A0By2m4J4qSauIQKfhG67dXi6eRx/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1H74amkr1nxw_6drvHSJd3Y2UCAdHLtiM/view?usp=sharing"
+    },
+    {
+      "code": "7420204",
+      "name": "Khoa học y sinh",
+      "specializations": [],
+      "nameEn": "Biomedical science",
+      "decisionUrl": "https://drive.google.com/file/d/1Vs4eIBPYHWIdg-HGFkmVq2zwJSqQWih0/view?usp=sharing",
+      "curriculumUrl": "https://drive.google.com/file/d/1nd-Ef-TU_2QltJba0_br0IsHYEoCqOL6/view?usp=sharing",
+      "descriptionUrl": "https://drive.google.com/file/d/1E9fYBHpX_LYeF9CrLcRdrC6EEwFd6jUP/view?usp=sharing"
+    }
+  ]
+}

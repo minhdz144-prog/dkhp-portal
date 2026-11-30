@@ -1,0 +1,198 @@
+{
+  "fn": "listLecturers",
+  "actor": "admin",
+  "args": [
+    "",
+    1,
+    20
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b97aedf4593a36747438",
+        "userId": "6af4b979edf4593a36747410",
+        "code": "gv001",
+        "fullName": "Đặng Thanh Hương",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "TS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747439",
+        "userId": "6af4b97aedf4593a36747417",
+        "code": "gv002",
+        "fullName": "Lê Thanh Hoa",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "TS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674743a",
+        "userId": "6af4b97aedf4593a36747416",
+        "code": "gv003",
+        "fullName": "Bùi Ngọc Hân",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674743b",
+        "userId": "6af4b979edf4593a36747411",
+        "code": "gv004",
+        "fullName": "Võ Bảo Tâm",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674743c",
+        "userId": "6af4b979edf4593a36747412",
+        "code": "gv005",
+        "fullName": "Huỳnh Minh Anh",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "TS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674743d",
+        "userId": "6af4b979edf4593a36747413",
+        "code": "gv006",
+        "fullName": "Phạm Thu Lan",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674743e",
+        "userId": "6af4b979edf4593a36747414",
+        "code": "gv007",
+        "fullName": "Phạm Thanh Châu",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674743f",
+        "userId": "6af4b97aedf4593a36747415",
+        "code": "gv008",
+        "fullName": "Đặng Bảo Anh",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "PGS.TS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747440",
+        "userId": "6af4b97aedf4593a3674741e",
+        "code": "gv009",
+        "fullName": "Đặng Hoàng Thịnh",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "TS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747441",
+        "userId": "6af4b97aedf4593a3674741f",
+        "code": "gv010",
+        "fullName": "Ngô Anh Hải",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747442",
+        "userId": "6af4b97aedf4593a36747420",
+        "code": "gv011",
+        "fullName": "Phạm Thành Kiên",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747443",
+        "userId": "6af4b97aedf4593a36747422",
+        "code": "gv012",
+        "fullName": "Dương Bảo Trâm",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747444",
+        "userId": "6af4b97aedf4593a36747421",
+        "code": "gv013",
+        "fullName": "Lê Quốc Trung",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747445",
+        "userId": "6af4b97aedf4593a36747423",
+        "code": "gv014",
+        "fullName": "Lâm Phương Nhi",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747446",
+        "userId": "6af4b97aedf4593a3674742d",
+        "code": "gv015",
+        "fullName": "Lý Văn Lộc",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747447",
+        "userId": "6af4b97aedf4593a3674742c",
+        "code": "gv016",
+        "fullName": "Lê Minh My",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "TS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747448",
+        "userId": "6af4b97aedf4593a3674742f",
+        "code": "gv017",
+        "fullName": "Nguyễn Khánh Châu",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a36747449",
+        "userId": "6af4b97aedf4593a3674742e",
+        "code": "gv018",
+        "fullName": "Trương Thị Hương",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "ThS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674744a",
+        "userId": "6af4b97aedf4593a36747430",
+        "code": "gv019",
+        "fullName": "Lâm Thu Vy",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "PGS.TS."
+      },
+      {
+        "id": "6af4b97aedf4593a3674744b",
+        "userId": "6af4b97aedf4593a36747431",
+        "code": "gv020",
+        "fullName": "Lý Thu Hằng",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "academicTitle": "TS."
+      }
+    ],
+    "total": 20,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

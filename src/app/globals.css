@@ -1,0 +1,448 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   LỘ TRÌNH — Design tokens (xem docs/DESIGN.md mục 2)
+   Quy tắc: component CHỈ dùng token (bg-primary, text-muted-foreground…),
+   không đặt mã màu trực tiếp. Lưu ý tên của shadcn:
+   - `accent`  = nền hover của menu/dropdown (KHÔNG phải màu nhấn thương hiệu)
+   - `coral`   = màu nhấn thương hiệu (chỉ trang trí/nền nhấn)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Design v3: MỘT họ chữ sans (Be Vietnam Pro) — thứ bậc bằng cỡ/độ đậm. font-heading/font-serif giữ tên
+     (lớp `font-serif` cũ vẫn chạy) nhưng trỏ cùng font sans; v2 dùng Newsreader (serif kiểu báo). */
+  --font-heading: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-subtle: var(--primary-subtle);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  /* Nền ngà + mặt thẻ + màu tuyến (DESIGN.md mục 2). paper/rule/ink là tên cũ của v2 (bí danh). */
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-paper: var(--paper);
+  --color-ink: var(--foreground);
+  --color-rule: var(--rule);
+  --color-line-1: var(--line-1);
+  --color-line-2: var(--line-2);
+  --color-line-3: var(--line-3);
+  --color-line-4: var(--line-4);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Thương hiệu + trạng thái */
+  --color-coral: var(--coral);
+  --color-coral-subtle: var(--coral-subtle);
+  --color-coral-text: var(--coral-text);
+  --color-coral-foreground: var(--coral-foreground);
+  --color-success: var(--success);
+  --color-success-subtle: var(--success-subtle);
+  --color-warning: var(--warning);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-danger: var(--destructive);
+  --color-danger-subtle: var(--danger-subtle);
+  --color-info: var(--info);
+  --color-info-subtle: var(--info-subtle);
+  --color-hero: var(--hero);
+  --color-hero-foreground: var(--hero-foreground);
+  --color-hero-muted: var(--hero-muted);
+
+  /* Màu theo học phần cho thời khóa biểu (gán theo hash(mã HP) % 8) */
+  --color-course-1: var(--course-1);
+  --color-course-2: var(--course-2);
+  --color-course-3: var(--course-3);
+  --color-course-4: var(--course-4);
+  --color-course-5: var(--course-5);
+  --color-course-6: var(--course-6);
+  --color-course-7: var(--course-7);
+  --color-course-8: var(--course-8);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Thang bo góc cố định: sm 8px (input, chip) · lg 12px (thẻ, nút) · xl 16px (dialog, hero) */
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+}
+
+/* Bóng đổ trung tính (v3): xs = thẻ (cùng viền 1px) · md = dropdown/hover · lg = dialog */
+@theme {
+  --shadow-xs: 0 1px 2px rgb(24 24 27 / 0.05);
+  --shadow-sm: 0 1px 2px rgb(24 24 27 / 0.05), 0 1px 3px rgb(24 24 27 / 0.05);
+  --shadow-md: 0 4px 12px -2px rgb(24 24 27 / 0.08), 0 2px 4px -2px rgb(24 24 27 / 0.05);
+  --shadow-lg: 0 16px 32px -8px rgb(24 24 27 / 0.14), 0 6px 12px -6px rgb(24 24 27 / 0.08);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* v3 "App hiện đại": nền ngà sáng → thẻ trắng viền 1px (tách lớp rõ, DESIGN.md mục 0).
+     surface = mặt thẻ/bảng; paper = bí danh cũ của background (v2). */
+  --paper: #faf9f6;
+  --background: #faf9f6;
+  --surface: #ffffff;
+  --surface-muted: #f3f1ec;
+  --foreground: #1b1e22;
+  --card: #ffffff;
+  --card-foreground: #1b1e22;
+  --popover: #ffffff;
+  --popover-foreground: #1b1e22;
+  --rule: var(--border); /* v3: đường kẻ = viền (bí danh, giữ cho lớp border-rule cũ) */
+
+  /* Màu tuyến cho bản đồ / dòng thời gian (đồ họa: tương phản ≥ 3:1 trên giấy) */
+  --line-1: #0f766e;
+  --line-2: #d4452c;
+  --line-3: #a16207;
+  --line-4: #1d4ed8;
+
+  --primary: #0f766e; /* teal 700 — trên nền trắng ≈ 5.4:1 (AA) */
+  --primary-foreground: #ffffff;
+  --primary-subtle: #e6f4f2;
+  --secondary: #e6f4f2;
+  --secondary-foreground: #115e59;
+  --muted: #f3f1ec;
+  --muted-foreground: #4a4f57; /* ≈ 7.3:1 trên surface-muted */
+  --accent: #f1eee7; /* nền hover menu */
+  --accent-foreground: #1b1e22;
+
+  --coral: #f97360;
+  --coral-subtle: #fff1ee;
+  --coral-text: #c2410c; /* khi cần CHỮ màu cam — ≈ 5.2:1 */
+  --coral-foreground: #1b1e22; /* chữ TRÊN nền coral (nút coral, nhãn "Mới") ≈ 6:1 */
+
+  --success: #166534;
+  --success-subtle: #e8f6ed;
+  --warning: #92400e;
+  --warning-subtle: #fef3c7;
+  --destructive: #b91c1c;
+  --danger-subtle: #fdecec;
+  --info: #1d4ed8;
+  --info-subtle: #e8effd;
+
+  /* Dải slide trang chủ (24/11, kiểu EduTalk): chữ trên nền teal đậm ĐẶC; ảnh ở nửa phải mờ dần trước vùng chữ.
+     Giống nhau ở 2 chế độ (chế độ tối kế thừa) — dải luôn tối. */
+  --hero: #0b3b38;
+  --hero-foreground: #ffffff;
+  --hero-muted: #cde6e2;
+
+  --border: #e5e1d8;
+  --input: #8a8578; /* viền ô nhập ≥ 3:1 (WCAG 1.4.11) */
+  --ring: #0f766e;
+
+  --course-1: #ccfbf1;
+  --course-2: #ffe4dd;
+  --course-3: #dbeafe;
+  --course-4: #fef3c7;
+  --course-5: #ede9fe;
+  --course-6: #dcfce7;
+  --course-7: #fce7f3;
+  --course-8: #e0f2fe;
+
+  --chart-1: #0f766e;
+  --chart-2: #f97360;
+  --chart-3: #1d4ed8;
+  --chart-4: #d97706;
+  --chart-5: #7c3aed;
+
+  --sidebar: #faf9f6;
+  --sidebar-foreground: #1b1e22;
+  --sidebar-primary: #0f766e;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6f4f2;
+  --sidebar-accent-foreground: #115e59;
+  --sidebar-border: #e5e1d8;
+  --sidebar-ring: #0f766e;
+}
+
+.dark {
+  --paper: #0c1113;
+  --background: #0c1113;
+  --surface: #131a1d;
+  --surface-muted: #1a2226;
+  --foreground: #e9e5dc;
+  --card: #131a1d;
+  --card-foreground: #e9e5dc;
+  --popover: #131a1d;
+  --popover-foreground: #e9e5dc;
+
+  --line-1: #2dd4bf;
+  --line-2: #fb8a78;
+  --line-3: #fbbf24;
+  --line-4: #60a5fa;
+
+  --primary: #2dd4bf;
+  --primary-foreground: #042f2e;
+  --primary-subtle: #0f2e2b;
+  --secondary: #0f2e2b;
+  --secondary-foreground: #99f6e4;
+  --muted: #1a2226;
+  --muted-foreground: #a3aab0;
+  --accent: #1c262a;
+  --accent-foreground: #e9e5dc;
+
+  --coral: #fb8a78;
+  --coral-subtle: #3a1d18;
+  --coral-text: #fda594;
+  --coral-foreground: #1b1e22; /* giữ chữ mực cả ở chế độ tối (≈ 7:1) */
+
+  --success: #4ade80;
+  --success-subtle: #0f2a1a;
+  --warning: #fbbf24;
+  --warning-subtle: #3a2a08;
+  --destructive: #fca5a5; /* v3: sáng hơn #f87171 để "Trùng lịch" trên ô màu học phần tối ≥ 4.5:1 (T7.03) */
+  --danger-subtle: #3a1414;
+  --info: #60a5fa;
+  --info-subtle: #10213d;
+
+  --border: #253136;
+  --input: #5b6b73;
+  --ring: #2dd4bf;
+
+  /* v3: tối hơn v2 để chữ phụ (muted-foreground) trên ô TKB đạt ≥ 4.5:1 */
+  --course-1: #104340;
+  --course-2: #5a2a20;
+  --course-3: #1c3782;
+  --course-4: #4f3907;
+  --course-5: #3b2a6b;
+  --course-6: #114626;
+  --course-7: #5b2140;
+  --course-8: #0a405f;
+
+  --chart-1: #2dd4bf;
+  --chart-2: #fb8a78;
+  --chart-3: #60a5fa;
+  --chart-4: #fbbf24;
+  --chart-5: #a78bfa;
+
+  --sidebar: #0c1113;
+  --sidebar-foreground: #e9e5dc;
+  --sidebar-primary: #2dd4bf;
+  --sidebar-primary-foreground: #042f2e;
+  --sidebar-accent: #0f2e2b;
+  --sidebar-accent-foreground: #99f6e4;
+  --sidebar-border: #253136;
+  --sidebar-ring: #2dd4bf;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground;
+    text-rendering: optimizeLegibility;
+  }
+  /* Tiêu đề trang/mục (v3): cùng họ sans, thứ bậc bằng cỡ + độ đậm, giãn chữ âm nhẹ cho gọn. */
+  h1,
+  h2 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+  }
+  /* Focus ring rõ ràng khi điều hướng bằng bàn phím */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  /* Tôn trọng người dùng giảm chuyển động */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ═══ Chuyển trang (v3, T7.02) — React <ViewTransition> + `PageTransition` ═══
+   Chỉ link menu gắn type "nav" mới có hiệu ứng (class vt-page-in/out); refresh/Back/redirect: "none".
+   Trang cũ rời nhanh (120 ms), trang mới hiện mềm hơn + nhích lên 6px (200 ms). */
+:root {
+  --vt-exit: 120ms;
+  --vt-enter: 200ms;
+}
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-rise {
+  from {
+    transform: translateY(6px);
+  }
+}
+::view-transition-old(.vt-page-out) {
+  animation: var(--vt-exit) ease-in both vt-fade-out;
+}
+::view-transition-new(.vt-page-in) {
+  animation:
+    var(--vt-enter) ease-out both vt-fade-in,
+    var(--vt-enter) ease-out both vt-rise;
+}
+/* Khung (header, sidebar, menu) nằm trong ảnh chụp "root" — trình duyệt mặc định mờ dần cả trang 250 ms (E2E bắt được).
+   Khung đổi TỨC THÌ, chỉ nội dung trang (PageTransition) chuyển động. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+/* Ghim khung (Minh chọn ở checkpoint T7.02): header khu vực, header công khai, bottom nav có view-transition-name →
+   vẽ TRÊN ảnh nội dung cũ (trước đó: trang đang cuộn thì nội dung cũ đè header 120 ms — chụp chậm 20× xác nhận).
+   Không hiệu ứng, ảnh cũ ẩn (tránh 2 header chồng nhau). T9.03: banner cookie cũng ghim, Gđ 10: nút nổi Trợ lý AI (red team #12 — nếu không, ảnh
+   nội dung vẽ đè banner khi chuyển trang). Đánh đổi: bấm vào chúng trong lúc chuyển (~120 ms) không ăn. */
+::view-transition-group(app-header),
+::view-transition-group(site-header),
+::view-transition-group(bottom-nav),
+::view-transition-group(assistant-fab),
+::view-transition-group(cookie-banner) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(app-header),
+::view-transition-old(site-header),
+::view-transition-old(bottom-nav),
+::view-transition-old(assistant-fab),
+::view-transition-old(cookie-banner) {
+  display: none;
+}
+::view-transition-new(app-header),
+::view-transition-new(site-header),
+::view-transition-new(bottom-nav),
+::view-transition-new(assistant-fab),
+::view-transition-new(cookie-banner) {
+  animation: none;
+}
+/* Lớp phủ của view transition mặc định bắt hết cú bấm → bấm vào nội dung lúc đang chuyển sẽ mất. Cho xuyên qua. */
+::view-transition {
+  pointer-events: none;
+}
+/* Quy tắc reduced-motion trong @layer base chỉ chọn `*, ::before, ::after` → KHÔNG trúng ::view-transition-*. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* Ảnh slide trang chủ (24/11). Máy tính (≥ lg): ảnh nằm nửa phải, TRONG SUỐT tới --hero-fade-start rồi rõ dần tới
+   --hero-fade-end → chữ (cột trái, nền teal đặc) không bao giờ nằm trên phần ảnh đã hiện (E2E đo ở 1024–1920px).
+   Điện thoại: ảnh nằm TRÊN chữ, chỉ mờ mép dưới cho liền với nền teal. */
+@layer components {
+  .hero-photo {
+    --hero-fade-start: 20%;
+    --hero-fade-end: 55%;
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+  @media (width >= 64rem) {
+    .hero-photo {
+      mask-image: linear-gradient(to right, transparent var(--hero-fade-start), #000 var(--hero-fade-end));
+    }
+  }
+}
+
+/* Thanh tiến trình ở chấm slide đang xem (30/11) — tô đầy trong HERO_INTERVAL_MS; đứng/chạy bằng animation-play-state */
+@keyframes hero-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Nội dung bài viết (HTML đã làm sạch từ trang gốc) — dễ đọc, ≤ 72 ký tự/dòng */
+@layer components {
+  .prose-news {
+    max-width: 72ch;
+    line-height: 1.75;
+    font-size: 1rem;
+  }
+  .prose-news p {
+    margin-block: 0.75em;
+  }
+  .prose-news a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prose-news img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    margin-block: 1rem;
+  }
+  .prose-news ul,
+  .prose-news ol {
+    padding-left: 1.5rem;
+    margin-block: 0.75em;
+  }
+  .prose-news ul {
+    list-style: disc;
+  }
+  .prose-news ol {
+    list-style: decimal;
+  }
+  .prose-news table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    display: block;
+    overflow-x: auto;
+  }
+  .prose-news th,
+  .prose-news td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+}

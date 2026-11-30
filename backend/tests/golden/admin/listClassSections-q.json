@@ -1,0 +1,103 @@
+{
+  "fn": "listClassSections",
+  "actor": "admin",
+  "args": [
+    {
+      "semesterId": "6af4b978edf4593a3674740d",
+      "q": "SE3005",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b98bedf4593a367494b9",
+        "code": "SE3005-01",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473a8",
+        "courseCode": "SE3005",
+        "courseName": "Kiểm thử phần mềm",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747447",
+        "lecturerName": "TS. Lê Minh My",
+        "capacity": 17,
+        "enrolledCount": 15,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 2,
+            "startPeriod": 4,
+            "endPeriod": 6,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.105"
+          }
+        ],
+        "waitingCount": 0
+      },
+      {
+        "id": "6af4b98bedf4593a367494ba",
+        "code": "SE3005-02",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "courseId": "6af4b978edf4593a367473a8",
+        "courseCode": "SE3005",
+        "courseName": "Kiểm thử phần mềm",
+        "credits": 3,
+        "lecturerId": "6af4b97aedf4593a36747448",
+        "lecturerName": "ThS. Nguyễn Khánh Châu",
+        "capacity": 40,
+        "enrolledCount": 12,
+        "minToOpen": 15,
+        "status": "open",
+        "schedule": [
+          {
+            "dayOfWeek": 6,
+            "startPeriod": 1,
+            "endPeriod": 3,
+            "weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "room": "A.103"
+          }
+        ],
+        "waitingCount": 0
+      }
+    ],
+    "total": 2,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

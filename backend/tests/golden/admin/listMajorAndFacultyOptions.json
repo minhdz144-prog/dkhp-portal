@@ -1,0 +1,332 @@
+{
+  "fn": "listMajorAndFacultyOptions",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": {
+    "majors": [
+      {
+        "id": "6af4b978edf4593a36747356",
+        "label": "Biên đạo múa (7210243)"
+      },
+      {
+        "id": "6af4b978edf4593a36747341",
+        "label": "Công nghệ giáo dục (7140103)"
+      },
+      {
+        "id": "6af4b978edf4593a3674733c",
+        "label": "Công nghệ kỹ thuật hóa học (7510401)"
+      },
+      {
+        "id": "6af4b978edf4593a36747326",
+        "label": "Công nghệ kỹ thuật ô tô (7510205)"
+      },
+      {
+        "id": "6af4b978edf4593a36747325",
+        "label": "Công nghệ kỹ thuật điện, điện tử (7510203)"
+      },
+      {
+        "id": "6af4b978edf4593a3674734d",
+        "label": "Công nghệ sinh học (7420201)"
+      },
+      {
+        "id": "6af4b978edf4593a36747336",
+        "label": "Công nghệ thông tin (7480201)"
+      },
+      {
+        "id": "6af4b978edf4593a3674733b",
+        "label": "Công nghệ thực phẩm (7540101)"
+      },
+      {
+        "id": "6af4b978edf4593a36747344",
+        "label": "Diễn viên kịch, điện ảnh - truyền hình (7210234)"
+      },
+      {
+        "id": "6af4b978edf4593a36747329",
+        "label": "Du lịch (7810101)"
+      },
+      {
+        "id": "6af4b978edf4593a36747345",
+        "label": "Dược học (7720201)"
+      },
+      {
+        "id": "6af4b978edf4593a36747327",
+        "label": "Hóa dược (7720203)"
+      },
+      {
+        "id": "6af4b978edf4593a3674733a",
+        "label": "Khoa học dữ liệu (7460108)"
+      },
+      {
+        "id": "6af4b978edf4593a3674733e",
+        "label": "Khoa học vật liệu (7440122)"
+      },
+      {
+        "id": "6af4b978edf4593a36747359",
+        "label": "Khoa học y sinh (7420204)"
+      },
+      {
+        "id": "6af4b978edf4593a3674732e",
+        "label": "Kinh doanh quốc tế (7340120)"
+      },
+      {
+        "id": "6af4b978edf4593a36747357",
+        "label": "Kinh tế số (7310109)"
+      },
+      {
+        "id": "6af4b978edf4593a36747334",
+        "label": "Kiến trúc (7580101)"
+      },
+      {
+        "id": "6af4b978edf4593a36747322",
+        "label": "Kế toán (7340301)"
+      },
+      {
+        "id": "6af4b978edf4593a36747358",
+        "label": "Kỹ thuật cơ khí (7520103)"
+      },
+      {
+        "id": "6af4b978edf4593a36747337",
+        "label": "Kỹ thuật phần mềm (7480103)"
+      },
+      {
+        "id": "6af4b978edf4593a3674734c",
+        "label": "Kỹ thuật phục hồi chức năng (7720603)"
+      },
+      {
+        "id": "6af4b978edf4593a36747335",
+        "label": "Kỹ thuật xây dựng (7580201)"
+      },
+      {
+        "id": "6af4b978edf4593a36747346",
+        "label": "Kỹ thuật xét nghiệm y học (7720601)"
+      },
+      {
+        "id": "6af4b978edf4593a3674734b",
+        "label": "Kỹ thuật y sinh (7520212)"
+      },
+      {
+        "id": "6af4b978edf4593a3674732b",
+        "label": "Logistics và Quản lý chuỗi cung ứng (7510605)"
+      },
+      {
+        "id": "6af4b978edf4593a36747330",
+        "label": "Luật (7380101)"
+      },
+      {
+        "id": "6af4b978edf4593a3674732f",
+        "label": "Luật kinh tế (7380107)"
+      },
+      {
+        "id": "6af4b978edf4593a3674732c",
+        "label": "Marketing (7340115)"
+      },
+      {
+        "id": "6af4b978edf4593a36747338",
+        "label": "Mạng máy tính và truyền thông dữ liệu (7480102)"
+      },
+      {
+        "id": "6af4b978edf4593a36747352",
+        "label": "Ngôn ngữ Anh (7220201)"
+      },
+      {
+        "id": "6af4b978edf4593a36747354",
+        "label": "Ngôn ngữ Trung Quốc (7220204)"
+      },
+      {
+        "id": "6af4b978edf4593a36747343",
+        "label": "Piano (7210208)"
+      },
+      {
+        "id": "6af4b978edf4593a36747331",
+        "label": "Quan hệ công chúng (7320108)"
+      },
+      {
+        "id": "6af4b978edf4593a3674734f",
+        "label": "Quản lý bệnh viện (7720802)"
+      },
+      {
+        "id": "6af4b978edf4593a3674733d",
+        "label": "Quản lý tài nguyên và môi trường (7850101)"
+      },
+      {
+        "id": "6af4b978edf4593a3674733f",
+        "label": "Quản trị khách sạn (7810201)"
+      },
+      {
+        "id": "6af4b978edf4593a36747324",
+        "label": "Quản trị kinh doanh (7340101)"
+      },
+      {
+        "id": "6af4b978edf4593a36747328",
+        "label": "Quản trị nhà hàng và dịch vụ ăn uống (7810202)"
+      },
+      {
+        "id": "6af4b978edf4593a3674732a",
+        "label": "Quản trị nhân lực (7340404)"
+      },
+      {
+        "id": "6af4b978edf4593a36747351",
+        "label": "Răng - Hàm - Mặt (7720501)"
+      },
+      {
+        "id": "6af4b978edf4593a36747342",
+        "label": "Thanh nhạc (7210205)"
+      },
+      {
+        "id": "6af4b978edf4593a36747333",
+        "label": "Thiết kế nội thất (7580108)"
+      },
+      {
+        "id": "6af4b978edf4593a36747355",
+        "label": "Thiết kế thời trang (7210404)"
+      },
+      {
+        "id": "6af4b978edf4593a36747332",
+        "label": "Thiết kế đồ họa (7210403)"
+      },
+      {
+        "id": "6af4b978edf4593a3674734e",
+        "label": "Thú y (7640101)"
+      },
+      {
+        "id": "6af4b978edf4593a3674732d",
+        "label": "Thương mại điện tử (7340122)"
+      },
+      {
+        "id": "6af4b978edf4593a36747323",
+        "label": "Truyền thông đa phương tiện (7320104)"
+      },
+      {
+        "id": "6af4b978edf4593a36747339",
+        "label": "Trí tuệ nhân tạo (7480107)"
+      },
+      {
+        "id": "6af4b978edf4593a36747321",
+        "label": "Tài chính - Ngân hàng (7340201)"
+      },
+      {
+        "id": "6af4b978edf4593a36747340",
+        "label": "Tâm lý học (7310401)"
+      },
+      {
+        "id": "6af4b978edf4593a3674734a",
+        "label": "Vật lý y khoa (7520403)"
+      },
+      {
+        "id": "6af4b978edf4593a36747350",
+        "label": "Y học cổ truyền (7720115)"
+      },
+      {
+        "id": "6af4b978edf4593a36747349",
+        "label": "Y học dự phòng (7720110)"
+      },
+      {
+        "id": "6af4b978edf4593a36747348",
+        "label": "Y khoa (7720101)"
+      },
+      {
+        "id": "6af4b978edf4593a36747347",
+        "label": "Điều dưỡng (7720301)"
+      },
+      {
+        "id": "6af4b978edf4593a36747353",
+        "label": "Đông phương học (7310608)"
+      }
+    ],
+    "faculties": [
+      {
+        "id": "6af4b978edf4593a3674730b",
+        "label": "Khoa Công nghệ thông tin"
+      },
+      {
+        "id": "6af4b978edf4593a3674730d",
+        "label": "Khoa Du lịch"
+      },
+      {
+        "id": "6af4b978edf4593a3674730e",
+        "label": "Khoa Dược"
+      },
+      {
+        "id": "6af4b978edf4593a3674730f",
+        "label": "Khoa Khoa học Ứng dụng và Công nghệ"
+      },
+      {
+        "id": "6af4b978edf4593a36747310",
+        "label": "Khoa Kiến trúc - Nội thất - Mỹ thuật ứng dụng"
+      },
+      {
+        "id": "6af4b978edf4593a36747311",
+        "label": "Khoa Kỹ thuật - Công nghệ"
+      },
+      {
+        "id": "6af4b978edf4593a36747312",
+        "label": "Khoa Kỹ thuật Xây dựng"
+      },
+      {
+        "id": "6af4b978edf4593a36747313",
+        "label": "Khoa Kỹ thuật xét nghiệm y học"
+      },
+      {
+        "id": "6af4b978edf4593a36747314",
+        "label": "Khoa Luật"
+      },
+      {
+        "id": "6af4b978edf4593a36747315",
+        "label": "Khoa Ngoại ngữ"
+      },
+      {
+        "id": "6af4b978edf4593a36747316",
+        "label": "Khoa Quản trị kinh doanh"
+      },
+      {
+        "id": "6af4b978edf4593a36747317",
+        "label": "Khoa Răng Hàm Mặt"
+      },
+      {
+        "id": "6af4b978edf4593a3674731a",
+        "label": "Khoa Truyền thông sáng tạo"
+      },
+      {
+        "id": "6af4b978edf4593a36747318",
+        "label": "Khoa Tài chính - Kế toán"
+      },
+      {
+        "id": "6af4b978edf4593a36747319",
+        "label": "Khoa Tâm lý - Giáo dục"
+      },
+      {
+        "id": "6af4b978edf4593a3674731b",
+        "label": "Khoa Y"
+      },
+      {
+        "id": "6af4b978edf4593a3674731c",
+        "label": "Khoa Y học cổ truyền - Quản lý Y tế"
+      },
+      {
+        "id": "6af4b977edf4593a3674730a",
+        "label": "Khoa Âm nhạc - Điện ảnh"
+      },
+      {
+        "id": "6af4b978edf4593a3674730c",
+        "label": "Khoa Điều Dưỡng"
+      },
+      {
+        "id": "6af4b978edf4593a3674731f",
+        "label": "Trung tâm Ngoại ngữ"
+      },
+      {
+        "id": "6af4b978edf4593a36747320",
+        "label": "Trung tâm Tin học"
+      },
+      {
+        "id": "6af4b978edf4593a3674731d",
+        "label": "Viện E-learning"
+      },
+      {
+        "id": "6af4b978edf4593a3674731e",
+        "label": "Viện Đào tạo Quốc tế NTT"
+      }
+    ]
+  }
+}

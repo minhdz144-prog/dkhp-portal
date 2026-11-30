@@ -1,0 +1,293 @@
+{
+  "fn": "listMajorOptions",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "id": "6af4b978edf4593a36747356",
+      "code": "7210243",
+      "name": "Biên đạo múa"
+    },
+    {
+      "id": "6af4b978edf4593a36747341",
+      "code": "7140103",
+      "name": "Công nghệ giáo dục"
+    },
+    {
+      "id": "6af4b978edf4593a3674733c",
+      "code": "7510401",
+      "name": "Công nghệ kỹ thuật hóa học"
+    },
+    {
+      "id": "6af4b978edf4593a36747326",
+      "code": "7510205",
+      "name": "Công nghệ kỹ thuật ô tô"
+    },
+    {
+      "id": "6af4b978edf4593a36747325",
+      "code": "7510203",
+      "name": "Công nghệ kỹ thuật điện, điện tử"
+    },
+    {
+      "id": "6af4b978edf4593a3674734d",
+      "code": "7420201",
+      "name": "Công nghệ sinh học"
+    },
+    {
+      "id": "6af4b978edf4593a36747336",
+      "code": "7480201",
+      "name": "Công nghệ thông tin"
+    },
+    {
+      "id": "6af4b978edf4593a3674733b",
+      "code": "7540101",
+      "name": "Công nghệ thực phẩm"
+    },
+    {
+      "id": "6af4b978edf4593a36747344",
+      "code": "7210234",
+      "name": "Diễn viên kịch, điện ảnh - truyền hình"
+    },
+    {
+      "id": "6af4b978edf4593a36747329",
+      "code": "7810101",
+      "name": "Du lịch"
+    },
+    {
+      "id": "6af4b978edf4593a36747345",
+      "code": "7720201",
+      "name": "Dược học"
+    },
+    {
+      "id": "6af4b978edf4593a36747327",
+      "code": "7720203",
+      "name": "Hóa dược"
+    },
+    {
+      "id": "6af4b978edf4593a3674733a",
+      "code": "7460108",
+      "name": "Khoa học dữ liệu"
+    },
+    {
+      "id": "6af4b978edf4593a3674733e",
+      "code": "7440122",
+      "name": "Khoa học vật liệu"
+    },
+    {
+      "id": "6af4b978edf4593a36747359",
+      "code": "7420204",
+      "name": "Khoa học y sinh"
+    },
+    {
+      "id": "6af4b978edf4593a3674732e",
+      "code": "7340120",
+      "name": "Kinh doanh quốc tế"
+    },
+    {
+      "id": "6af4b978edf4593a36747357",
+      "code": "7310109",
+      "name": "Kinh tế số"
+    },
+    {
+      "id": "6af4b978edf4593a36747334",
+      "code": "7580101",
+      "name": "Kiến trúc"
+    },
+    {
+      "id": "6af4b978edf4593a36747322",
+      "code": "7340301",
+      "name": "Kế toán"
+    },
+    {
+      "id": "6af4b978edf4593a36747358",
+      "code": "7520103",
+      "name": "Kỹ thuật cơ khí"
+    },
+    {
+      "id": "6af4b978edf4593a36747337",
+      "code": "7480103",
+      "name": "Kỹ thuật phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a3674734c",
+      "code": "7720603",
+      "name": "Kỹ thuật phục hồi chức năng"
+    },
+    {
+      "id": "6af4b978edf4593a36747335",
+      "code": "7580201",
+      "name": "Kỹ thuật xây dựng"
+    },
+    {
+      "id": "6af4b978edf4593a36747346",
+      "code": "7720601",
+      "name": "Kỹ thuật xét nghiệm y học"
+    },
+    {
+      "id": "6af4b978edf4593a3674734b",
+      "code": "7520212",
+      "name": "Kỹ thuật y sinh"
+    },
+    {
+      "id": "6af4b978edf4593a3674732b",
+      "code": "7510605",
+      "name": "Logistics và Quản lý chuỗi cung ứng"
+    },
+    {
+      "id": "6af4b978edf4593a36747330",
+      "code": "7380101",
+      "name": "Luật"
+    },
+    {
+      "id": "6af4b978edf4593a3674732f",
+      "code": "7380107",
+      "name": "Luật kinh tế"
+    },
+    {
+      "id": "6af4b978edf4593a3674732c",
+      "code": "7340115",
+      "name": "Marketing"
+    },
+    {
+      "id": "6af4b978edf4593a36747338",
+      "code": "7480102",
+      "name": "Mạng máy tính và truyền thông dữ liệu"
+    },
+    {
+      "id": "6af4b978edf4593a36747352",
+      "code": "7220201",
+      "name": "Ngôn ngữ Anh"
+    },
+    {
+      "id": "6af4b978edf4593a36747354",
+      "code": "7220204",
+      "name": "Ngôn ngữ Trung Quốc"
+    },
+    {
+      "id": "6af4b978edf4593a36747343",
+      "code": "7210208",
+      "name": "Piano"
+    },
+    {
+      "id": "6af4b978edf4593a36747331",
+      "code": "7320108",
+      "name": "Quan hệ công chúng"
+    },
+    {
+      "id": "6af4b978edf4593a3674734f",
+      "code": "7720802",
+      "name": "Quản lý bệnh viện"
+    },
+    {
+      "id": "6af4b978edf4593a3674733d",
+      "code": "7850101",
+      "name": "Quản lý tài nguyên và môi trường"
+    },
+    {
+      "id": "6af4b978edf4593a3674733f",
+      "code": "7810201",
+      "name": "Quản trị khách sạn"
+    },
+    {
+      "id": "6af4b978edf4593a36747324",
+      "code": "7340101",
+      "name": "Quản trị kinh doanh"
+    },
+    {
+      "id": "6af4b978edf4593a36747328",
+      "code": "7810202",
+      "name": "Quản trị nhà hàng và dịch vụ ăn uống"
+    },
+    {
+      "id": "6af4b978edf4593a3674732a",
+      "code": "7340404",
+      "name": "Quản trị nhân lực"
+    },
+    {
+      "id": "6af4b978edf4593a36747351",
+      "code": "7720501",
+      "name": "Răng - Hàm - Mặt"
+    },
+    {
+      "id": "6af4b978edf4593a36747342",
+      "code": "7210205",
+      "name": "Thanh nhạc"
+    },
+    {
+      "id": "6af4b978edf4593a36747333",
+      "code": "7580108",
+      "name": "Thiết kế nội thất"
+    },
+    {
+      "id": "6af4b978edf4593a36747355",
+      "code": "7210404",
+      "name": "Thiết kế thời trang"
+    },
+    {
+      "id": "6af4b978edf4593a36747332",
+      "code": "7210403",
+      "name": "Thiết kế đồ họa"
+    },
+    {
+      "id": "6af4b978edf4593a3674734e",
+      "code": "7640101",
+      "name": "Thú y"
+    },
+    {
+      "id": "6af4b978edf4593a3674732d",
+      "code": "7340122",
+      "name": "Thương mại điện tử"
+    },
+    {
+      "id": "6af4b978edf4593a36747323",
+      "code": "7320104",
+      "name": "Truyền thông đa phương tiện"
+    },
+    {
+      "id": "6af4b978edf4593a36747339",
+      "code": "7480107",
+      "name": "Trí tuệ nhân tạo"
+    },
+    {
+      "id": "6af4b978edf4593a36747321",
+      "code": "7340201",
+      "name": "Tài chính - Ngân hàng"
+    },
+    {
+      "id": "6af4b978edf4593a36747340",
+      "code": "7310401",
+      "name": "Tâm lý học"
+    },
+    {
+      "id": "6af4b978edf4593a3674734a",
+      "code": "7520403",
+      "name": "Vật lý y khoa"
+    },
+    {
+      "id": "6af4b978edf4593a36747350",
+      "code": "7720115",
+      "name": "Y học cổ truyền"
+    },
+    {
+      "id": "6af4b978edf4593a36747349",
+      "code": "7720110",
+      "name": "Y học dự phòng"
+    },
+    {
+      "id": "6af4b978edf4593a36747348",
+      "code": "7720101",
+      "name": "Y khoa"
+    },
+    {
+      "id": "6af4b978edf4593a36747347",
+      "code": "7720301",
+      "name": "Điều dưỡng"
+    },
+    {
+      "id": "6af4b978edf4593a36747353",
+      "code": "7310608",
+      "name": "Đông phương học"
+    }
+  ]
+}

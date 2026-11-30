@@ -1,0 +1,435 @@
+{
+  "majorCode": "7480103",
+  "majorName": "Kỹ thuật phần mềm",
+  "cohort": 2025,
+  "source": "mo-phong",
+  "note": "Danh sách học phần do nhóm phát triển soạn để MÔ PHỎNG (trang gốc chỉ công bố CTĐT dạng PDF). Mã học phần, số tín chỉ và học phần tiên quyết KHÔNG phải số liệu chính thức — xem CTĐT chính thức tại officialUrl.",
+  "officialUrl": "https://drive.google.com/file/d/1a5vwAL8FOUxYy4lCsjlErsuFYv-Rla3F/view?usp=sharing",
+  "totalCredits": 123,
+  "semesters": [
+    {
+      "index": 1,
+      "courses": [
+        {
+          "code": "GE1001",
+          "name": "Triết học Mác - Lênin",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": []
+        },
+        {
+          "code": "GE1101",
+          "name": "Tiếng Anh 1",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": []
+        },
+        {
+          "code": "MA1001",
+          "name": "Giải tích",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": []
+        },
+        {
+          "code": "MA1002",
+          "name": "Đại số tuyến tính",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": []
+        },
+        {
+          "code": "IT1001",
+          "name": "Nhập môn ngành Công nghệ thông tin",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": []
+        },
+        {
+          "code": "IT1101",
+          "name": "Kỹ thuật lập trình cơ bản",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "courses": [
+        {
+          "code": "GE1002",
+          "name": "Kinh tế chính trị Mác - Lênin",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "GE1001"
+          ]
+        },
+        {
+          "code": "GE1102",
+          "name": "Tiếng Anh 2",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "GE1101"
+          ]
+        },
+        {
+          "code": "MA1003",
+          "name": "Toán rời rạc",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "MA1001"
+          ]
+        },
+        {
+          "code": "MA1004",
+          "name": "Xác suất thống kê",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "MA1001"
+          ]
+        },
+        {
+          "code": "IT1102",
+          "name": "Lập trình hướng đối tượng",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1101"
+          ]
+        },
+        {
+          "code": "IT1201",
+          "name": "Kiến trúc máy tính",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "courses": [
+        {
+          "code": "GE1003",
+          "name": "Chủ nghĩa xã hội khoa học",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "GE1002"
+          ]
+        },
+        {
+          "code": "GE1103",
+          "name": "Tiếng Anh 3",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "GE1102"
+          ]
+        },
+        {
+          "code": "IT2101",
+          "name": "Cấu trúc dữ liệu và giải thuật",
+          "credits": 4,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1102",
+            "MA1003"
+          ]
+        },
+        {
+          "code": "IT2201",
+          "name": "Cơ sở dữ liệu",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1101"
+          ]
+        },
+        {
+          "code": "IT2202",
+          "name": "Mạng máy tính",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1201"
+          ]
+        },
+        {
+          "code": "IT2203",
+          "name": "Hệ điều hành",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1201"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "courses": [
+        {
+          "code": "GE1004",
+          "name": "Lịch sử Đảng Cộng sản Việt Nam",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "GE1003"
+          ]
+        },
+        {
+          "code": "IT2102",
+          "name": "Lập trình Web",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1102"
+          ]
+        },
+        {
+          "code": "IT2103",
+          "name": "Lập trình Java",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1102"
+          ]
+        },
+        {
+          "code": "IT2204",
+          "name": "Hệ quản trị cơ sở dữ liệu",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT2201"
+          ]
+        },
+        {
+          "code": "SE2001",
+          "name": "Nhập môn công nghệ phần mềm",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT1102"
+          ]
+        },
+        {
+          "code": "SE2002",
+          "name": "Phân tích và thiết kế hệ thống",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT2201"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "courses": [
+        {
+          "code": "GE1005",
+          "name": "Tư tưởng Hồ Chí Minh",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "GE1004"
+          ]
+        },
+        {
+          "code": "SE3001",
+          "name": "Phân tích và đặc tả yêu cầu phần mềm",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE2001"
+          ]
+        },
+        {
+          "code": "SE3002",
+          "name": "Kiến trúc và thiết kế phần mềm",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE2002"
+          ]
+        },
+        {
+          "code": "SE3003",
+          "name": "Phát triển ứng dụng Web nâng cao",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT2102",
+            "IT2204"
+          ]
+        },
+        {
+          "code": "SE3004",
+          "name": "Lập trình thiết bị di động",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT2103"
+          ]
+        },
+        {
+          "code": "IT3101",
+          "name": "Trí tuệ nhân tạo",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT2101",
+            "MA1004"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "courses": [
+        {
+          "code": "SE3005",
+          "name": "Kiểm thử phần mềm",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3001"
+          ]
+        },
+        {
+          "code": "SE3006",
+          "name": "Quản lý dự án phần mềm",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE2001"
+          ]
+        },
+        {
+          "code": "SE3007",
+          "name": "Phát triển phần mềm hướng dịch vụ",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3003"
+          ]
+        },
+        {
+          "code": "SE3008",
+          "name": "Đồ án chuyên ngành 1",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3002"
+          ]
+        },
+        {
+          "code": "IT3201",
+          "name": "An toàn thông tin",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "IT2202"
+          ]
+        },
+        {
+          "code": "IT3301",
+          "name": "Điện toán đám mây",
+          "credits": 3,
+          "type": "tu-chon",
+          "prerequisites": [
+            "IT2202"
+          ]
+        },
+        {
+          "code": "SE3902",
+          "name": "Phát triển trò chơi",
+          "credits": 3,
+          "type": "tu-chon",
+          "prerequisites": [
+            "IT2101"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "courses": [
+        {
+          "code": "GE1006",
+          "name": "Pháp luật đại cương",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": []
+        },
+        {
+          "code": "SE4001",
+          "name": "DevOps và triển khai phần mềm",
+          "credits": 3,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3005"
+          ]
+        },
+        {
+          "code": "SE4002",
+          "name": "Bảo trì và tiến hóa phần mềm",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3002"
+          ]
+        },
+        {
+          "code": "SE4003",
+          "name": "Đồ án chuyên ngành 2",
+          "credits": 2,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3008"
+          ]
+        },
+        {
+          "code": "SE4004",
+          "name": "Thực tập tốt nghiệp",
+          "credits": 4,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE3008"
+          ]
+        },
+        {
+          "code": "SE4901",
+          "name": "Học máy ứng dụng",
+          "credits": 3,
+          "type": "tu-chon",
+          "prerequisites": [
+            "IT3101"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "courses": [
+        {
+          "code": "SE4999",
+          "name": "Khóa luận tốt nghiệp",
+          "credits": 10,
+          "type": "bat-buoc",
+          "prerequisites": [
+            "SE4003",
+            "SE4004"
+          ]
+        }
+      ]
+    }
+  ]
+}

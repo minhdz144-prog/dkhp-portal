@@ -1,0 +1,50 @@
+[project]
+name = "lo-trinh-api"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.162.4",
+    "httpx>=0.28.1",  # gọi Gemini API (đã có trong lock qua fastapi[standard])
+    "pydantic-settings>=2.16.2",
+    "pymongo>=4.16",
+    "tzdata>=2026.6",
+]
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.414",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.4.1.post1",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+markers = [
+    "seeded: cần dữ liệu demo (npm run seed) trên DB chính — chỉ đọc hoặc dọn dữ liệu ZZ… của mình",
+    "golden: so khớp đầu ra với golden master chụp từ service TS",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # cho phép chữ tiếng Việt trong chuỗi/comment
+
+[tool.pyright]
+pythonVersion = "3.13"
+typeCheckingMode = "basic"
+include = ["app", "tests"]
+strict = ["app/rules", "app/domain", "app/allocation"]
+venvPath = "."
+venv = ".venv"
+
+[tool.ruff.lint.per-file-ignores]
+# Tấm chắn Trợ lý AI phải đặt biến môi trường TRƯỚC mọi import của app
+"tests/conftest.py" = ["E402"]

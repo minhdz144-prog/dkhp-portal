@@ -1,0 +1,309 @@
+{
+  "fn": "listCourses",
+  "actor": "admin",
+  "args": [
+    {
+      "q": "",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b978edf4593a367473b6",
+        "code": "CS2001",
+        "name": "Lý thuyết đồ thị",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747392",
+            "code": "MA1003",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473ba",
+        "code": "CS3001",
+        "name": "Học máy",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747398",
+            "code": "IT2101",
+            "minScore": 4
+          },
+          {
+            "courseId": "6af4b978edf4593a36747393",
+            "code": "MA1004",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473bc",
+        "code": "CS3002",
+        "name": "Xử lý ảnh số",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747398",
+            "code": "IT2101",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473be",
+        "code": "CS3901",
+        "name": "Xử lý ngôn ngữ tự nhiên",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a367473ba",
+            "code": "CS3001",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674738a",
+        "code": "GE1001",
+        "name": "Triết học Mác - Lênin",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a36747390",
+        "code": "GE1002",
+        "name": "Kinh tế chính trị Mác - Lênin",
+        "credits": 2,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674738a",
+            "code": "GE1001",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a36747396",
+        "code": "GE1003",
+        "name": "Chủ nghĩa xã hội khoa học",
+        "credits": 2,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747390",
+            "code": "GE1002",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739c",
+        "code": "GE1004",
+        "name": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747396",
+            "code": "GE1003",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473a2",
+        "code": "GE1005",
+        "name": "Tư tưởng Hồ Chí Minh",
+        "credits": 2,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739c",
+            "code": "GE1004",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473af",
+        "code": "GE1006",
+        "name": "Pháp luật đại cương",
+        "credits": 2,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a3674738b",
+        "code": "GE1101",
+        "name": "Tiếng Anh 1",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a36747391",
+        "code": "GE1102",
+        "name": "Tiếng Anh 2",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674738b",
+            "code": "GE1101",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a36747397",
+        "code": "GE1103",
+        "name": "Tiếng Anh 3",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747391",
+            "code": "GE1102",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473b7",
+        "code": "IS2001",
+        "name": "Phân tích và thiết kế hệ thống thông tin",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747399",
+            "code": "IT2201",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473b8",
+        "code": "IS3001",
+        "name": "Kho dữ liệu và khai phá dữ liệu",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739f",
+            "code": "IT2204",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473bb",
+        "code": "IS3002",
+        "name": "Hệ thống thông tin quản lý",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a367473b7",
+            "code": "IS2001",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674738e",
+        "code": "IT1001",
+        "name": "Nhập môn ngành Công nghệ thông tin",
+        "credits": 2,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a3674738f",
+        "code": "IT1101",
+        "name": "Kỹ thuật lập trình cơ bản",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a36747394",
+        "code": "IT1102",
+        "name": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674738f",
+            "code": "IT1101",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a36747395",
+        "code": "IT1201",
+        "name": "Kiến trúc máy tính",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": []
+      }
+    ],
+    "total": 58,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 3
+  }
+}

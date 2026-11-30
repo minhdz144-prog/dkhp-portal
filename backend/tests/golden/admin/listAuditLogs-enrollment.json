@@ -1,0 +1,19 @@
+{
+  "fn": "listAuditLogs",
+  "actor": "admin",
+  "args": [
+    {
+      "group": "enrollment",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [],
+    "total": 0,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

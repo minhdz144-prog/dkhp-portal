@@ -1,0 +1,218 @@
+{
+  "fn": "listStudents",
+  "actor": "admin",
+  "args": [
+    "",
+    1,
+    20
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b983edf4593a367476ac",
+        "userId": "6af4b97aedf4593a36747450",
+        "code": "2351010001",
+        "fullName": "Ngô Thị Tâm",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476ad",
+        "userId": "6af4b97aedf4593a3674744d",
+        "code": "2351010002",
+        "fullName": "Võ Nhật Quân",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476ae",
+        "userId": "6af4b97aedf4593a3674744c",
+        "code": "2351010003",
+        "fullName": "Hồ Nhật Khang",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476af",
+        "userId": "6af4b97aedf4593a3674744e",
+        "code": "2351010004",
+        "fullName": "Đặng Phương Linh",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b0",
+        "userId": "6af4b97aedf4593a3674744f",
+        "code": "2351010005",
+        "fullName": "Ngô Quốc Hiếu",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b1",
+        "userId": "6af4b97aedf4593a36747451",
+        "code": "2351010006",
+        "fullName": "Phan Đức Bảo",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b2",
+        "userId": "6af4b97aedf4593a36747452",
+        "code": "2351010007",
+        "fullName": "Ngô Hoài Quỳnh",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b3",
+        "userId": "6af4b97aedf4593a36747453",
+        "code": "2351010008",
+        "fullName": "Phan Thành Hải",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b4",
+        "userId": "6af4b97aedf4593a36747454",
+        "code": "2351010009",
+        "fullName": "Đinh Gia Long",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b5",
+        "userId": "6af4b97aedf4593a36747455",
+        "code": "2351010010",
+        "fullName": "Đặng Thị Hà",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b6",
+        "userId": "6af4b97aedf4593a36747460",
+        "code": "2351010011",
+        "fullName": "Đặng Minh Oanh",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b7",
+        "userId": "6af4b97aedf4593a36747461",
+        "code": "2351010012",
+        "fullName": "Dương Nhật Vũ",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b8",
+        "userId": "6af4b97aedf4593a36747463",
+        "code": "2351010013",
+        "fullName": "Vũ Thu Hiền",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476b9",
+        "userId": "6af4b97aedf4593a36747462",
+        "code": "2351010014",
+        "fullName": "Phan Hữu Dũng",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476ba",
+        "userId": "6af4b97aedf4593a36747464",
+        "code": "2351010015",
+        "fullName": "Trần Thu Hương",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476bb",
+        "userId": "6af4b97aedf4593a36747465",
+        "code": "2351010016",
+        "fullName": "Nguyễn Minh My",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476bc",
+        "userId": "6af4b97aedf4593a36747466",
+        "code": "2351010017",
+        "fullName": "Đinh Mỹ Uyên",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476bd",
+        "userId": "6af4b97aedf4593a36747467",
+        "code": "2351010018",
+        "fullName": "Phan Minh Trí",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476be",
+        "userId": "6af4b97aedf4593a36747468",
+        "code": "2351010019",
+        "fullName": "Mai Hoàng Kiên",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476bf",
+        "userId": "6af4b97aedf4593a36747469",
+        "code": "2351010020",
+        "fullName": "Mai Anh Hải",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM2",
+        "status": "dang-hoc"
+      }
+    ],
+    "total": 304,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 16
+  }
+}

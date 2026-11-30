@@ -1,0 +1,158 @@
+{
+  "fn": "listStudents",
+  "actor": "admin",
+  "args": [
+    "Nguyễn",
+    1,
+    20
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b983edf4593a367476bb",
+        "userId": "6af4b97aedf4593a36747465",
+        "code": "2351010016",
+        "fullName": "Nguyễn Minh My",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2023,
+        "className": "23DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476f3",
+        "userId": "6af4b97cedf4593a367474d9",
+        "code": "2351020034",
+        "fullName": "Nguyễn Hoàng Khoa",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2023,
+        "className": "23DTH2",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367476fa",
+        "userId": "6af4b97cedf4593a367474e2",
+        "code": "2451010003",
+        "fullName": "Nguyễn Bảo Hằng",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2024,
+        "className": "24DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a36747714",
+        "userId": "6af4b97dedf4593a36747518",
+        "code": "2451010029",
+        "fullName": "Nguyễn Quốc Trung",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2024,
+        "className": "24DPM2",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a36747728",
+        "userId": "6af4b97eedf4593a36747541",
+        "code": "2451020011",
+        "fullName": "Nguyễn Công Hoàng",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2024,
+        "className": "24DTH1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a36747730",
+        "userId": "6af4b97eedf4593a36747552",
+        "code": "2451020019",
+        "fullName": "Nguyễn Minh Nhung",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2024,
+        "className": "24DTH1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a36747735",
+        "userId": "6af4b97eedf4593a36747559",
+        "code": "2451020024",
+        "fullName": "Nguyễn Phương Ngân",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2024,
+        "className": "24DTH2",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a3674773f",
+        "userId": "6af4b97eedf4593a3674756d",
+        "code": "2451020034",
+        "fullName": "Nguyễn Quốc Khoa",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2024,
+        "className": "24DTH2",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a36747743",
+        "userId": "6af4b97eedf4593a36747578",
+        "code": "2451020038",
+        "fullName": "Nguyễn Gia Huy",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2024,
+        "className": "24DTH2",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a36747767",
+        "userId": "6af4b97fedf4593a367475bf",
+        "code": "2551010036",
+        "fullName": "Nguyễn Gia Hân",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2025,
+        "className": "25DPM2",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a3674779a",
+        "userId": "6af4b981edf4593a36747624",
+        "code": "2651010011",
+        "fullName": "Nguyễn Gia Hải",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2026,
+        "className": "26DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367477a0",
+        "userId": "6af4b981edf4593a36747630",
+        "code": "2651010017",
+        "fullName": "Nguyễn Khánh Anh",
+        "majorName": "Kỹ thuật phần mềm",
+        "cohort": 2026,
+        "className": "26DPM1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367477bf",
+        "userId": "6af4b982edf4593a3674766f",
+        "code": "2651020010",
+        "fullName": "Nguyễn Mỹ Quỳnh",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2026,
+        "className": "26DTH1",
+        "status": "dang-hoc"
+      },
+      {
+        "id": "6af4b983edf4593a367477d0",
+        "userId": "6af4b983edf4593a36747691",
+        "code": "2651020027",
+        "fullName": "Nguyễn Đức Thắng",
+        "majorName": "Công nghệ thông tin",
+        "cohort": 2026,
+        "className": "26DTH2",
+        "status": "dang-hoc"
+      }
+    ],
+    "total": 14,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

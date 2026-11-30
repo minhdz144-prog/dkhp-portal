@@ -1,0 +1,28 @@
+{
+  "tmnCode": "46VLXCDB",
+  "returnQuery": "vnp_Amount=1000000&vnp_BankCode=NCB&vnp_BankTranNo=VNP15753566&vnp_CardType=ATM&vnp_OrderInfo=Nop+hoc+phi+SPIKE+SV+0000000000&vnp_PayDate=20261130122251&vnp_ResponseCode=00&vnp_TmnCode=46VLXCDB&vnp_TransactionNo=15753566&vnp_TransactionStatus=00&vnp_TxnRef=HP2611307345FGCDPBAC&vnp_SecureHash=5fccd6100e310fae3c2e17244249ff1656f4ddf2dc83ce6e7e8e6a818036a9546895c557a1fdabfcb53d8f7fdda31db8d772564dcc520bad12c92d8c49dd37ce",
+  "paidAmount": 10000,
+  "querydr": {
+    "paid": {
+      "txnRef": "HP2611307345FGCDPBAC",
+      "response": {
+        "vnp_ResponseCode": "99",
+        "vnp_Message": "Unexpected error"
+      }
+    },
+    "abandoned": {
+      "txnRef": "HP2611302QOUYZVK7BAX",
+      "response": {
+        "vnp_ResponseCode": "99",
+        "vnp_Message": "Unexpected error"
+      }
+    },
+    "notFound": {
+      "txnRef": "HP261130UUZZSPFL4V6D",
+      "response": {
+        "vnp_ResponseCode": "99",
+        "vnp_Message": "Unexpected error"
+      }
+    }
+  }
+}

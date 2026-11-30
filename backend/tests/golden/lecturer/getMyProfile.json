@@ -1,0 +1,32 @@
+{
+  "fn": "getMyProfile",
+  "actor": "lecturer",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "label": "Họ và tên",
+      "value": "Đặng Thanh Hương"
+    },
+    {
+      "label": "Tên đăng nhập",
+      "value": "gv001"
+    },
+    {
+      "label": "Vai trò",
+      "value": "Giảng viên"
+    },
+    {
+      "label": "Mã giảng viên",
+      "value": "gv001"
+    },
+    {
+      "label": "Học hàm / học vị",
+      "value": "TS."
+    },
+    {
+      "label": "Khoa",
+      "value": "Khoa Công nghệ thông tin"
+    }
+  ]
+}

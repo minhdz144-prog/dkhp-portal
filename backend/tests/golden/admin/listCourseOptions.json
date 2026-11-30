@@ -1,0 +1,298 @@
+{
+  "fn": "listCourseOptions",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "id": "6af4b978edf4593a367473b6",
+      "code": "CS2001",
+      "name": "Lý thuyết đồ thị"
+    },
+    {
+      "id": "6af4b978edf4593a367473ba",
+      "code": "CS3001",
+      "name": "Học máy"
+    },
+    {
+      "id": "6af4b978edf4593a367473bc",
+      "code": "CS3002",
+      "name": "Xử lý ảnh số"
+    },
+    {
+      "id": "6af4b978edf4593a367473be",
+      "code": "CS3901",
+      "name": "Xử lý ngôn ngữ tự nhiên"
+    },
+    {
+      "id": "6af4b978edf4593a3674738a",
+      "code": "GE1001",
+      "name": "Triết học Mác - Lênin"
+    },
+    {
+      "id": "6af4b978edf4593a36747390",
+      "code": "GE1002",
+      "name": "Kinh tế chính trị Mác - Lênin"
+    },
+    {
+      "id": "6af4b978edf4593a36747396",
+      "code": "GE1003",
+      "name": "Chủ nghĩa xã hội khoa học"
+    },
+    {
+      "id": "6af4b978edf4593a3674739c",
+      "code": "GE1004",
+      "name": "Lịch sử Đảng Cộng sản Việt Nam"
+    },
+    {
+      "id": "6af4b978edf4593a367473a2",
+      "code": "GE1005",
+      "name": "Tư tưởng Hồ Chí Minh"
+    },
+    {
+      "id": "6af4b978edf4593a367473af",
+      "code": "GE1006",
+      "name": "Pháp luật đại cương"
+    },
+    {
+      "id": "6af4b978edf4593a3674738b",
+      "code": "GE1101",
+      "name": "Tiếng Anh 1"
+    },
+    {
+      "id": "6af4b978edf4593a36747391",
+      "code": "GE1102",
+      "name": "Tiếng Anh 2"
+    },
+    {
+      "id": "6af4b978edf4593a36747397",
+      "code": "GE1103",
+      "name": "Tiếng Anh 3"
+    },
+    {
+      "id": "6af4b978edf4593a367473b7",
+      "code": "IS2001",
+      "name": "Phân tích và thiết kế hệ thống thông tin"
+    },
+    {
+      "id": "6af4b978edf4593a367473b8",
+      "code": "IS3001",
+      "name": "Kho dữ liệu và khai phá dữ liệu"
+    },
+    {
+      "id": "6af4b978edf4593a367473bb",
+      "code": "IS3002",
+      "name": "Hệ thống thông tin quản lý"
+    },
+    {
+      "id": "6af4b978edf4593a3674738e",
+      "code": "IT1001",
+      "name": "Nhập môn ngành Công nghệ thông tin"
+    },
+    {
+      "id": "6af4b978edf4593a3674738f",
+      "code": "IT1101",
+      "name": "Kỹ thuật lập trình cơ bản"
+    },
+    {
+      "id": "6af4b978edf4593a36747394",
+      "code": "IT1102",
+      "name": "Lập trình hướng đối tượng"
+    },
+    {
+      "id": "6af4b978edf4593a36747395",
+      "code": "IT1201",
+      "name": "Kiến trúc máy tính"
+    },
+    {
+      "id": "6af4b978edf4593a36747398",
+      "code": "IT2101",
+      "name": "Cấu trúc dữ liệu và giải thuật"
+    },
+    {
+      "id": "6af4b978edf4593a3674739d",
+      "code": "IT2102",
+      "name": "Lập trình Web"
+    },
+    {
+      "id": "6af4b978edf4593a3674739e",
+      "code": "IT2103",
+      "name": "Lập trình Java"
+    },
+    {
+      "id": "6af4b978edf4593a36747399",
+      "code": "IT2201",
+      "name": "Cơ sở dữ liệu"
+    },
+    {
+      "id": "6af4b978edf4593a3674739a",
+      "code": "IT2202",
+      "name": "Mạng máy tính"
+    },
+    {
+      "id": "6af4b978edf4593a3674739b",
+      "code": "IT2203",
+      "name": "Hệ điều hành"
+    },
+    {
+      "id": "6af4b978edf4593a3674739f",
+      "code": "IT2204",
+      "name": "Hệ quản trị cơ sở dữ liệu"
+    },
+    {
+      "id": "6af4b978edf4593a367473bd",
+      "code": "IT3008",
+      "name": "Đồ án cơ sở ngành"
+    },
+    {
+      "id": "6af4b978edf4593a367473a7",
+      "code": "IT3101",
+      "name": "Trí tuệ nhân tạo"
+    },
+    {
+      "id": "6af4b978edf4593a367473ac",
+      "code": "IT3201",
+      "name": "An toàn thông tin"
+    },
+    {
+      "id": "6af4b978edf4593a367473b9",
+      "code": "IT3202",
+      "name": "Quản trị mạng"
+    },
+    {
+      "id": "6af4b978edf4593a367473ad",
+      "code": "IT3301",
+      "name": "Điện toán đám mây"
+    },
+    {
+      "id": "6af4b978edf4593a367473bf",
+      "code": "IT4001",
+      "name": "Dữ liệu lớn"
+    },
+    {
+      "id": "6af4b978edf4593a367473c0",
+      "code": "IT4002",
+      "name": "Internet vạn vật"
+    },
+    {
+      "id": "6af4b978edf4593a367473c1",
+      "code": "IT4003",
+      "name": "Đồ án chuyên ngành"
+    },
+    {
+      "id": "6af4b978edf4593a367473c2",
+      "code": "IT4004",
+      "name": "Thực tập tốt nghiệp"
+    },
+    {
+      "id": "6af4b978edf4593a367473c3",
+      "code": "IT4999",
+      "name": "Khóa luận tốt nghiệp"
+    },
+    {
+      "id": "6af4b978edf4593a3674738c",
+      "code": "MA1001",
+      "name": "Giải tích"
+    },
+    {
+      "id": "6af4b978edf4593a3674738d",
+      "code": "MA1002",
+      "name": "Đại số tuyến tính"
+    },
+    {
+      "id": "6af4b978edf4593a36747392",
+      "code": "MA1003",
+      "name": "Toán rời rạc"
+    },
+    {
+      "id": "6af4b978edf4593a36747393",
+      "code": "MA1004",
+      "name": "Xác suất thống kê"
+    },
+    {
+      "id": "6af4b978edf4593a367473a0",
+      "code": "SE2001",
+      "name": "Nhập môn công nghệ phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473a1",
+      "code": "SE2002",
+      "name": "Phân tích và thiết kế hệ thống"
+    },
+    {
+      "id": "6af4b978edf4593a367473a3",
+      "code": "SE3001",
+      "name": "Phân tích và đặc tả yêu cầu phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473a4",
+      "code": "SE3002",
+      "name": "Kiến trúc và thiết kế phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473a5",
+      "code": "SE3003",
+      "name": "Phát triển ứng dụng Web nâng cao"
+    },
+    {
+      "id": "6af4b978edf4593a367473a6",
+      "code": "SE3004",
+      "name": "Lập trình thiết bị di động"
+    },
+    {
+      "id": "6af4b978edf4593a367473a8",
+      "code": "SE3005",
+      "name": "Kiểm thử phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473a9",
+      "code": "SE3006",
+      "name": "Quản lý dự án phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473aa",
+      "code": "SE3007",
+      "name": "Phát triển phần mềm hướng dịch vụ"
+    },
+    {
+      "id": "6af4b978edf4593a367473ab",
+      "code": "SE3008",
+      "name": "Đồ án chuyên ngành 1"
+    },
+    {
+      "id": "6af4b978edf4593a367473ae",
+      "code": "SE3902",
+      "name": "Phát triển trò chơi"
+    },
+    {
+      "id": "6af4b978edf4593a367473b0",
+      "code": "SE4001",
+      "name": "DevOps và triển khai phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473b1",
+      "code": "SE4002",
+      "name": "Bảo trì và tiến hóa phần mềm"
+    },
+    {
+      "id": "6af4b978edf4593a367473b2",
+      "code": "SE4003",
+      "name": "Đồ án chuyên ngành 2"
+    },
+    {
+      "id": "6af4b978edf4593a367473b3",
+      "code": "SE4004",
+      "name": "Thực tập tốt nghiệp"
+    },
+    {
+      "id": "6af4b978edf4593a367473b4",
+      "code": "SE4901",
+      "name": "Học máy ứng dụng"
+    },
+    {
+      "id": "6af4b978edf4593a367473b5",
+      "code": "SE4999",
+      "name": "Khóa luận tốt nghiệp"
+    }
+  ]
+}

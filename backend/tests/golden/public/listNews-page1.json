@@ -1,0 +1,139 @@
+{
+  "fn": "listNews",
+  "actor": null,
+  "args": [
+    {
+      "category": null,
+      "q": "",
+      "page": 1
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "slug": "thong-bao-ve-viec-nghi-le-ngay-nha-giao-viet-nam-20-11-va-ngay-van-hoa-viet-nam-24-11",
+        "title": "Về việc nghỉ Lễ Ngày Nhà giáo Việt Nam (20/11) và Ngày Văn hóa Việt Nam (24/11)",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-11-03T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 357/TB-NTT ngày 04/11/2026 Về việc nghỉ Lễ Ngày Nhà giáo Việt Nam (20/11) và Ngày Văn hóa Việt Nam (24/11)",
+        "thumbnail": null,
+        "views": 355
+      },
+      {
+        "slug": "thong-bao-ve-lich-lam-viec-phong-quan-ly-dao-tao-ngay-29-10-2026",
+        "title": "Về lịch làm việc Phòng Quản lý đào tạo ngày 29/10/2026",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-10-27T17:00:00.000Z",
+        "excerpt": "Về lịch làm việc Phòng Quản lý đào tạo ngày 29/10/2026",
+        "thumbnail": "/images/tin-tuc/thong-bao-ve-lich-lam-viec-phong-quan-ly-dao-tao-ngay-29-10-2026-1.png",
+        "views": 279
+      },
+      {
+        "slug": "thong-bao-ve-viec-dieu-chinh-lich-lam-viec-ngay-27-10-2026",
+        "title": "Về việc điều chỉnh lịch làm việc ngày 27/10/2026",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-10-25T17:00:00.000Z",
+        "excerpt": "Về việc điều chỉnh lịch làm việc ngày 27/10/2026",
+        "thumbnail": "/images/tin-tuc/thong-bao-ve-viec-dieu-chinh-lich-lam-viec-ngay-27-10-2026-1.png",
+        "views": 290
+      },
+      {
+        "slug": "thong-bao-ve-viec-xet-va-cong-nhan-tot-nghiep-dot-3-nam-2026-cua-truong-dai-hoc-nguyen-tat-thanh",
+        "title": "Về việc xét và công nhận tốt nghiệp đợt 3 năm 2026 của Trường Đại học Nguyễn Tất Thành",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-09-24T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành Thông báo số 291/TB-NTT ngày 24 tháng 9 năm 2026 về việc xét và công nhận tốt nghiệp đợt 3 năm 2026 của Trường Đại học Nguyễn Tất Thành.",
+        "thumbnail": null,
+        "views": 10821
+      },
+      {
+        "slug": "thong-bao-ve-viec-canh-bao-va-xu-ly-ket-qua-hoc-tap-doi-voi-sinh-vien-khoa-y",
+        "title": "Về việc cảnh báo và xử lý kết quả học tập đối với sinh viên Khoa Y",
+        "tag": "THÔNG BÁO",
+        "category": "hoc-vu",
+        "publishedAt": "2026-09-20T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 280/TB-NTT ngày 17/09/2026 về việc cảnh báo và xử lý kết quả học tập đối với sinh viên Khoa Y",
+        "thumbnail": null,
+        "views": 1057
+      },
+      {
+        "slug": "thong-bao-ve-viec-phat-van-bang-tot-nghiep-cho-sinh-vien-duoc-xet-va-cong-nhan-tot-nghiep-dot-2-nam-2026-thang-06-nam-2026",
+        "title": "Về việc phát văn bằng tốt nghiệp cho sinh viên được xét và công nhận tốt nghiệp đợt 2 năm 2026 (tháng 06 năm 2026)",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-09-16T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 281/TB-NTT ngày 17/09/2026 về việc phát văn bằng tốt nghiệp cho sinh viên được xét và công nhận tốt nghiệp đợt 2 năm 2026 (tháng 06 năm 2026)",
+        "thumbnail": null,
+        "views": 2727
+      },
+      {
+        "slug": "thong-bao-ve-viec-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-dot-2-nam-2026",
+        "title": "Về việc phát chứng chỉ giáo dục Quốc phòng và an ninh đợt 2 năm 2026",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-09-15T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 278/TB-NTT ngày 16/09/2026 về việc phát chứng chỉ giáo dục Quốc phòng và an ninh đợt 2 năm 2026",
+        "thumbnail": null,
+        "views": 1777
+      },
+      {
+        "slug": "thong-bao-danh-sach-sinh-vien-du-dieu-kien-du-le-tot-nghiep-dai-hoc-chinh-quy-dot-2-nam-2026-thang-9-2026",
+        "title": "Về việc tổ chức lễ tốt nghiệp cho sinh viên đại học, đại học liên thông đợt 2 năm 2026",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-09-03T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 263/ TB-NTT ngày 07/09/2026 về việc tổ chức lễtốt nghiệp cho sinh viên đại học, đại học liên thông đợt 2 năm 2026 1. Danh sách đủ điều kiện dự lễ - Sáng 19.09.2026…",
+        "thumbnail": null,
+        "views": 6725
+      },
+      {
+        "slug": "thong-bao-ve-viec-dieu-chinh-thoi-gian-cong-bo-ket-qua-gia-han-thoi-gian-dong-hoc-phisinh-vien-thuoc-nhom-2-hoc-ky-1-nam-hoc-2026-2027",
+        "title": "Về việc điều chỉnh thời gian công bố kết quả gia hạn thời gian đóng học phí sinh viên thuộc nhóm 2 học kỳ 1 năm học 2026-2027",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-08-25T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 255/TB-NTT ngày 26/08/2026 về việc điều chỉnh thời gian công bố kết quả gia hạn thời gian đóng học phí sinh viên thuộc nhóm 2 học kỳ 1 năm học 2026-2027",
+        "thumbnail": null,
+        "views": 3135
+      },
+      {
+        "slug": "thong-bao-ve-viec-dang-ky-tham-gia-le-tot-nghiep-cho-sinh-vien-bac-dai-hoc-chinh-quy-dot-2-nam-2026-thang-9-2026",
+        "title": "Về việc đăng ký tham gia lễ tốt nghiệp cho sinh viên bậc Đại học chính quy đợt 2 năm 2026 (Tháng 9/2026)",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-08-24T17:00:00.000Z",
+        "excerpt": "THÔNG BÁO V/v Đăng ký tham gia Lễ tốt nghiệp cho sinh viên bậc đại học chính quy Đợt 2 năm 2026 (Tháng 9/2026) Hiệu trưởng Nhà Trường thông báo đến sinh viên về việc tổ chức Lễ tốt nghiệp cho…",
+        "thumbnail": "/images/tin-tuc/thong-bao-ve-viec-dang-ky-tham-gia-le-tot-nghiep-cho-sinh-vien-bac-dai-hoc-chinh-1.png",
+        "views": 6353
+      },
+      {
+        "slug": "thong-bao-ve-viec-nghi-le-quoc-khanh-2-9-111603",
+        "title": "Về việc nghỉ Lễ Quốc Khánh (2/9)",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-08-11T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 247/ TB-NTT ngày 12/08/2026 về việc nghỉ Lễ Quốc Khánh (2/9)",
+        "thumbnail": null,
+        "views": 3582
+      },
+      {
+        "slug": "thong-bao-ve-viec-nop-ho-so-xet-cong-nhan-ket-qua-hoc-tap-va-chuyen-doi-tin-chi-nam-hoc-2026-2027",
+        "title": "Về việc nộp hồ sơ xét công nhận kết quả học tập và chuyển đổi tín chỉ năm học 2026-2027",
+        "tag": "THÔNG BÁO",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-08-09T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 241/TB-NTT ngày 07/08/2026 về việc nộp hồ sơ xét công nhận kết quả học tập và chuyển đổi tín chỉ năm học 2026-2027 ĐƠN ĐỀ NGHỊ XÉT CÔNG NHẬN KẾT QUẢ HỌC TẬP VÀ CHUYỂN…",
+        "thumbnail": null,
+        "views": 4259
+      }
+    ],
+    "total": 48,
+    "page": 1,
+    "pageCount": 4
+  }
+}

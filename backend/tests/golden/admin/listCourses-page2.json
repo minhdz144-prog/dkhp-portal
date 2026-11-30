@@ -1,0 +1,343 @@
+{
+  "fn": "listCourses",
+  "actor": "admin",
+  "args": [
+    {
+      "q": "",
+      "page": 2,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b978edf4593a36747398",
+        "code": "IT2101",
+        "name": "Cấu trúc dữ liệu và giải thuật",
+        "credits": 4,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747394",
+            "code": "IT1102",
+            "minScore": 4
+          },
+          {
+            "courseId": "6af4b978edf4593a36747392",
+            "code": "MA1003",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739d",
+        "code": "IT2102",
+        "name": "Lập trình Web",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747394",
+            "code": "IT1102",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739e",
+        "code": "IT2103",
+        "name": "Lập trình Java",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747394",
+            "code": "IT1102",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a36747399",
+        "code": "IT2201",
+        "name": "Cơ sở dữ liệu",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674738f",
+            "code": "IT1101",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739a",
+        "code": "IT2202",
+        "name": "Mạng máy tính",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747395",
+            "code": "IT1201",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739b",
+        "code": "IT2203",
+        "name": "Hệ điều hành",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747395",
+            "code": "IT1201",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739f",
+        "code": "IT2204",
+        "name": "Hệ quản trị cơ sở dữ liệu",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747399",
+            "code": "IT2201",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473bd",
+        "code": "IT3008",
+        "name": "Đồ án cơ sở ngành",
+        "credits": 2,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747399",
+            "code": "IT2201",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473a7",
+        "code": "IT3101",
+        "name": "Trí tuệ nhân tạo",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747398",
+            "code": "IT2101",
+            "minScore": 4
+          },
+          {
+            "courseId": "6af4b978edf4593a36747393",
+            "code": "MA1004",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473ac",
+        "code": "IT3201",
+        "name": "An toàn thông tin",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739a",
+            "code": "IT2202",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473b9",
+        "code": "IT3202",
+        "name": "Quản trị mạng",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739a",
+            "code": "IT2202",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473ad",
+        "code": "IT3301",
+        "name": "Điện toán đám mây",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739a",
+            "code": "IT2202",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473bf",
+        "code": "IT4001",
+        "name": "Dữ liệu lớn",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a367473b8",
+            "code": "IS3001",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473c0",
+        "code": "IT4002",
+        "name": "Internet vạn vật",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739a",
+            "code": "IT2202",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473c1",
+        "code": "IT4003",
+        "name": "Đồ án chuyên ngành",
+        "credits": 2,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a367473bd",
+            "code": "IT3008",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473c2",
+        "code": "IT4004",
+        "name": "Thực tập tốt nghiệp",
+        "credits": 4,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a367473bd",
+            "code": "IT3008",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473c3",
+        "code": "IT4999",
+        "name": "Khóa luận tốt nghiệp",
+        "credits": 10,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a367473c1",
+            "code": "IT4003",
+            "minScore": 4
+          },
+          {
+            "courseId": "6af4b978edf4593a367473c2",
+            "code": "IT4004",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674738c",
+        "code": "MA1001",
+        "name": "Giải tích",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a3674738d",
+        "code": "MA1002",
+        "name": "Đại số tuyến tính",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a36747392",
+        "code": "MA1003",
+        "name": "Toán rời rạc",
+        "credits": 3,
+        "facultyId": null,
+        "facultyName": null,
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674738c",
+            "code": "MA1001",
+            "minScore": 4
+          }
+        ]
+      }
+    ],
+    "total": 58,
+    "page": 2,
+    "pageSize": 20,
+    "pageCount": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fn": "rosterToCsv",
+  "actor": "lecturer",
+  "args": [
+    "6af4b98bedf4593a367494aa"
+  ],
+  "now": null,
+  "output": "﻿Lớp CS3901-01 — CS3901 Xử lý ngôn ngữ tự nhiên (3 TC) — học kỳ 2026-2027-HK2\r\nSTT,MSSV,Họ và tên,Lớp sinh hoạt,Chuyên cần (10%),Giữa kỳ (30%),Cuối kỳ (60%),Tổng kết,Điểm chữ\r\n1,2451020025,Đỗ Hoàng An,24DTH2,,,,,\r\n2,2451020008,Đinh Phương Diệp,24DTH1,,,,,\r\n3,2451020009,Hồ Ngọc Hà,24DTH1,,,,,\r\n4,2451020007,Trương Mỹ Hằng,24DTH1,,,,,\r\n5,2451020010,Đặng Văn Hiếu,24DTH1,,,,,\r\n6,2451020020,Lê Gia Hoàng,24DTH2,,,,,\r\n7,2451020013,Lê Tuấn Huy,24DTH1,,,,,\r\n8,2451020032,Lâm Minh Khang,24DTH2,,,,,\r\n9,2451020026,Bùi Hoài My,24DTH2,,,,,\r\n10,2451020030,Trần Quốc Nam,24DTH2,,,,,\r\n11,2451020024,Nguyễn Phương Ngân,24DTH2,,,,,\r\n12,2451020016,Võ Tuấn Nghĩa,24DTH1,,,,,\r\n13,2451020023,Lý Hoài Oanh,24DTH2,,,,,\r\n14,2451020017,Huỳnh Phương Tâm,24DTH1,,,,,\r\n15,2451020015,Đặng Nhật Trung,24DTH1,,,,,\r\n"
+}

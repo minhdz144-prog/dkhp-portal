@@ -1,0 +1,745 @@
+{
+  "fn": "getCatalog",
+  "actor": "admin",
+  "args": [
+    ""
+  ],
+  "now": null,
+  "output": {
+    "faculties": [
+      {
+        "id": "6af4b978edf4593a3674730b",
+        "name": "Khoa Công nghệ thông tin",
+        "type": "khoa",
+        "website": "https://cntt.ntt.edu.vn/",
+        "majorCount": 2
+      },
+      {
+        "id": "6af4b978edf4593a3674730d",
+        "name": "Khoa Du lịch",
+        "type": "khoa",
+        "website": "https://dlvnh.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674730e",
+        "name": "Khoa Dược",
+        "type": "khoa",
+        "website": "https://kd.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674730f",
+        "name": "Khoa Khoa học Ứng dụng và Công nghệ",
+        "type": "khoa",
+        "website": "https://fast.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747310",
+        "name": "Khoa Kiến trúc - Nội thất - Mỹ thuật ứng dụng",
+        "type": "khoa",
+        "website": "https://kientrucdesign.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747311",
+        "name": "Khoa Kỹ thuật - Công nghệ",
+        "type": "khoa",
+        "website": "https://fet.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747312",
+        "name": "Khoa Kỹ thuật Xây dựng",
+        "type": "khoa",
+        "website": "https://ce.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747313",
+        "name": "Khoa Kỹ thuật xét nghiệm y học",
+        "type": "khoa",
+        "website": "https://ktxnyh.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747314",
+        "name": "Khoa Luật",
+        "type": "khoa",
+        "website": "https://kl.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747315",
+        "name": "Khoa Ngoại ngữ",
+        "type": "khoa",
+        "website": "https://nn.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747316",
+        "name": "Khoa Quản trị kinh doanh",
+        "type": "khoa",
+        "website": "https://fba.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747317",
+        "name": "Khoa Răng Hàm Mặt",
+        "type": "khoa",
+        "website": "https://khoaranghammat.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674731a",
+        "name": "Khoa Truyền thông sáng tạo",
+        "type": "khoa",
+        "website": "https://ttst.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747318",
+        "name": "Khoa Tài chính - Kế toán",
+        "type": "khoa",
+        "website": "https://ffa.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747319",
+        "name": "Khoa Tâm lý - Giáo dục",
+        "type": "khoa",
+        "website": "https://khgd.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674731b",
+        "name": "Khoa Y",
+        "type": "khoa",
+        "website": "https://ky.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674731c",
+        "name": "Khoa Y học cổ truyền - Quản lý Y tế",
+        "type": "khoa",
+        "website": "https://qlyt.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b977edf4593a3674730a",
+        "name": "Khoa Âm nhạc - Điện ảnh",
+        "type": "khoa",
+        "website": "https://an.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674730c",
+        "name": "Khoa Điều Dưỡng",
+        "type": "khoa",
+        "website": "https://kd.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674731f",
+        "name": "Trung tâm Ngoại ngữ",
+        "type": "trung-tam",
+        "website": "https://ttnn.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a36747320",
+        "name": "Trung tâm Tin học",
+        "type": "trung-tam",
+        "website": "https://www.facebook.com/nttc.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674731d",
+        "name": "Viện E-learning",
+        "type": "vien",
+        "website": "https://nei.ntt.edu.vn/",
+        "majorCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674731e",
+        "name": "Viện Đào tạo Quốc tế NTT",
+        "type": "vien",
+        "website": "https://niie.edu.vn/",
+        "majorCount": 0
+      }
+    ],
+    "majors": [
+      {
+        "id": "6af4b978edf4593a36747356",
+        "code": "7210243",
+        "name": "Biên đạo múa",
+        "nameEn": "Choreography",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747341",
+        "code": "7140103",
+        "name": "Công nghệ giáo dục",
+        "nameEn": "Educational Technology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674733c",
+        "code": "7510401",
+        "name": "Công nghệ kỹ thuật hóa học",
+        "nameEn": "Chemical Engineering Technology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747326",
+        "code": "7510205",
+        "name": "Công nghệ kỹ thuật ô tô",
+        "nameEn": "Automotive Engineering Technology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747325",
+        "code": "7510203",
+        "name": "Công nghệ kỹ thuật điện, điện tử",
+        "nameEn": "Electrical and Electronic Engineering Technology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674734d",
+        "code": "7420201",
+        "name": "Công nghệ sinh học",
+        "nameEn": "Biotechnology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747336",
+        "code": "7480201",
+        "name": "Công nghệ thông tin",
+        "nameEn": "Information Technology",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "studentCount": 152,
+        "hasCurriculum": true
+      },
+      {
+        "id": "6af4b978edf4593a3674733b",
+        "code": "7540101",
+        "name": "Công nghệ thực phẩm",
+        "nameEn": "Food Technology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747344",
+        "code": "7210234",
+        "name": "Diễn viên kịch, điện ảnh - truyền hình",
+        "nameEn": "Film, Television and Theatre Acting",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747329",
+        "code": "7810101",
+        "name": "Du lịch",
+        "nameEn": "Tourism",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747345",
+        "code": "7720201",
+        "name": "Dược học",
+        "nameEn": "Pharmacy",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747327",
+        "code": "7720203",
+        "name": "Hóa dược",
+        "nameEn": "Pharmaceutical Chemistry",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674733a",
+        "code": "7460108",
+        "name": "Khoa học dữ liệu",
+        "nameEn": "Data Science",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674733e",
+        "code": "7440122",
+        "name": "Khoa học vật liệu",
+        "nameEn": "Materials Science",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747359",
+        "code": "7420204",
+        "name": "Khoa học y sinh",
+        "nameEn": "Biomedical science",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674732e",
+        "code": "7340120",
+        "name": "Kinh doanh quốc tế",
+        "nameEn": "International Business",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747357",
+        "code": "7310109",
+        "name": "Kinh tế số",
+        "nameEn": "Business Economics",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747334",
+        "code": "7580101",
+        "name": "Kiến trúc",
+        "nameEn": "Architecture",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747322",
+        "code": "7340301",
+        "name": "Kế toán",
+        "nameEn": "Accounting",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747358",
+        "code": "7520103",
+        "name": "Kỹ thuật cơ khí",
+        "nameEn": "Mechanical Engineering",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747337",
+        "code": "7480103",
+        "name": "Kỹ thuật phần mềm",
+        "nameEn": "Software Engineering",
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "studentCount": 152,
+        "hasCurriculum": true
+      },
+      {
+        "id": "6af4b978edf4593a3674734c",
+        "code": "7720603",
+        "name": "Kỹ thuật phục hồi chức năng",
+        "nameEn": "Rehabilitation",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747335",
+        "code": "7580201",
+        "name": "Kỹ thuật xây dựng",
+        "nameEn": "Civil Engineering",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747346",
+        "code": "7720601",
+        "name": "Kỹ thuật xét nghiệm y học",
+        "nameEn": "Medical Laboratory Techniques",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674734b",
+        "code": "7520212",
+        "name": "Kỹ thuật y sinh",
+        "nameEn": "Biomedical Engineering",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674732b",
+        "code": "7510605",
+        "name": "Logistics và Quản lý chuỗi cung ứng",
+        "nameEn": "Logistics and Supply Chain Management",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747330",
+        "code": "7380101",
+        "name": "Luật",
+        "nameEn": "Law",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674732f",
+        "code": "7380107",
+        "name": "Luật kinh tế",
+        "nameEn": "Economic Law",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674732c",
+        "code": "7340115",
+        "name": "Marketing",
+        "nameEn": "Marketing",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747338",
+        "code": "7480102",
+        "name": "Mạng máy tính và truyền thông dữ liệu",
+        "nameEn": "Computer Networks and Data Communications",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747352",
+        "code": "7220201",
+        "name": "Ngôn ngữ Anh",
+        "nameEn": "English Studies",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747354",
+        "code": "7220204",
+        "name": "Ngôn ngữ Trung Quốc",
+        "nameEn": "Chinese Studies",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747343",
+        "code": "7210208",
+        "name": "Piano",
+        "nameEn": "Piano",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747331",
+        "code": "7320108",
+        "name": "Quan hệ công chúng",
+        "nameEn": "Public Relations",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674734f",
+        "code": "7720802",
+        "name": "Quản lý bệnh viện",
+        "nameEn": "Hospital management",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674733d",
+        "code": "7850101",
+        "name": "Quản lý tài nguyên và môi trường",
+        "nameEn": "Environmental and Resource Management",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674733f",
+        "code": "7810201",
+        "name": "Quản trị khách sạn",
+        "nameEn": "Hospitality Management",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747324",
+        "code": "7340101",
+        "name": "Quản trị kinh doanh",
+        "nameEn": "Business Administration",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747328",
+        "code": "7810202",
+        "name": "Quản trị nhà hàng và dịch vụ ăn uống",
+        "nameEn": "Restaurant Management and Gastronomy",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674732a",
+        "code": "7340404",
+        "name": "Quản trị nhân lực",
+        "nameEn": "Human Resource Management",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747351",
+        "code": "7720501",
+        "name": "Răng - Hàm - Mặt",
+        "nameEn": "Dentistry",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747342",
+        "code": "7210205",
+        "name": "Thanh nhạc",
+        "nameEn": "Vocal Music",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747333",
+        "code": "7580108",
+        "name": "Thiết kế nội thất",
+        "nameEn": "Interior Design",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747355",
+        "code": "7210404",
+        "name": "Thiết kế thời trang",
+        "nameEn": "Fashion Design",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747332",
+        "code": "7210403",
+        "name": "Thiết kế đồ họa",
+        "nameEn": "Graphic Design",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674734e",
+        "code": "7640101",
+        "name": "Thú y",
+        "nameEn": "Veterinary Medicine",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674732d",
+        "code": "7340122",
+        "name": "Thương mại điện tử",
+        "nameEn": "E-Commerce",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747323",
+        "code": "7320104",
+        "name": "Truyền thông đa phương tiện",
+        "nameEn": "Multimedia Communications",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747339",
+        "code": "7480107",
+        "name": "Trí tuệ nhân tạo",
+        "nameEn": "Artificial Intelligence",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747321",
+        "code": "7340201",
+        "name": "Tài chính - Ngân hàng",
+        "nameEn": "Finance and Banking",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747340",
+        "code": "7310401",
+        "name": "Tâm lý học",
+        "nameEn": "Psychology",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a3674734a",
+        "code": "7520403",
+        "name": "Vật lý y khoa",
+        "nameEn": "Medical Physics",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747350",
+        "code": "7720115",
+        "name": "Y học cổ truyền",
+        "nameEn": "Traditional Medicine",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747349",
+        "code": "7720110",
+        "name": "Y học dự phòng",
+        "nameEn": "Preventive Medicine",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747348",
+        "code": "7720101",
+        "name": "Y khoa",
+        "nameEn": "Medicine",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747347",
+        "code": "7720301",
+        "name": "Điều dưỡng",
+        "nameEn": "Nursing",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      },
+      {
+        "id": "6af4b978edf4593a36747353",
+        "code": "7310608",
+        "name": "Đông phương học",
+        "nameEn": "Oriental Studies",
+        "facultyId": null,
+        "facultyName": null,
+        "studentCount": 0,
+        "hasCurriculum": false
+      }
+    ]
+  }
+}

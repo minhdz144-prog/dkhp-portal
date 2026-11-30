@@ -1,0 +1,7 @@
+.next
+node_modules
+package-lock.json
+data/ntt
+public
+backend
+src/types/api.gen.ts

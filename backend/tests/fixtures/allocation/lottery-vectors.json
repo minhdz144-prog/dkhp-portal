@@ -1,0 +1,1168 @@
+{
+ "version": "NTT-NV/1",
+ "cases": [
+  {
+   "key": "3d8b49e55990a8102bedd9db4e6091d713ffbfefe3ac79ae4e7182e008b1bbea",
+   "periodId": "81676989249cd7ee0ab4c932",
+   "secret": "291471dbfb9aa74fdfc1137721b868ffeae048c6bb78c897b89db5b66a278831",
+   "commitment": "a8aa9632c6836058d82e3fe84594ec8c8715c35a29fa44dd28918e984cc8e150",
+   "priority": "cohort",
+   "randomness": "dd7bcb6906e6b065a759d08969b3b3c996bb31cdd9ec99b08879552075f9fe27",
+   "wishes": [
+    {
+     "cohort": 2023,
+     "nonce": "4f1f343f063e594d9043605d8a19f560",
+     "courses": [
+      {
+       "courseId": "41dc7f9136953de42e4ecb1b",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": true,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"41dc7f9136953de42e4ecb1b\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":true,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "ccb03831380571aa7cd70a2ee6c5a8368dd68515a09cde5760ce5a3b13765dd9"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "ce5bcd1cc0e9fb9cab73db1615128c31",
+     "courses": [
+      {
+       "courseId": "2b4027539bb2c2ccedd61b72",
+       "sectionIds": []
+      },
+      {
+       "courseId": "c0feaabffc7f19f19db14f17",
+       "sectionIds": [
+        "c746cd5647b580637db86a01"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": true,
+      "freeDay": 3,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"2b4027539bb2c2ccedd61b72\",\"sectionIds\":[]},{\"courseId\":\"c0feaabffc7f19f19db14f17\",\"sectionIds\":[\"c746cd5647b580637db86a01\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":true,\"freeDay\":3,\"minimizeGaps\":true}}",
+     "receipt": "308f7f51fc32740910ddafcb0a4f9b4be8963875699341adb7590d7bd916230b"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "91ac84c5e8a46edf354c007be6f49984",
+     "courses": [
+      {
+       "courseId": "3dc45147f4fcfc882e22015e",
+       "sectionIds": []
+      },
+      {
+       "courseId": "025e9e7739316a9e4bf8eabc",
+       "sectionIds": [
+        "5280f8639845830ebf169ac0"
+       ]
+      },
+      {
+       "courseId": "933e3b3b809f9c6e79731751",
+       "sectionIds": [
+        "14a9717e2d1172d6996691ee",
+        "a9bf92d9eeca06251342b956"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": true,
+      "freeDay": 4,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"3dc45147f4fcfc882e22015e\",\"sectionIds\":[]},{\"courseId\":\"025e9e7739316a9e4bf8eabc\",\"sectionIds\":[\"5280f8639845830ebf169ac0\"]},{\"courseId\":\"933e3b3b809f9c6e79731751\",\"sectionIds\":[\"14a9717e2d1172d6996691ee\",\"a9bf92d9eeca06251342b956\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":true,\"freeDay\":4,\"minimizeGaps\":false}}",
+     "receipt": "bb425ebf2cedadba8093641158f51eb1c4035dbe78bb0df2c011d5d24e0c2384"
+    }
+   ],
+   "receipts": [
+    "308f7f51fc32740910ddafcb0a4f9b4be8963875699341adb7590d7bd916230b",
+    "bb425ebf2cedadba8093641158f51eb1c4035dbe78bb0df2c011d5d24e0c2384",
+    "ccb03831380571aa7cd70a2ee6c5a8368dd68515a09cde5760ce5a3b13765dd9"
+   ],
+   "beacon": "47b361fdbb1441d332b9f29b35f5446c3bf80735ac4200e874f8b2525668d1fe",
+   "seed": "71635284ff8ba2e17bfa8f2406b524ac87c653b0c2fd5634abbd5d9d67a0c512",
+   "order": [
+    {
+     "position": 1,
+     "receipt": "ccb03831380571aa7cd70a2ee6c5a8368dd68515a09cde5760ce5a3b13765dd9",
+     "tier": 2023,
+     "token": "f4293807f1c24afa0fb230966eda7bf445a0cabf5072cfd0dd00264707373c52"
+    },
+    {
+     "position": 2,
+     "receipt": "308f7f51fc32740910ddafcb0a4f9b4be8963875699341adb7590d7bd916230b",
+     "tier": 2024,
+     "token": "ad9c7aee65e1da43a1e1a6db6526fef9b125a70a4de5fb1655928bf1c53e37d1"
+    },
+    {
+     "position": 3,
+     "receipt": "bb425ebf2cedadba8093641158f51eb1c4035dbe78bb0df2c011d5d24e0c2384",
+     "tier": 2025,
+     "token": "3d4b7ab67153daab793404da9c08bcdb7c70e6d4c70825bcbfd33b9a0e0f0df7"
+    }
+   ]
+  },
+  {
+   "key": "b46fe82232f5912acec09e955a0b21150fc2e3ccbaf0c1e97aea94c64a8ceac3",
+   "periodId": "168db57c2e8d30c26d4d1722",
+   "secret": "aaad189328cd445e0d7ba7aa5c09a40f50d084a1af67482015704e53d042a5eb",
+   "commitment": "86615ca8ff7b13973b71035731e8262343b4ffff9957b9b809a9de62ceb584d5",
+   "priority": "none",
+   "randomness": "9427ac477e78c0fae590a1590bfba4b54bf10782c5dbbfa520d84933d6852918",
+   "wishes": [
+    {
+     "cohort": 2024,
+     "nonce": "020bfb42e150e759a5eef4da567d9872",
+     "courses": [
+      {
+       "courseId": "f266162b1443ee82e8da4036",
+       "sectionIds": []
+      },
+      {
+       "courseId": "451e11a21d4b935a8cebde69",
+       "sectionIds": [
+        "8c67ec44614f8200c3f24dde"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"f266162b1443ee82e8da4036\",\"sectionIds\":[]},{\"courseId\":\"451e11a21d4b935a8cebde69\",\"sectionIds\":[\"8c67ec44614f8200c3f24dde\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "72396ee5a41164787a9e165e6d9f66060e6dc97c96c66709230cc1d423dbdd84"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "0514971d43c5eba4d156f9d38491ca32",
+     "courses": [
+      {
+       "courseId": "f0770d83543b3c82819f6bf7",
+       "sectionIds": []
+      },
+      {
+       "courseId": "212269c0505b42cb97b25b90",
+       "sectionIds": [
+        "ad91ef754c12cd99be56c96d"
+       ]
+      },
+      {
+       "courseId": "6d2c61f79ae5a8682ca2fbe2",
+       "sectionIds": [
+        "8da891d91329446bd3cc99cc",
+        "cc7a5c9533e20764ea025da7"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 4,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"f0770d83543b3c82819f6bf7\",\"sectionIds\":[]},{\"courseId\":\"212269c0505b42cb97b25b90\",\"sectionIds\":[\"ad91ef754c12cd99be56c96d\"]},{\"courseId\":\"6d2c61f79ae5a8682ca2fbe2\",\"sectionIds\":[\"8da891d91329446bd3cc99cc\",\"cc7a5c9533e20764ea025da7\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":4,\"minimizeGaps\":true}}",
+     "receipt": "84161923163fb6d500dbedcc0f7d646bdc7aa8b3b29515cc342846fa81db5527"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "74be4a420cb6a77f9a30e6d4a112c15c",
+     "courses": [
+      {
+       "courseId": "4d9c7aac87097c1e7a828e66",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 5,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"4d9c7aac87097c1e7a828e66\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":5,\"minimizeGaps\":false}}",
+     "receipt": "055618dd1c8971ff800be2c1264de4675439e998604de83e57fb17bc71b01b34"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "ee41a545abe242e36a100167cb3195e8",
+     "courses": [
+      {
+       "courseId": "3fb38201c14b09dd9f0519d4",
+       "sectionIds": []
+      },
+      {
+       "courseId": "67ae1a472f898d9650bb5f12",
+       "sectionIds": [
+        "a1aabbb38a538ed3684f474e"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": 6,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"3fb38201c14b09dd9f0519d4\",\"sectionIds\":[]},{\"courseId\":\"67ae1a472f898d9650bb5f12\",\"sectionIds\":[\"a1aabbb38a538ed3684f474e\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":6,\"minimizeGaps\":true}}",
+     "receipt": "f382c7cfb93f1328ee7ec61888dbe9939883baa751929e68cc834402f4cb4e57"
+    }
+   ],
+   "receipts": [
+    "055618dd1c8971ff800be2c1264de4675439e998604de83e57fb17bc71b01b34",
+    "72396ee5a41164787a9e165e6d9f66060e6dc97c96c66709230cc1d423dbdd84",
+    "84161923163fb6d500dbedcc0f7d646bdc7aa8b3b29515cc342846fa81db5527",
+    "f382c7cfb93f1328ee7ec61888dbe9939883baa751929e68cc834402f4cb4e57"
+   ],
+   "beacon": "fa460568d2c723c09b6478d05263f081ab481eaec6e5a45d43015b12260bddcc",
+   "seed": "6a3557d5898d1193c11d7f1471e4bd09893d185641e63d5205f7b497ba93f877",
+   "order": [
+    {
+     "position": 1,
+     "receipt": "84161923163fb6d500dbedcc0f7d646bdc7aa8b3b29515cc342846fa81db5527",
+     "tier": 0,
+     "token": "1551ba2b429ceb9cac58d44a3a494c7dd990074db2a8ec215372d02979f7f461"
+    },
+    {
+     "position": 2,
+     "receipt": "f382c7cfb93f1328ee7ec61888dbe9939883baa751929e68cc834402f4cb4e57",
+     "tier": 0,
+     "token": "9371b15c65ebbf490a8cc0691216eb28de04a7d4503f7819d56a4c1df0c1448c"
+    },
+    {
+     "position": 3,
+     "receipt": "055618dd1c8971ff800be2c1264de4675439e998604de83e57fb17bc71b01b34",
+     "tier": 0,
+     "token": "a8671490f8726ba54b16800a9457ccf602981f5b8bf7d843a2f7adbce4bafec1"
+    },
+    {
+     "position": 4,
+     "receipt": "72396ee5a41164787a9e165e6d9f66060e6dc97c96c66709230cc1d423dbdd84",
+     "tier": 0,
+     "token": "f0d7b44e1b1283594a19a5e3d5674606bfe17c98930b7936d60050aef1efd061"
+    }
+   ]
+  },
+  {
+   "key": "7a40389a1844d7514d7b17d333f0423406e6c5a7eee69fb4cdc3bfd57a4de693",
+   "periodId": "0732202781ff8b42f7a0bd7f",
+   "secret": "bafdcb9554a802db1463a0fe036b4bd56dee5c03f36f5f589c0682a898181575",
+   "commitment": "22a664d3e2c89ba54a3593c0842dc42034bbcd9df61e721200fc2fa6348378c6",
+   "priority": "cohort",
+   "randomness": "bfa84c6ac6ba5f9a215895d08fd247a8a81e57e5e90a86787bcf8d3a6998ab3a",
+   "wishes": [
+    {
+     "cohort": 2025,
+     "nonce": "3396d0dcd50d814c85b190d744d53385",
+     "courses": [
+      {
+       "courseId": "47a730b283eab76bb53ff26e",
+       "sectionIds": []
+      },
+      {
+       "courseId": "b700f996c787a5e8e25d19be",
+       "sectionIds": [
+        "025887de9ef6749e77b5c02e"
+       ]
+      },
+      {
+       "courseId": "d0fd987c8ccc8548fcd4201f",
+       "sectionIds": [
+        "47417b44bbeb7481ffb4d40f",
+        "4f37bb2f0ae4cac1f2d26af0"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"47a730b283eab76bb53ff26e\",\"sectionIds\":[]},{\"courseId\":\"b700f996c787a5e8e25d19be\",\"sectionIds\":[\"025887de9ef6749e77b5c02e\"]},{\"courseId\":\"d0fd987c8ccc8548fcd4201f\",\"sectionIds\":[\"47417b44bbeb7481ffb4d40f\",\"4f37bb2f0ae4cac1f2d26af0\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "825023c1a30fb11ef5e7678240ea3c34ed9b97d2cb52001466be9a76a28832c7"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "9d9c2e40214806ff424c957c93b15871",
+     "courses": [
+      {
+       "courseId": "b028a71c80bb7935a51e1222",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 5,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"b028a71c80bb7935a51e1222\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":5,\"minimizeGaps\":true}}",
+     "receipt": "03c63bb33d739512fa0e39ad48ee25fb759f60ee881e98b9dd0e96bc506f63fc"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "9d1822d4d14eb9b0f2f923c97fe3ade7",
+     "courses": [
+      {
+       "courseId": "9af076ca33f2d9785b1ab9fe",
+       "sectionIds": []
+      },
+      {
+       "courseId": "3387140290336d5ae09bb9ec",
+       "sectionIds": [
+        "d09dcc93e23c30ae317643b8"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 6,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"9af076ca33f2d9785b1ab9fe\",\"sectionIds\":[]},{\"courseId\":\"3387140290336d5ae09bb9ec\",\"sectionIds\":[\"d09dcc93e23c30ae317643b8\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":6,\"minimizeGaps\":false}}",
+     "receipt": "e68eb5b0363f80068b27e1dbfc1004716fb9579c8ff00e1a30c70186d55f6753"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "f4edc9ae05c249e5fafb0a83dc45bfef",
+     "courses": [
+      {
+       "courseId": "115ed1c004c60dbab4d6f95e",
+       "sectionIds": []
+      },
+      {
+       "courseId": "6c3026c38b4384d709bfc423",
+       "sectionIds": [
+        "cca9006f1867ad8e21f37fa0"
+       ]
+      },
+      {
+       "courseId": "d9417201e3599ecccecaa7a3",
+       "sectionIds": [
+        "8e21210b689165dba766d73c",
+        "d5860a85666bb83331041e8b"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": 7,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"115ed1c004c60dbab4d6f95e\",\"sectionIds\":[]},{\"courseId\":\"6c3026c38b4384d709bfc423\",\"sectionIds\":[\"cca9006f1867ad8e21f37fa0\"]},{\"courseId\":\"d9417201e3599ecccecaa7a3\",\"sectionIds\":[\"8e21210b689165dba766d73c\",\"d5860a85666bb83331041e8b\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":7,\"minimizeGaps\":true}}",
+     "receipt": "68ff6e25194596eed78600cd7ca10873c21002c6643ca6d75b8a3b946c05530b"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "f36ba207baa76140cf30a16f29aaef81",
+     "courses": [
+      {
+       "courseId": "5110a0a01ea5951fa49ec04e",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"5110a0a01ea5951fa49ec04e\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "c532aac1dcc8233e74a8bfb668ef27005fbe79cb6ed729d3aab2b46dfc46244e"
+    }
+   ],
+   "receipts": [
+    "03c63bb33d739512fa0e39ad48ee25fb759f60ee881e98b9dd0e96bc506f63fc",
+    "68ff6e25194596eed78600cd7ca10873c21002c6643ca6d75b8a3b946c05530b",
+    "825023c1a30fb11ef5e7678240ea3c34ed9b97d2cb52001466be9a76a28832c7",
+    "c532aac1dcc8233e74a8bfb668ef27005fbe79cb6ed729d3aab2b46dfc46244e",
+    "e68eb5b0363f80068b27e1dbfc1004716fb9579c8ff00e1a30c70186d55f6753"
+   ],
+   "beacon": "3025f482975436c1b045f427f76f5d034993653f8f442b9885c156c81fd9a031",
+   "seed": "989eaf2d6e95be9aa91503ae2461c8b73c3feb346ae4adea8172d06335dde960",
+   "order": [
+    {
+     "position": 1,
+     "receipt": "c532aac1dcc8233e74a8bfb668ef27005fbe79cb6ed729d3aab2b46dfc46244e",
+     "tier": 2023,
+     "token": "d37dbf35a9228f61dcc8924067641a9de468329b50dd9adde03ed6608036a533"
+    },
+    {
+     "position": 2,
+     "receipt": "03c63bb33d739512fa0e39ad48ee25fb759f60ee881e98b9dd0e96bc506f63fc",
+     "tier": 2023,
+     "token": "f9d9f08025259b25fa29b30b8eb2384f610f8a4573ff38da4dabc2d8e64bb5d3"
+    },
+    {
+     "position": 3,
+     "receipt": "e68eb5b0363f80068b27e1dbfc1004716fb9579c8ff00e1a30c70186d55f6753",
+     "tier": 2024,
+     "token": "c216dcd395faaef584685b6ba911fa577de7f98bb0ff9f32a12273012ab4df88"
+    },
+    {
+     "position": 4,
+     "receipt": "825023c1a30fb11ef5e7678240ea3c34ed9b97d2cb52001466be9a76a28832c7",
+     "tier": 2025,
+     "token": "830e5eb8a5f968f3928a8edc3df37c289ba090d1edce8eb317037c6e2c03b19f"
+    },
+    {
+     "position": 5,
+     "receipt": "68ff6e25194596eed78600cd7ca10873c21002c6643ca6d75b8a3b946c05530b",
+     "tier": 2025,
+     "token": "b51c33a9c9738b1cc7639754388813dbedd6e59a914dc22b8793f50ea1346a5e"
+    }
+   ]
+  },
+  {
+   "key": "f403c554b7a44702242d609edcaa10a78172dc622698add5c148d6408924c2af",
+   "periodId": "16b2308838780448c9dd551c",
+   "secret": "bd548f972ef9772b03b9be7e47557e5546a98cdbb3228beef813ad5a6a1b4753",
+   "commitment": "bfab4762c9f5ad74dc41b68e1c68becbd802926db3ca5cec8e65871024f3e77e",
+   "priority": "none",
+   "randomness": "0a9cfb6d4d920e43f5e4903e04b2f46382e565243fc21720b521297792fe9ec5",
+   "wishes": [
+    {
+     "cohort": 2023,
+     "nonce": "90231d82e3903043eaff392b514ff63e",
+     "courses": [
+      {
+       "courseId": "42d905762550fd89d2b8cbed",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": true,
+      "compactDays": true,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"42d905762550fd89d2b8cbed\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":true,\"compactDays\":true,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "cbb130bdca900a92cc22b1cd9650c73d1d948a522a6628b8d392214f3159427c"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "4183469bc87a1e233e6ad8adf10e0e73",
+     "courses": [
+      {
+       "courseId": "0f27ac93e05d3210e3f0cfa4",
+       "sectionIds": []
+      },
+      {
+       "courseId": "a55a820eaf77f9eb45b6f322",
+       "sectionIds": [
+        "846633d0fe460c38e20a201f"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": true,
+      "freeDay": 6,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"0f27ac93e05d3210e3f0cfa4\",\"sectionIds\":[]},{\"courseId\":\"a55a820eaf77f9eb45b6f322\",\"sectionIds\":[\"846633d0fe460c38e20a201f\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":true,\"freeDay\":6,\"minimizeGaps\":true}}",
+     "receipt": "c975c65bfa1290b422ddb5bb0ef33252a44a9fb4a048d49b9c203def54a4f3eb"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "bb4b059833b8ae45b951d837a7c95e6f",
+     "courses": [
+      {
+       "courseId": "fd703a9d1f78de1c5d3e3982",
+       "sectionIds": []
+      },
+      {
+       "courseId": "913dea4da966189d66615cd4",
+       "sectionIds": [
+        "3250c0eff4acc26d90fbf739"
+       ]
+      },
+      {
+       "courseId": "0e17c2f5d3b83e6069b678d2",
+       "sectionIds": [
+        "3454623a5b1939894af3a96e",
+        "89419ed24212ff12a4b396c8"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": true,
+      "freeDay": 7,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"fd703a9d1f78de1c5d3e3982\",\"sectionIds\":[]},{\"courseId\":\"913dea4da966189d66615cd4\",\"sectionIds\":[\"3250c0eff4acc26d90fbf739\"]},{\"courseId\":\"0e17c2f5d3b83e6069b678d2\",\"sectionIds\":[\"3454623a5b1939894af3a96e\",\"89419ed24212ff12a4b396c8\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":true,\"freeDay\":7,\"minimizeGaps\":false}}",
+     "receipt": "5447eac374225258e92c93b80fd715f9d2e58f20e5c8bd526086066aee801da0"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "e4ad390529890e9946006de38be7595d",
+     "courses": [
+      {
+       "courseId": "b66fc2b420b91b8c787a8173",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": true,
+      "freeDay": 8,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"b66fc2b420b91b8c787a8173\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":true,\"freeDay\":8,\"minimizeGaps\":true}}",
+     "receipt": "8862b1ea51d24989b2a38deb6e9c964c92c78750f492cb64ad3c8115699f903d"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "419d5fe27d39657a64a5ab36265a3fb5",
+     "courses": [
+      {
+       "courseId": "538521d20759fb03fb370e93",
+       "sectionIds": []
+      },
+      {
+       "courseId": "cfc84d93182030eecc7fed7a",
+       "sectionIds": [
+        "18688e7dc008003001f09e35"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": true,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"538521d20759fb03fb370e93\",\"sectionIds\":[]},{\"courseId\":\"cfc84d93182030eecc7fed7a\",\"sectionIds\":[\"18688e7dc008003001f09e35\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":true,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "092d3a50a66c2a5792958b6a359f8451a107bccfb47fd4bf44472ab03f0ddb13"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "3ac4c50fa2aa3208b44fb336cddec9c5",
+     "courses": [
+      {
+       "courseId": "8e09844b6ce867a642d205b1",
+       "sectionIds": []
+      },
+      {
+       "courseId": "cd0abe1f532b5e0653bba297",
+       "sectionIds": [
+        "aa474d7364cfb5d5c9a719af"
+       ]
+      },
+      {
+       "courseId": "1cfd03bda0fda5058b2ce38d",
+       "sectionIds": [
+        "d47cf065b6fda3cb0add858b",
+        "f573d47dcd8e388b51403006"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": true,
+      "freeDay": 3,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"8e09844b6ce867a642d205b1\",\"sectionIds\":[]},{\"courseId\":\"cd0abe1f532b5e0653bba297\",\"sectionIds\":[\"aa474d7364cfb5d5c9a719af\"]},{\"courseId\":\"1cfd03bda0fda5058b2ce38d\",\"sectionIds\":[\"d47cf065b6fda3cb0add858b\",\"f573d47dcd8e388b51403006\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":true,\"freeDay\":3,\"minimizeGaps\":true}}",
+     "receipt": "01fb56defc5984c43de5bc61f14bb2df591033a037b29d050734299076cb6060"
+    }
+   ],
+   "receipts": [
+    "01fb56defc5984c43de5bc61f14bb2df591033a037b29d050734299076cb6060",
+    "092d3a50a66c2a5792958b6a359f8451a107bccfb47fd4bf44472ab03f0ddb13",
+    "5447eac374225258e92c93b80fd715f9d2e58f20e5c8bd526086066aee801da0",
+    "8862b1ea51d24989b2a38deb6e9c964c92c78750f492cb64ad3c8115699f903d",
+    "c975c65bfa1290b422ddb5bb0ef33252a44a9fb4a048d49b9c203def54a4f3eb",
+    "cbb130bdca900a92cc22b1cd9650c73d1d948a522a6628b8d392214f3159427c"
+   ],
+   "beacon": "e65ad46969164e37f2189ee77d9f381560843dec02e98b9ad47caf006f21ee08",
+   "seed": "a3772f7adfef2c2ccd5fbdd1d65ad01abef3e4feaf3beffc22e9af04c8e5c745",
+   "order": [
+    {
+     "position": 1,
+     "receipt": "cbb130bdca900a92cc22b1cd9650c73d1d948a522a6628b8d392214f3159427c",
+     "tier": 0,
+     "token": "29519e9f7d219f0b281d23f0660bf2f646c2aaac0c27013048b4b57723569d87"
+    },
+    {
+     "position": 2,
+     "receipt": "01fb56defc5984c43de5bc61f14bb2df591033a037b29d050734299076cb6060",
+     "tier": 0,
+     "token": "477a3c34965bf7fef8c0b03570fc45cdf40cdd9ef427baba022092d3481c69c7"
+    },
+    {
+     "position": 3,
+     "receipt": "8862b1ea51d24989b2a38deb6e9c964c92c78750f492cb64ad3c8115699f903d",
+     "tier": 0,
+     "token": "805aeb49be979f9bebb30ea4398a5caad821581d0f11626116cbf46111e58fca"
+    },
+    {
+     "position": 4,
+     "receipt": "092d3a50a66c2a5792958b6a359f8451a107bccfb47fd4bf44472ab03f0ddb13",
+     "tier": 0,
+     "token": "8c0c586a7921a9d3ae66e4de9387dbd822f6a44886c12cd02e0fff55ee6a6bc3"
+    },
+    {
+     "position": 5,
+     "receipt": "c975c65bfa1290b422ddb5bb0ef33252a44a9fb4a048d49b9c203def54a4f3eb",
+     "tier": 0,
+     "token": "91bbd965b9bdd670ca91ff8ea8604c8b4eb9d483faa9f02a3cadbb63b993c6d1"
+    },
+    {
+     "position": 6,
+     "receipt": "5447eac374225258e92c93b80fd715f9d2e58f20e5c8bd526086066aee801da0",
+     "tier": 0,
+     "token": "b62395979774f17870b8823c1c30d1865827bafb275961ea3e56d58671066305"
+    }
+   ]
+  },
+  {
+   "key": "db768b0dcb568502810ee2462599fb0d4f5eeac6f9813e4f1f1e207ea427a59b",
+   "periodId": "dbdd906a5aabef32d00572d5",
+   "secret": "f0023230047c8c6618ee2cfd5cb9c792836b6577806bfcba9389c21e6705f629",
+   "commitment": "8b26421a7fab7c22ab3a03289436b512e8fb82f4225700ae792d44899a19bca4",
+   "priority": "cohort",
+   "randomness": "f1bd32886aaf1c2b7a576987a16534cb20e7845903739ac675902cad7a42db17",
+   "wishes": [
+    {
+     "cohort": 2024,
+     "nonce": "cfcffbfdb76db1b69b4c5768f2022323",
+     "courses": [
+      {
+       "courseId": "fce7d4d49fcf30be5895a024",
+       "sectionIds": []
+      },
+      {
+       "courseId": "bc926e144a89e078f8c7d409",
+       "sectionIds": [
+        "06ad675ceb2b9e4d48854367"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"fce7d4d49fcf30be5895a024\",\"sectionIds\":[]},{\"courseId\":\"bc926e144a89e078f8c7d409\",\"sectionIds\":[\"06ad675ceb2b9e4d48854367\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "4344ccc3f2593df5e6f09118882a404303e026280863a619bd94b37f9403b2bd"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "171ffec1b1628ed14b66876fd5d5904f",
+     "courses": [
+      {
+       "courseId": "9594241fb44678089758f2aa",
+       "sectionIds": []
+      },
+      {
+       "courseId": "0a8e1040b98f71b20109ed09",
+       "sectionIds": [
+        "fd50f74c51e03e603f327f37"
+       ]
+      },
+      {
+       "courseId": "d51929d842cd7861833bdf63",
+       "sectionIds": [
+        "639c7e39c0b4c075a475aac0",
+        "951d0ebfb19f453cceb5acf7"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 7,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"9594241fb44678089758f2aa\",\"sectionIds\":[]},{\"courseId\":\"0a8e1040b98f71b20109ed09\",\"sectionIds\":[\"fd50f74c51e03e603f327f37\"]},{\"courseId\":\"d51929d842cd7861833bdf63\",\"sectionIds\":[\"639c7e39c0b4c075a475aac0\",\"951d0ebfb19f453cceb5acf7\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":7,\"minimizeGaps\":true}}",
+     "receipt": "3258408d3cf87e611b28bf4b9b0f37a148e6a59c42287ad11b656afb088679ce"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "12bf59ac85f82b534e06ddb3c58a6df0",
+     "courses": [
+      {
+       "courseId": "5d8abb86d4988f4d3aed08bd",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 8,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"5d8abb86d4988f4d3aed08bd\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":8,\"minimizeGaps\":false}}",
+     "receipt": "8700c34aeace63fecae6af0f0a4adf62f52de1677061bd4e90d449d4bfd397cc"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "95ce071f4c29cab59ed7ef8dde73952c",
+     "courses": [
+      {
+       "courseId": "ffc9c8092ed179702cdc1f3c",
+       "sectionIds": []
+      },
+      {
+       "courseId": "0924f025ff9c5a0b8a3c8a84",
+       "sectionIds": [
+        "b54ccf2a974a7f06952162ef"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": 2,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"ffc9c8092ed179702cdc1f3c\",\"sectionIds\":[]},{\"courseId\":\"0924f025ff9c5a0b8a3c8a84\",\"sectionIds\":[\"b54ccf2a974a7f06952162ef\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":2,\"minimizeGaps\":true}}",
+     "receipt": "f21468317edb7b751152f7c3ed24c68ed2c62f1fed4177d287067700f9a979c3"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "e2c9abc80f0b76e20bc37feb9b459b60",
+     "courses": [
+      {
+       "courseId": "19fbc918cd77ae05ccaa50d0",
+       "sectionIds": []
+      },
+      {
+       "courseId": "2d01bd1a9a95c4b0acb1586d",
+       "sectionIds": [
+        "235b09bb41e54cd6949a2455"
+       ]
+      },
+      {
+       "courseId": "ec05ee7e29f3f0fa1860f8b6",
+       "sectionIds": [
+        "23b9ba08b0004e6e577429f9",
+        "9080088ad594382d51069bb2"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"19fbc918cd77ae05ccaa50d0\",\"sectionIds\":[]},{\"courseId\":\"2d01bd1a9a95c4b0acb1586d\",\"sectionIds\":[\"235b09bb41e54cd6949a2455\"]},{\"courseId\":\"ec05ee7e29f3f0fa1860f8b6\",\"sectionIds\":[\"23b9ba08b0004e6e577429f9\",\"9080088ad594382d51069bb2\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "8b3aa91930892276582b5c27b6e86778a3042e82dd1e2dc89217b2f05a1f14a0"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "4e002dca63c3d4afd1f672407479784c",
+     "courses": [
+      {
+       "courseId": "3820da46764e6889cb593877",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 4,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"3820da46764e6889cb593877\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":4,\"minimizeGaps\":true}}",
+     "receipt": "d562dac1fbc131e5f642729376a76ee3df66030a5ac0363a3186152244a865b7"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "f1a048712baa811e4e147e8f91a6e3f6",
+     "courses": [
+      {
+       "courseId": "430f306016f3d4c47b3b9527",
+       "sectionIds": []
+      },
+      {
+       "courseId": "58d72987f3972b59b1189658",
+       "sectionIds": [
+        "31d691093565111997ec02bc"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": 5,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"430f306016f3d4c47b3b9527\",\"sectionIds\":[]},{\"courseId\":\"58d72987f3972b59b1189658\",\"sectionIds\":[\"31d691093565111997ec02bc\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":5,\"minimizeGaps\":false}}",
+     "receipt": "6abeb56357841b5b1bfed3ec4c0fa5e5cb4c83fda2dc57b8eaf8cf86f6000464"
+    }
+   ],
+   "receipts": [
+    "3258408d3cf87e611b28bf4b9b0f37a148e6a59c42287ad11b656afb088679ce",
+    "4344ccc3f2593df5e6f09118882a404303e026280863a619bd94b37f9403b2bd",
+    "6abeb56357841b5b1bfed3ec4c0fa5e5cb4c83fda2dc57b8eaf8cf86f6000464",
+    "8700c34aeace63fecae6af0f0a4adf62f52de1677061bd4e90d449d4bfd397cc",
+    "8b3aa91930892276582b5c27b6e86778a3042e82dd1e2dc89217b2f05a1f14a0",
+    "d562dac1fbc131e5f642729376a76ee3df66030a5ac0363a3186152244a865b7",
+    "f21468317edb7b751152f7c3ed24c68ed2c62f1fed4177d287067700f9a979c3"
+   ],
+   "beacon": "cf96e9898af7e0d14a5cf7fbd739764c1fe2897f7affa1def72a0a789f7179b8",
+   "seed": "859a6218250c0a58fd54abda4448ad09f7de84435ec80c3bdf8935f63d672c92",
+   "order": [
+    {
+     "position": 1,
+     "receipt": "8700c34aeace63fecae6af0f0a4adf62f52de1677061bd4e90d449d4bfd397cc",
+     "tier": 2023,
+     "token": "6b61dec58610dd4657fd0f839462dfa0e0dd185bf3e200bff892b14aed15ebe1"
+    },
+    {
+     "position": 2,
+     "receipt": "d562dac1fbc131e5f642729376a76ee3df66030a5ac0363a3186152244a865b7",
+     "tier": 2023,
+     "token": "b9ddee3df1f37427d15fce05e46b2f494b7e73097ec655d9de6605e2f6768a43"
+    },
+    {
+     "position": 3,
+     "receipt": "6abeb56357841b5b1bfed3ec4c0fa5e5cb4c83fda2dc57b8eaf8cf86f6000464",
+     "tier": 2024,
+     "token": "73c70a9c374184d1af58795457efd7535ef651dba3ef6388f9f5d15fc03e0bea"
+    },
+    {
+     "position": 4,
+     "receipt": "4344ccc3f2593df5e6f09118882a404303e026280863a619bd94b37f9403b2bd",
+     "tier": 2024,
+     "token": "9ff697688c5ed36024937a895031f104896ca0c67d59eaf9428e503a2519c833"
+    },
+    {
+     "position": 5,
+     "receipt": "f21468317edb7b751152f7c3ed24c68ed2c62f1fed4177d287067700f9a979c3",
+     "tier": 2024,
+     "token": "df80a403d4375075e7af5b95619cc1be2da9cc1cb26197e145b068b9b9b90d97"
+    },
+    {
+     "position": 6,
+     "receipt": "8b3aa91930892276582b5c27b6e86778a3042e82dd1e2dc89217b2f05a1f14a0",
+     "tier": 2025,
+     "token": "953d81159a3541c2db8123413071228ed80010e8644a4f65d2c29f6e59e1e75d"
+    },
+    {
+     "position": 7,
+     "receipt": "3258408d3cf87e611b28bf4b9b0f37a148e6a59c42287ad11b656afb088679ce",
+     "tier": 2025,
+     "token": "a645b7da64571dd6ae5a654b39f9067302676958c5e7ab8b6bea6e329b82ae86"
+    }
+   ]
+  },
+  {
+   "key": "5e3d7f7a7404273d8ae9c92db45273dde03757c64cfb354ab71b07d51e69e43c",
+   "periodId": "d2194b20fcdf95b632de898a",
+   "secret": "bdc010fce78469dcc42c12b10b615cb5f70695adfbd8685d88533697a37e0072",
+   "commitment": "ab9be35f97abdae0687b2a9845601d8c1dd1bd286b5fd3aa36fb54f5985e16c3",
+   "priority": "none",
+   "randomness": "",
+   "wishes": [
+    {
+     "cohort": 2025,
+     "nonce": "2d2560ae7a5dce5f8e3673909c974a60",
+     "courses": [
+      {
+       "courseId": "6b38585a3c1789818fe82750",
+       "sectionIds": []
+      },
+      {
+       "courseId": "6c770f71885c2e685e3d936c",
+       "sectionIds": [
+        "488871820713117ec9a32527"
+       ]
+      },
+      {
+       "courseId": "ea7a8b6036ad419d65df7d05",
+       "sectionIds": [
+        "04656de088b41479313c1fe0",
+        "730b17ac0dd84c28c618b230"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"6b38585a3c1789818fe82750\",\"sectionIds\":[]},{\"courseId\":\"6c770f71885c2e685e3d936c\",\"sectionIds\":[\"488871820713117ec9a32527\"]},{\"courseId\":\"ea7a8b6036ad419d65df7d05\",\"sectionIds\":[\"04656de088b41479313c1fe0\",\"730b17ac0dd84c28c618b230\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "3b9f2b0c8879d45057a804c52e92d8e9dc2de79174ca5bd8b1fb94fb9e7d842c"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "adda777f3d670ccf611d53688691dd6b",
+     "courses": [
+      {
+       "courseId": "0aeb70260cf76bc2d0a429f4",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 8,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"0aeb70260cf76bc2d0a429f4\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":8,\"minimizeGaps\":true}}",
+     "receipt": "34f0c878cd9b5ac0aac6bfa3b045357d71bd6d376eb83f858d21c9b592bb0eff"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "5446a8a45e1d3d31a5602e3b5f2e4068",
+     "courses": [
+      {
+       "courseId": "baf4020656f60cbbddc5545b",
+       "sectionIds": []
+      },
+      {
+       "courseId": "f8832c59ec0bffb7646ee597",
+       "sectionIds": [
+        "9e7e854f904749e818d484de"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 2,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"baf4020656f60cbbddc5545b\",\"sectionIds\":[]},{\"courseId\":\"f8832c59ec0bffb7646ee597\",\"sectionIds\":[\"9e7e854f904749e818d484de\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":2,\"minimizeGaps\":false}}",
+     "receipt": "d4bb40b61dde710c7159726d835f737f428b1d474827e93411c4cb1416443609"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "2d02eee0a6a708f455361b13c25d385d",
+     "courses": [
+      {
+       "courseId": "52ca78f38fd4027e4b7b4063",
+       "sectionIds": []
+      },
+      {
+       "courseId": "4cb9fa16f925cd1e10ff1f48",
+       "sectionIds": [
+        "b37792c749e45edc6bcf46fc"
+       ]
+      },
+      {
+       "courseId": "ee4529220cb6ef0976a8d406",
+       "sectionIds": [
+        "75aea67fa0847dfcb4b57cde",
+        "e952dd150adc4f2d9e6750c7"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": 3,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"52ca78f38fd4027e4b7b4063\",\"sectionIds\":[]},{\"courseId\":\"4cb9fa16f925cd1e10ff1f48\",\"sectionIds\":[\"b37792c749e45edc6bcf46fc\"]},{\"courseId\":\"ee4529220cb6ef0976a8d406\",\"sectionIds\":[\"75aea67fa0847dfcb4b57cde\",\"e952dd150adc4f2d9e6750c7\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":3,\"minimizeGaps\":true}}",
+     "receipt": "5785d96f5dc6ff527d37f75d55cbb32257d525ce30196f666c1fa2595ce1824f"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "55534f5ffedac0f683e9eb9d5b4b16a6",
+     "courses": [
+      {
+       "courseId": "a16180d2a78aeebbeb525844",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": null,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"a16180d2a78aeebbeb525844\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":null,\"minimizeGaps\":false}}",
+     "receipt": "e7b020536c5e1138a5cf5b0ba9e7b6105aa5a7f82b762334e5e73bd7008ef33d"
+    },
+    {
+     "cohort": 2024,
+     "nonce": "86ce3b89998b783b8b1251518438d70c",
+     "courses": [
+      {
+       "courseId": "aca07ee318cdeaeef176f35a",
+       "sectionIds": []
+      },
+      {
+       "courseId": "d55e1bbe2698130950554b27",
+       "sectionIds": [
+        "f206afafad198fdd630fa229"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 5,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"aca07ee318cdeaeef176f35a\",\"sectionIds\":[]},{\"courseId\":\"d55e1bbe2698130950554b27\",\"sectionIds\":[\"f206afafad198fdd630fa229\"]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":5,\"minimizeGaps\":true}}",
+     "receipt": "df3670c1ffa18c59f36b8c998209c4b361cb4f07e6289391145914fae64ac1e9"
+    },
+    {
+     "cohort": 2025,
+     "nonce": "72d2b4e81224b248816767076f965296",
+     "courses": [
+      {
+       "courseId": "6621e471ffc2849aa8930369",
+       "sectionIds": []
+      },
+      {
+       "courseId": "6595104297838567f5e62ab6",
+       "sectionIds": [
+        "229ff8ad9de6dd8d5e902eb2"
+       ]
+      },
+      {
+       "courseId": "e0441c7fe0e04ee9f4cfc008",
+       "sectionIds": [
+        "4a5595114fc84990f738a188",
+        "706a1cd497bf8494484d5dba"
+       ]
+      }
+     ],
+     "prefs": {
+      "avoidEarly": false,
+      "avoidEvening": true,
+      "compactDays": false,
+      "freeDay": 6,
+      "minimizeGaps": false
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"6621e471ffc2849aa8930369\",\"sectionIds\":[]},{\"courseId\":\"6595104297838567f5e62ab6\",\"sectionIds\":[\"229ff8ad9de6dd8d5e902eb2\"]},{\"courseId\":\"e0441c7fe0e04ee9f4cfc008\",\"sectionIds\":[\"4a5595114fc84990f738a188\",\"706a1cd497bf8494484d5dba\"]}],\"prefs\":{\"avoidEarly\":false,\"avoidEvening\":true,\"compactDays\":false,\"freeDay\":6,\"minimizeGaps\":false}}",
+     "receipt": "95be21538bf864d311d7e1a0915687082e57e6de80bac6dc8b38e30a8e472b76"
+    },
+    {
+     "cohort": 2023,
+     "nonce": "e617b5cd9b990dc0d9dfa2843c66948d",
+     "courses": [
+      {
+       "courseId": "8830bb8059162c8bda396321",
+       "sectionIds": []
+      }
+     ],
+     "prefs": {
+      "avoidEarly": true,
+      "avoidEvening": false,
+      "compactDays": false,
+      "freeDay": 7,
+      "minimizeGaps": true
+     },
+     "wishCanonical": "{\"courses\":[{\"courseId\":\"8830bb8059162c8bda396321\",\"sectionIds\":[]}],\"prefs\":{\"avoidEarly\":true,\"avoidEvening\":false,\"compactDays\":false,\"freeDay\":7,\"minimizeGaps\":true}}",
+     "receipt": "e575a7c668ae4d38a4d18ccfdaa2624c1e07da24ff8855cbe7fb8ef2fb580ea3"
+    }
+   ],
+   "receipts": [
+    "34f0c878cd9b5ac0aac6bfa3b045357d71bd6d376eb83f858d21c9b592bb0eff",
+    "3b9f2b0c8879d45057a804c52e92d8e9dc2de79174ca5bd8b1fb94fb9e7d842c",
+    "5785d96f5dc6ff527d37f75d55cbb32257d525ce30196f666c1fa2595ce1824f",
+    "95be21538bf864d311d7e1a0915687082e57e6de80bac6dc8b38e30a8e472b76",
+    "d4bb40b61dde710c7159726d835f737f428b1d474827e93411c4cb1416443609",
+    "df3670c1ffa18c59f36b8c998209c4b361cb4f07e6289391145914fae64ac1e9",
+    "e575a7c668ae4d38a4d18ccfdaa2624c1e07da24ff8855cbe7fb8ef2fb580ea3",
+    "e7b020536c5e1138a5cf5b0ba9e7b6105aa5a7f82b762334e5e73bd7008ef33d"
+   ],
+   "beacon": "60a8211d0eb650f7f1ab6ac3dcb47547dddede8cd27b52b031b4609759637a57",
+   "seed": "c0894f76eb883751c43c5b2fe96033183041dd86da39ae36c1e56750eb4271c9",
+   "order": [
+    {
+     "position": 1,
+     "receipt": "3b9f2b0c8879d45057a804c52e92d8e9dc2de79174ca5bd8b1fb94fb9e7d842c",
+     "tier": 0,
+     "token": "0a6f3ea063a869c7666cc8ad9375924ae3a7ea1ffde840e91f33e74e085dc435"
+    },
+    {
+     "position": 2,
+     "receipt": "5785d96f5dc6ff527d37f75d55cbb32257d525ce30196f666c1fa2595ce1824f",
+     "tier": 0,
+     "token": "4bab454cbbe38384cfa0cb51a846f6c726b11b9ccf217068a3be856162fe3ad0"
+    },
+    {
+     "position": 3,
+     "receipt": "e7b020536c5e1138a5cf5b0ba9e7b6105aa5a7f82b762334e5e73bd7008ef33d",
+     "tier": 0,
+     "token": "4fe61d92bef2b20e923501c2e17f41b5908c15f9692fddea21d471007e3145f2"
+    },
+    {
+     "position": 4,
+     "receipt": "e575a7c668ae4d38a4d18ccfdaa2624c1e07da24ff8855cbe7fb8ef2fb580ea3",
+     "tier": 0,
+     "token": "5b0378d6cf6e6cd5135e9d82d274b8a1e49d32230d34aab47ca5885a036454e2"
+    },
+    {
+     "position": 5,
+     "receipt": "df3670c1ffa18c59f36b8c998209c4b361cb4f07e6289391145914fae64ac1e9",
+     "tier": 0,
+     "token": "703e2284d84941ae88b6ff1cb7c28790205d60e2d059291ddd9078b83667b44d"
+    },
+    {
+     "position": 6,
+     "receipt": "95be21538bf864d311d7e1a0915687082e57e6de80bac6dc8b38e30a8e472b76",
+     "tier": 0,
+     "token": "c86f9ac3ffad7da4a35721a76005beea9296c6331774ff8d3bf791748528cb56"
+    },
+    {
+     "position": 7,
+     "receipt": "34f0c878cd9b5ac0aac6bfa3b045357d71bd6d376eb83f858d21c9b592bb0eff",
+     "tier": 0,
+     "token": "f9ba06dcc0f2f771e380f282fcfb5128466ea6c141a08a290f52e64019e86faa"
+    },
+    {
+     "position": 8,
+     "receipt": "d4bb40b61dde710c7159726d835f737f428b1d474827e93411c4cb1416443609",
+     "tier": 0,
+     "token": "fec4da066cd94a65bf5925eb917ea3deca8e4ef666edafff3ffe65d7e9688222"
+    }
+   ]
+  }
+ ]
+}

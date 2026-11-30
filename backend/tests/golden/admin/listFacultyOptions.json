@@ -1,0 +1,84 @@
+{
+  "fn": "listFacultyOptions",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "id": "6af4b978edf4593a3674730b",
+      "name": "Khoa Công nghệ thông tin"
+    },
+    {
+      "id": "6af4b978edf4593a3674730d",
+      "name": "Khoa Du lịch"
+    },
+    {
+      "id": "6af4b978edf4593a3674730e",
+      "name": "Khoa Dược"
+    },
+    {
+      "id": "6af4b978edf4593a3674730f",
+      "name": "Khoa Khoa học Ứng dụng và Công nghệ"
+    },
+    {
+      "id": "6af4b978edf4593a36747310",
+      "name": "Khoa Kiến trúc - Nội thất - Mỹ thuật ứng dụng"
+    },
+    {
+      "id": "6af4b978edf4593a36747311",
+      "name": "Khoa Kỹ thuật - Công nghệ"
+    },
+    {
+      "id": "6af4b978edf4593a36747312",
+      "name": "Khoa Kỹ thuật Xây dựng"
+    },
+    {
+      "id": "6af4b978edf4593a36747313",
+      "name": "Khoa Kỹ thuật xét nghiệm y học"
+    },
+    {
+      "id": "6af4b978edf4593a36747314",
+      "name": "Khoa Luật"
+    },
+    {
+      "id": "6af4b978edf4593a36747315",
+      "name": "Khoa Ngoại ngữ"
+    },
+    {
+      "id": "6af4b978edf4593a36747316",
+      "name": "Khoa Quản trị kinh doanh"
+    },
+    {
+      "id": "6af4b978edf4593a36747317",
+      "name": "Khoa Răng Hàm Mặt"
+    },
+    {
+      "id": "6af4b978edf4593a3674731a",
+      "name": "Khoa Truyền thông sáng tạo"
+    },
+    {
+      "id": "6af4b978edf4593a36747318",
+      "name": "Khoa Tài chính - Kế toán"
+    },
+    {
+      "id": "6af4b978edf4593a36747319",
+      "name": "Khoa Tâm lý - Giáo dục"
+    },
+    {
+      "id": "6af4b978edf4593a3674731b",
+      "name": "Khoa Y"
+    },
+    {
+      "id": "6af4b978edf4593a3674731c",
+      "name": "Khoa Y học cổ truyền - Quản lý Y tế"
+    },
+    {
+      "id": "6af4b977edf4593a3674730a",
+      "name": "Khoa Âm nhạc - Điện ảnh"
+    },
+    {
+      "id": "6af4b978edf4593a3674730c",
+      "name": "Khoa Điều Dưỡng"
+    }
+  ]
+}

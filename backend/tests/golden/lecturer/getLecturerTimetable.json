@@ -1,0 +1,123 @@
+{
+  "fn": "getLecturerTimetable",
+  "actor": "lecturer",
+  "args": [],
+  "now": "2026-11-11T03:00:00.000Z",
+  "output": {
+    "semester": {
+      "code": "2026-2027-HK2",
+      "name": "Học kỳ 2 năm học 2026–2027",
+      "startDate": "2027-02-14T17:00:00.000Z",
+      "endDate": "2027-06-30T16:59:59.000Z"
+    },
+    "currentWeek": null,
+    "today": 4,
+    "items": [
+      {
+        "key": "6af4b98bedf4593a367494aa-0",
+        "courseCode": "CS3901",
+        "title": "Xử lý ngôn ngữ tự nhiên",
+        "subtitle": "CS3901-01 · A.103",
+        "dayOfWeek": 2,
+        "startPeriod": 1,
+        "endPeriod": 3,
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "tone": "enrolled"
+      },
+      {
+        "key": "6af4b98bedf4593a36749496-0",
+        "courseCode": "IT2103",
+        "title": "Lập trình Java",
+        "subtitle": "IT2103-03 · A.101",
+        "dayOfWeek": 7,
+        "startPeriod": 10,
+        "endPeriod": 12,
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "tone": "enrolled"
+      },
+      {
+        "key": "6af4b98bedf4593a367494be-0",
+        "courseCode": "SE3007",
+        "title": "Phát triển phần mềm hướng dịch vụ",
+        "subtitle": "SE3007-02 · A.101",
+        "dayOfWeek": 6,
+        "startPeriod": 4,
+        "endPeriod": 6,
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "tone": "enrolled"
+      }
+    ],
+    "sections": [
+      {
+        "code": "CS3901-01",
+        "courseCode": "CS3901",
+        "courseName": "Xử lý ngôn ngữ tự nhiên",
+        "credits": 3,
+        "extra": "Sĩ số 15/40"
+      },
+      {
+        "code": "IT2103-03",
+        "courseCode": "IT2103",
+        "courseName": "Lập trình Java",
+        "credits": 3,
+        "extra": "Sĩ số 0/40"
+      },
+      {
+        "code": "SE3007-02",
+        "courseCode": "SE3007",
+        "courseName": "Phát triển phần mềm hướng dịch vụ",
+        "credits": 3,
+        "extra": "Sĩ số 12/40"
+      }
+    ],
+    "totalCredits": 9
+  }
+}

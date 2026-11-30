@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "about": "Bộ ca DÙNG CHUNG: formatVnd (src/lib/tuition.ts, Intl vi-VN + \" đ\") ≡ format_vnd (backend/app/domain/money.py). Số nguyên VNĐ, phân cách hàng nghìn bằng dấu chấm, âm có dấu trừ ASCII.",
+  "cases": [
+    {
+      "amount": 0,
+      "text": "0 đ"
+    },
+    {
+      "amount": 5,
+      "text": "5 đ"
+    },
+    {
+      "amount": 999,
+      "text": "999 đ"
+    },
+    {
+      "amount": 1000,
+      "text": "1.000 đ"
+    },
+    {
+      "amount": 5000,
+      "text": "5.000 đ"
+    },
+    {
+      "amount": 12345,
+      "text": "12.345 đ"
+    },
+    {
+      "amount": 500000,
+      "text": "500.000 đ"
+    },
+    {
+      "amount": 1000000,
+      "text": "1.000.000 đ"
+    },
+    {
+      "amount": 1250000,
+      "text": "1.250.000 đ"
+    },
+    {
+      "amount": 20000000,
+      "text": "20.000.000 đ"
+    },
+    {
+      "amount": 600000000,
+      "text": "600.000.000 đ"
+    },
+    {
+      "amount": 999999999,
+      "text": "999.999.999 đ"
+    },
+    {
+      "amount": 1000000000,
+      "text": "1.000.000.000 đ"
+    },
+    {
+      "amount": -500000,
+      "text": "-500.000 đ"
+    },
+    {
+      "amount": -3000000,
+      "text": "-3.000.000 đ"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fn": "getStudentTimetable",
+  "actor": "student",
+  "args": [],
+  "now": "2026-11-11T03:00:00.000Z",
+  "output": {
+    "semester": {
+      "code": "2026-2027-HK2",
+      "name": "Học kỳ 2 năm học 2026–2027",
+      "startDate": "2027-02-14T17:00:00.000Z",
+      "endDate": "2027-06-30T16:59:59.000Z"
+    },
+    "currentWeek": null,
+    "today": 4,
+    "items": [],
+    "sections": [],
+    "totalCredits": 0
+  }
+}

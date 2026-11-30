@@ -1,0 +1,411 @@
+{
+  "crawledAt": "2026-11-09T08:03:19.456Z",
+  "sourceName": "Phòng Quản lý Đào tạo – Trường ĐH Nguyễn Tất Thành",
+  "sourceUrl": "https://phongdaotao.ntt.edu.vn",
+  "menu": [
+    {
+      "label": "Trang chủ",
+      "url": "https://phongdaotao.ntt.edu.vn/",
+      "children": []
+    },
+    {
+      "label": "Giới thiệu",
+      "url": null,
+      "children": [
+        {
+          "label": "Phòng Quản lý Đào tạo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/chuc-nang-nhiem-vu-27.html",
+          "children": []
+        },
+        {
+          "label": "Website cũ",
+          "url": "https://old-pdt2.ntt.edu.vn/",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Thông báo",
+      "url": null,
+      "children": [
+        {
+          "label": "Đào tạo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/dao-tao.html",
+          "children": []
+        },
+        {
+          "label": "Lịch học, lịch thi",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/thoi-khoa-bieu-dang-ky-hoc-phan-dong-hoc-phi.html",
+          "children": []
+        },
+        {
+          "label": "Tân sinh viên",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/tan-sinh-vien.html",
+          "children": []
+        },
+        {
+          "label": "Học phí",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/hoc-phi.html",
+          "children": []
+        },
+        {
+          "label": "Học vụ",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/hoc-vu.html",
+          "children": []
+        },
+        {
+          "label": "Tốt nghiệp",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/tot-nghiep.html",
+          "children": []
+        },
+        {
+          "label": "Công tác sinh viên",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/cong-tac-sinh-vien.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Chương trình giáo dục",
+      "url": null,
+      "children": [
+        {
+          "label": "Tiến độ đào tạo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/tien-do-dao-tao.html",
+          "children": []
+        },
+        {
+          "label": "Danh mục ngành đào tạo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/danh-muc-nganh-dao-tao.html",
+          "children": []
+        },
+        {
+          "label": "Chuẩn đầu ra",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/chuan-dau-ra.html",
+          "children": []
+        },
+        {
+          "label": "Chương trình đào tạo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/chuong-trinh-dao-tao.html",
+          "children": []
+        },
+        {
+          "label": "Liên kết quốc tế",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/lien-ket-quoc-te.html",
+          "children": []
+        },
+        {
+          "label": "Đề án mở ngành đào tạo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/de-an-mo-nganh-dao-tao.html",
+          "children": []
+        },
+        {
+          "label": "Đề án đào tạo từ xa",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/de-an-mo-nganh-dao-tao-tu-xa-trinh-do-dai-hoc-nam-2026.html",
+          "children": []
+        },
+        {
+          "label": "Giáo trình tài liệu tham khảo",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/bo-bieu-mau-don-hoc-vu.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Văn bản, quy định",
+      "url": null,
+      "children": [
+        {
+          "label": "NTTU",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/nttu.html",
+          "children": []
+        },
+        {
+          "label": "Bộ GDĐT",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/bo-gddt.html",
+          "children": []
+        },
+        {
+          "label": "Chính phủ",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/chinh-phu.html",
+          "children": []
+        },
+        {
+          "label": "Luật",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/luat.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Sinh viên",
+      "url": null,
+      "children": [
+        {
+          "label": "Tra cứu thông tin",
+          "url": "https://phongdaotao.ntt.edu.vn/tra-cuu-thong-tin.html",
+          "children": []
+        },
+        {
+          "label": "Học, thi trực tuyến",
+          "url": "https://lms.ntt.edu.vn/?MenuID=472",
+          "children": []
+        },
+        {
+          "label": "Cẩm nang",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/cam-nang.html",
+          "children": []
+        },
+        {
+          "label": "Thư viện",
+          "url": "http://elib.ntt.edu.vn/",
+          "children": []
+        },
+        {
+          "label": "Bộ biểu mẫu đơn học vụ",
+          "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/bo-bieu-mau-don-hoc-vu.html",
+          "children": []
+        },
+        {
+          "label": "Thực tập, việc làm",
+          "url": "https://vieclam.ntt.edu.vn/",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Khoa/ Viện",
+      "url": null,
+      "children": [
+        {
+          "label": "Khoa",
+          "url": null,
+          "children": [
+            {
+              "label": "Khoa Âm nhạc - Điện ảnh",
+              "url": "https://an.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Công nghệ thông tin",
+              "url": "https://cntt.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Điều Dưỡng",
+              "url": "https://kd.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Du lịch",
+              "url": "https://dlvnh.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Dược",
+              "url": "https://kd.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Khoa học Ứng dụng và Công nghệ",
+              "url": "https://fast.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Kiến trúc - Nội thất - Mỹ thuật ứng dụng",
+              "url": "https://kientrucdesign.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Kỹ thuật - Công nghệ",
+              "url": "https://fet.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Kỹ thuật Xây dựng",
+              "url": "https://ce.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Kỹ thuật xét nghiệm y học",
+              "url": "https://ktxnyh.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Luật",
+              "url": "https://kl.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Ngoại ngữ",
+              "url": "https://nn.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Quản trị kinh doanh",
+              "url": "https://fba.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Răng Hàm Mặt",
+              "url": "https://khoaranghammat.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Tài chính - Kế toán",
+              "url": "https://ffa.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Tâm lý - Giáo dục",
+              "url": "https://khgd.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Truyền thông sáng tạo",
+              "url": "https://ttst.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Y",
+              "url": "https://ky.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Khoa Y học cổ truyền - Quản lý Y tế",
+              "url": "https://qlyt.ntt.edu.vn/",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Viện",
+          "url": null,
+          "children": [
+            {
+              "label": "Viện E-learning",
+              "url": "https://nei.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Viện Đào tạo Quốc tế NTT",
+              "url": "https://niie.edu.vn/",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Trung tâm",
+          "url": null,
+          "children": [
+            {
+              "label": "Trung tâm Ngoại ngữ",
+              "url": "https://ttnn.ntt.edu.vn/",
+              "children": []
+            },
+            {
+              "label": "Trung tâm Tin học",
+              "url": "https://www.facebook.com/nttc.vn/",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hướng dẫn đơn học vụ",
+      "url": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/bieu-mau.html",
+      "children": []
+    },
+    {
+      "label": "Tra cứu văn bằng",
+      "url": "https://vbcc.ntt.edu.vn/tra-cuu",
+      "children": []
+    }
+  ],
+  "contact": {
+    "unit": [
+      "Phòng Quản lý Đào Tạo",
+      "Trường Đại học Nguyễn Tất Thành"
+    ],
+    "hotline": "1900 2039",
+    "hotlineNotes": [
+      "Phím 2 — CS chính",
+      "Phím 423 — CS An Phú Đông"
+    ],
+    "email": "phongdaotao@ntt.edu.vn",
+    "facebook": "https://www.facebook.com/pqldt.nttu"
+  },
+  "campuses": [
+    {
+      "name": "Cơ sở chính",
+      "address": "300A Nguyễn Tất Thành, P. Xóm Chiếu, TP. HCM"
+    },
+    {
+      "name": "Cơ sở An Phú Đông",
+      "address": "331A Đỗ Mười, P. An Phú Đông, TP. HCM"
+    }
+  ],
+  "newsCategories": [
+    {
+      "slug": "dao-tao",
+      "name": "Đào tạo",
+      "sourceSlug": "dao-tao",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/dao-tao.html",
+      "sourceTotal": 1325
+    },
+    {
+      "slug": "lich-hoc-lich-thi",
+      "name": "Lịch học, lịch thi",
+      "sourceSlug": "thoi-khoa-bieu-dang-ky-hoc-phan-dong-hoc-phi",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/thoi-khoa-bieu-dang-ky-hoc-phan-dong-hoc-phi.html",
+      "sourceTotal": 11
+    },
+    {
+      "slug": "tan-sinh-vien",
+      "name": "Tân sinh viên",
+      "sourceSlug": "tan-sinh-vien",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/tan-sinh-vien.html",
+      "sourceTotal": 10
+    },
+    {
+      "slug": "hoc-phi",
+      "name": "Học phí",
+      "sourceSlug": "hoc-phi",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/hoc-phi.html",
+      "sourceTotal": 11
+    },
+    {
+      "slug": "hoc-vu",
+      "name": "Học vụ",
+      "sourceSlug": "hoc-vu",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/hoc-vu.html",
+      "sourceTotal": 33
+    },
+    {
+      "slug": "tot-nghiep",
+      "name": "Tốt nghiệp",
+      "sourceSlug": "tot-nghiep",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/tot-nghiep.html",
+      "sourceTotal": 119
+    },
+    {
+      "slug": "cong-tac-sinh-vien",
+      "name": "Công tác sinh viên",
+      "sourceSlug": "cong-tac-sinh-vien",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/cong-tac-sinh-vien.html",
+      "sourceTotal": 64
+    },
+    {
+      "slug": "tuyen-sinh",
+      "name": "Tuyển sinh",
+      "sourceSlug": "tuyen-sinh",
+      "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/dm-tin-tuc/tuyen-sinh.html",
+      "sourceTotal": 7
+    }
+  ],
+  "observations": {
+    "loginHasCaptcha": true,
+    "rootRedirectsTo": "https://phongdaotao.ntt.edu.vn/sinh-vien-dang-nhap.html"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "fn": "listRegistrationPeriods",
+  "actor": "admin",
+  "args": [
+    {
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": "2026-11-11T03:00:00.000Z",
+  "output": {
+    "items": [
+      {
+        "id": "6af4b98dedf4593a367498c9",
+        "semesterId": "6af4b978edf4593a3674740d",
+        "semesterCode": "2026-2027-HK2",
+        "name": "Đợt 1 — đăng ký học phần HK2 2026–2027",
+        "openAt": "2026-11-10T18:53:01.609Z",
+        "closeAt": "2026-12-31T16:59:00.000Z",
+        "cancelDeadline": "2026-12-24T16:59:00.000Z",
+        "targetCohorts": [],
+        "targetMajorIds": [],
+        "targetMajorNames": [],
+        "status": "open"
+      }
+    ],
+    "total": 1,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "fn": "listSemesters",
+  "actor": "admin",
+  "args": [
+    {
+      "q": "2026",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b978edf4593a3674740d",
+        "code": "2026-2027-HK2",
+        "name": "Học kỳ 2 năm học 2026–2027",
+        "academicYear": "2026-2027",
+        "term": 2,
+        "startDate": "2027-02-14T17:00:00.000Z",
+        "endDate": "2027-06-30T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": true,
+        "classCount": 66,
+        "periodCount": 1,
+        "tuitionPerCredit": 1000000,
+        "tuitionDueAt": "2027-03-15T16:59:59.000Z"
+      },
+      {
+        "id": "6af4b978edf4593a3674740c",
+        "code": "2026-2027-HK1",
+        "name": "Học kỳ 1 năm học 2026–2027",
+        "academicYear": "2026-2027",
+        "term": 1,
+        "startDate": "2026-08-31T17:00:00.000Z",
+        "endDate": "2027-01-20T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674740b",
+        "code": "2025-2026-HK2",
+        "name": "Học kỳ 2 năm học 2025–2026",
+        "academicYear": "2025-2026",
+        "term": 2,
+        "startDate": "2026-02-14T17:00:00.000Z",
+        "endDate": "2026-06-30T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      },
+      {
+        "id": "6af4b978edf4593a3674740a",
+        "code": "2025-2026-HK1",
+        "name": "Học kỳ 1 năm học 2025–2026",
+        "academicYear": "2025-2026",
+        "term": 1,
+        "startDate": "2025-08-31T17:00:00.000Z",
+        "endDate": "2026-01-20T16:59:59.000Z",
+        "minCredits": 10,
+        "maxCredits": 25,
+        "isCurrent": false,
+        "classCount": 0,
+        "periodCount": 0
+      }
+    ],
+    "total": 4,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

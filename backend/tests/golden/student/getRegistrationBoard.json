@@ -1,0 +1,2903 @@
+{
+  "fn": "getRegistrationBoard",
+  "actor": "student",
+  "args": [],
+  "now": "2026-11-11T03:00:00.000Z",
+  "output": {
+    "semester": {
+      "id": "6af47f1d74181e818b80e997",
+      "code": "2026-2027-HK2",
+      "name": "Học kỳ 2 năm học 2026–2027",
+      "minCredits": 10,
+      "maxCredits": 25,
+      "tuitionPerCredit": 1000000,
+      "tuitionDueAt": "2027-03-15T16:59:59.000Z"
+    },
+    "student": {
+      "name": "Đinh Hoài Diệp",
+      "studentCode": "2451010001",
+      "cohort": 2024,
+      "semesterIndex": 6
+    },
+    "period": {
+      "kind": "open",
+      "period": {
+        "id": "6af47f3b74181e818b810e53",
+        "name": "Đợt 1 — đăng ký học phần HK2 2026–2027",
+        "openAt": "2026-11-10T14:44:11.992Z",
+        "closeAt": "2026-12-31T16:59:00.000Z",
+        "cancelDeadline": "2026-12-24T16:59:00.000Z"
+      },
+      "canCancel": true
+    },
+    "courses": [
+      {
+        "id": "6af47f1d74181e818b80e936",
+        "code": "IT3201",
+        "name": "An toàn thông tin",
+        "credits": 3,
+        "inPlan": true,
+        "type": "bat-buoc",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e924",
+            "code": "IT2202",
+            "name": "Mạng máy tính",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a24",
+            "code": "IT3201-01",
+            "courseId": "6af47f1d74181e818b80e936",
+            "lecturerName": "TS. Huỳnh Minh Anh",
+            "capacity": 40,
+            "enrolledCount": 30,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a25",
+            "code": "IT3201-02",
+            "courseId": "6af47f1d74181e818b80e936",
+            "lecturerName": "ThS. Phạm Thu Lan",
+            "capacity": 40,
+            "enrolledCount": 20,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a26",
+            "code": "IT3201-03",
+            "courseId": "6af47f1d74181e818b80e936",
+            "lecturerName": "ThS. Phạm Thanh Châu",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e937",
+        "code": "IT3301",
+        "name": "Điện toán đám mây",
+        "credits": 3,
+        "inPlan": true,
+        "type": "tu-chon",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e924",
+            "code": "IT2202",
+            "name": "Mạng máy tính",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a27",
+            "code": "IT3301-01",
+            "courseId": "6af47f1d74181e818b80e937",
+            "lecturerName": "PGS.TS. Đặng Bảo Anh",
+            "capacity": 40,
+            "enrolledCount": 30,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a28",
+            "code": "IT3301-02",
+            "courseId": "6af47f1d74181e818b80e937",
+            "lecturerName": "TS. Đặng Hoàng Thịnh",
+            "capacity": 40,
+            "enrolledCount": 20,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a29",
+            "code": "IT3301-03",
+            "courseId": "6af47f1d74181e818b80e937",
+            "lecturerName": "ThS. Ngô Anh Hải",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e932",
+        "code": "SE3005",
+        "name": "Kiểm thử phần mềm",
+        "credits": 3,
+        "inPlan": true,
+        "type": "bat-buoc",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e92d",
+            "code": "SE3001",
+            "name": "Phân tích và đặc tả yêu cầu phần mềm",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a43",
+            "code": "SE3005-01",
+            "courseId": "6af47f1d74181e818b80e932",
+            "lecturerName": "TS. Lê Minh My",
+            "capacity": 17,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.105"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a44",
+            "code": "SE3005-02",
+            "courseId": "6af47f1d74181e818b80e932",
+            "lecturerName": "ThS. Nguyễn Khánh Châu",
+            "capacity": 40,
+            "enrolledCount": 12,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e933",
+        "code": "SE3006",
+        "name": "Quản lý dự án phần mềm",
+        "credits": 3,
+        "inPlan": true,
+        "type": "bat-buoc",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e92a",
+            "code": "SE2001",
+            "name": "Nhập môn công nghệ phần mềm",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a45",
+            "code": "SE3006-01",
+            "courseId": "6af47f1d74181e818b80e933",
+            "lecturerName": "ThS. Trương Thị Hương",
+            "capacity": 15,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a46",
+            "code": "SE3006-02",
+            "courseId": "6af47f1d74181e818b80e933",
+            "lecturerName": "PGS.TS. Lâm Thu Vy",
+            "capacity": 40,
+            "enrolledCount": 12,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e934",
+        "code": "SE3007",
+        "name": "Phát triển phần mềm hướng dịch vụ",
+        "credits": 3,
+        "inPlan": true,
+        "type": "bat-buoc",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e92f",
+            "code": "SE3003",
+            "name": "Phát triển ứng dụng Web nâng cao",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a47",
+            "code": "SE3007-01",
+            "courseId": "6af47f1d74181e818b80e934",
+            "lecturerName": "TS. Lý Thu Hằng",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a48",
+            "code": "SE3007-02",
+            "courseId": "6af47f1d74181e818b80e934",
+            "lecturerName": "TS. Đặng Thanh Hương",
+            "capacity": 40,
+            "enrolledCount": 12,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e935",
+        "code": "SE3008",
+        "name": "Đồ án chuyên ngành 1",
+        "credits": 2,
+        "inPlan": true,
+        "type": "bat-buoc",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e92e",
+            "code": "SE3002",
+            "name": "Kiến trúc và thiết kế phần mềm",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a49",
+            "code": "SE3008-01",
+            "courseId": "6af47f1d74181e818b80e935",
+            "lecturerName": "TS. Lê Thanh Hoa",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a4a",
+            "code": "SE3008-02",
+            "courseId": "6af47f1d74181e818b80e935",
+            "lecturerName": "ThS. Bùi Ngọc Hân",
+            "capacity": 40,
+            "enrolledCount": 12,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e938",
+        "code": "SE3902",
+        "name": "Phát triển trò chơi",
+        "credits": 3,
+        "inPlan": true,
+        "type": "tu-chon",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e922",
+            "code": "IT2101",
+            "name": "Cấu trúc dữ liệu và giải thuật",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a4b",
+            "code": "SE3902-01",
+            "courseId": "6af47f1d74181e818b80e938",
+            "lecturerName": "ThS. Võ Bảo Tâm",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a4c",
+            "code": "SE3902-02",
+            "courseId": "6af47f1d74181e818b80e938",
+            "lecturerName": "TS. Huỳnh Minh Anh",
+            "capacity": 40,
+            "enrolledCount": 12,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e940",
+        "code": "CS2001",
+        "name": "Lý thuyết đồ thị",
+        "credits": 3,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e91c",
+            "code": "MA1003",
+            "name": "Toán rời rạc",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a30",
+            "code": "CS2001-01",
+            "courseId": "6af47f1d74181e818b80e940",
+            "lecturerName": "ThS. Nguyễn Khánh Châu",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a31",
+            "code": "CS2001-02",
+            "courseId": "6af47f1d74181e818b80e940",
+            "lecturerName": "ThS. Trương Thị Hương",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e946",
+        "code": "CS3002",
+        "name": "Xử lý ảnh số",
+        "credits": 3,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e922",
+            "code": "IT2101",
+            "name": "Cấu trúc dữ liệu và giải thuật",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a32",
+            "code": "CS3002-01",
+            "courseId": "6af47f1d74181e818b80e946",
+            "lecturerName": "PGS.TS. Lâm Thu Vy",
+            "capacity": 40,
+            "enrolledCount": 16,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a33",
+            "code": "CS3002-02",
+            "courseId": "6af47f1d74181e818b80e946",
+            "lecturerName": "TS. Lý Thu Hằng",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e948",
+        "code": "CS3901",
+        "name": "Xử lý ngôn ngữ tự nhiên",
+        "credits": 3,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e944",
+            "code": "CS3001",
+            "name": "Học máy",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a34",
+            "code": "CS3901-01",
+            "courseId": "6af47f1d74181e818b80e948",
+            "lecturerName": "TS. Đặng Thanh Hương",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a35",
+            "code": "CS3901-02",
+            "courseId": "6af47f1d74181e818b80e948",
+            "lecturerName": "TS. Lê Thanh Hoa",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e91a",
+        "code": "GE1002",
+        "name": "Kinh tế chính trị Mác - Lênin",
+        "credits": 2,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 10,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e914",
+            "code": "GE1001",
+            "name": "Triết học Mác - Lênin",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a0c",
+            "code": "GE1002-01",
+            "courseId": "6af47f1d74181e818b80e91a",
+            "lecturerName": "TS. Lê Thanh Hoa",
+            "capacity": 40,
+            "enrolledCount": 23,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a0d",
+            "code": "GE1002-02",
+            "courseId": "6af47f1d74181e818b80e91a",
+            "lecturerName": "TS. Lê Thanh Hoa",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a0e",
+            "code": "GE1002-03",
+            "courseId": "6af47f1d74181e818b80e91a",
+            "lecturerName": "ThS. Bùi Ngọc Hân",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e926",
+        "code": "GE1004",
+        "name": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 9.9,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e920",
+            "code": "GE1003",
+            "name": "Chủ nghĩa xã hội khoa học",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a0f",
+            "code": "GE1004-01",
+            "courseId": "6af47f1d74181e818b80e926",
+            "lecturerName": "ThS. Võ Bảo Tâm",
+            "capacity": 40,
+            "enrolledCount": 18,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a10",
+            "code": "GE1004-02",
+            "courseId": "6af47f1d74181e818b80e926",
+            "lecturerName": "TS. Huỳnh Minh Anh",
+            "capacity": 40,
+            "enrolledCount": 30,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a11",
+            "code": "GE1004-03",
+            "courseId": "6af47f1d74181e818b80e926",
+            "lecturerName": "ThS. Phạm Thu Lan",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e91b",
+        "code": "GE1102",
+        "name": "Tiếng Anh 2",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 8.2,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e915",
+            "code": "GE1101",
+            "name": "Tiếng Anh 1",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a12",
+            "code": "GE1102-01",
+            "courseId": "6af47f1d74181e818b80e91b",
+            "lecturerName": "ThS. Phạm Thanh Châu",
+            "capacity": 40,
+            "enrolledCount": 23,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a13",
+            "code": "GE1102-02",
+            "courseId": "6af47f1d74181e818b80e91b",
+            "lecturerName": "PGS.TS. Đặng Bảo Anh",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a14",
+            "code": "GE1102-03",
+            "courseId": "6af47f1d74181e818b80e91b",
+            "lecturerName": "TS. Đặng Hoàng Thịnh",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e941",
+        "code": "IS2001",
+        "name": "Phân tích và thiết kế hệ thống thông tin",
+        "credits": 3,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e923",
+            "code": "IT2201",
+            "name": "Cơ sở dữ liệu",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a36",
+            "code": "IS2001-01",
+            "courseId": "6af47f1d74181e818b80e941",
+            "lecturerName": "ThS. Bùi Ngọc Hân",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a37",
+            "code": "IS2001-02",
+            "courseId": "6af47f1d74181e818b80e941",
+            "lecturerName": "TS. Huỳnh Minh Anh",
+            "capacity": 40,
+            "enrolledCount": 14,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e945",
+        "code": "IS3002",
+        "name": "Hệ thống thông tin quản lý",
+        "credits": 3,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e941",
+            "code": "IS2001",
+            "name": "Phân tích và thiết kế hệ thống thông tin",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a38",
+            "code": "IS3002-01",
+            "courseId": "6af47f1d74181e818b80e945",
+            "lecturerName": "TS. Huỳnh Minh Anh",
+            "capacity": 40,
+            "enrolledCount": 16,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a39",
+            "code": "IS3002-02",
+            "courseId": "6af47f1d74181e818b80e945",
+            "lecturerName": "ThS. Phạm Thu Lan",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e91e",
+        "code": "IT1102",
+        "name": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 7.4,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e919",
+            "code": "IT1101",
+            "name": "Kỹ thuật lập trình cơ bản",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a15",
+            "code": "IT1102-01",
+            "courseId": "6af47f1d74181e818b80e91e",
+            "lecturerName": "ThS. Ngô Anh Hải",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a16",
+            "code": "IT1102-02",
+            "courseId": "6af47f1d74181e818b80e91e",
+            "lecturerName": "ThS. Phạm Thành Kiên",
+            "capacity": 40,
+            "enrolledCount": 23,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a17",
+            "code": "IT1102-03",
+            "courseId": "6af47f1d74181e818b80e91e",
+            "lecturerName": "ThS. Dương Bảo Trâm",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e91f",
+        "code": "IT1201",
+        "name": "Kiến trúc máy tính",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 7.3,
+        "prerequisites": [],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a18",
+            "code": "IT1201-01",
+            "courseId": "6af47f1d74181e818b80e91f",
+            "lecturerName": "ThS. Lê Quốc Trung",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a19",
+            "code": "IT1201-02",
+            "courseId": "6af47f1d74181e818b80e91f",
+            "lecturerName": "ThS. Lâm Phương Nhi",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a1a",
+            "code": "IT1201-03",
+            "courseId": "6af47f1d74181e818b80e91f",
+            "lecturerName": "ThS. Lý Văn Lộc",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e927",
+        "code": "IT2102",
+        "name": "Lập trình Web",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 8.9,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e91e",
+            "code": "IT1102",
+            "name": "Lập trình hướng đối tượng",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a1b",
+            "code": "IT2102-01",
+            "courseId": "6af47f1d74181e818b80e927",
+            "lecturerName": "TS. Lê Minh My",
+            "capacity": 40,
+            "enrolledCount": 17,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a1c",
+            "code": "IT2102-02",
+            "courseId": "6af47f1d74181e818b80e927",
+            "lecturerName": "ThS. Nguyễn Khánh Châu",
+            "capacity": 40,
+            "enrolledCount": 30,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a1d",
+            "code": "IT2102-03",
+            "courseId": "6af47f1d74181e818b80e927",
+            "lecturerName": "ThS. Trương Thị Hương",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e928",
+        "code": "IT2103",
+        "name": "Lập trình Java",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 9.5,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e91e",
+            "code": "IT1102",
+            "name": "Lập trình hướng đối tượng",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a1e",
+            "code": "IT2103-01",
+            "courseId": "6af47f1d74181e818b80e928",
+            "lecturerName": "PGS.TS. Lâm Thu Vy",
+            "capacity": 40,
+            "enrolledCount": 17,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a1f",
+            "code": "IT2103-02",
+            "courseId": "6af47f1d74181e818b80e928",
+            "lecturerName": "TS. Lý Thu Hằng",
+            "capacity": 40,
+            "enrolledCount": 30,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 6,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a20",
+            "code": "IT2103-03",
+            "courseId": "6af47f1d74181e818b80e928",
+            "lecturerName": "TS. Đặng Thanh Hương",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e929",
+        "code": "IT2204",
+        "name": "Hệ quản trị cơ sở dữ liệu",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 8.9,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e923",
+            "code": "IT2201",
+            "name": "Cơ sở dữ liệu",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a21",
+            "code": "IT2204-01",
+            "courseId": "6af47f1d74181e818b80e929",
+            "lecturerName": "TS. Lê Thanh Hoa",
+            "capacity": 40,
+            "enrolledCount": 18,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a22",
+            "code": "IT2204-02",
+            "courseId": "6af47f1d74181e818b80e929",
+            "lecturerName": "ThS. Bùi Ngọc Hân",
+            "capacity": 40,
+            "enrolledCount": 29,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a23",
+            "code": "IT2204-03",
+            "courseId": "6af47f1d74181e818b80e929",
+            "lecturerName": "ThS. Võ Bảo Tâm",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e947",
+        "code": "IT3008",
+        "name": "Đồ án cơ sở ngành",
+        "credits": 2,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e923",
+            "code": "IT2201",
+            "name": "Cơ sở dữ liệu",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a3a",
+            "code": "IT3008-01",
+            "courseId": "6af47f1d74181e818b80e947",
+            "lecturerName": "ThS. Phạm Thanh Châu",
+            "capacity": 40,
+            "enrolledCount": 16,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a3b",
+            "code": "IT3008-02",
+            "courseId": "6af47f1d74181e818b80e947",
+            "lecturerName": "PGS.TS. Đặng Bảo Anh",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e94d",
+        "code": "IT4999",
+        "name": "Khóa luận tốt nghiệp",
+        "credits": 10,
+        "inPlan": false,
+        "type": null,
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e94b",
+            "code": "IT4003",
+            "name": "Đồ án chuyên ngành",
+            "minScore": 4
+          },
+          {
+            "courseId": "6af47f1d74181e818b80e94c",
+            "code": "IT4004",
+            "name": "Thực tập tốt nghiệp",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a3c",
+            "code": "IT4999-01",
+            "courseId": "6af47f1d74181e818b80e94d",
+            "lecturerName": "ThS. Ngô Anh Hải",
+            "capacity": 50,
+            "enrolledCount": 22,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 3,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e91c",
+        "code": "MA1003",
+        "name": "Toán rời rạc",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 7.9,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e916",
+            "code": "MA1001",
+            "name": "Giải tích",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a2a",
+            "code": "MA1003-01",
+            "courseId": "6af47f1d74181e818b80e91c",
+            "lecturerName": "ThS. Dương Bảo Trâm",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a2b",
+            "code": "MA1003-02",
+            "courseId": "6af47f1d74181e818b80e91c",
+            "lecturerName": "ThS. Dương Bảo Trâm",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a2c",
+            "code": "MA1003-03",
+            "courseId": "6af47f1d74181e818b80e91c",
+            "lecturerName": "ThS. Lê Quốc Trung",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e91d",
+        "code": "MA1004",
+        "name": "Xác suất thống kê",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 7.2,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e916",
+            "code": "MA1001",
+            "name": "Giải tích",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a2d",
+            "code": "MA1004-01",
+            "courseId": "6af47f1d74181e818b80e91d",
+            "lecturerName": "ThS. Lâm Phương Nhi",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a2e",
+            "code": "MA1004-02",
+            "courseId": "6af47f1d74181e818b80e91d",
+            "lecturerName": "ThS. Lý Văn Lộc",
+            "capacity": 40,
+            "enrolledCount": 24,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a2f",
+            "code": "MA1004-03",
+            "courseId": "6af47f1d74181e818b80e91d",
+            "lecturerName": "TS. Lê Minh My",
+            "capacity": 40,
+            "enrolledCount": 0,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.105"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e92a",
+        "code": "SE2001",
+        "name": "Nhập môn công nghệ phần mềm",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 9.2,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e91e",
+            "code": "IT1102",
+            "name": "Lập trình hướng đối tượng",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a3d",
+            "code": "SE2001-01",
+            "courseId": "6af47f1d74181e818b80e92a",
+            "lecturerName": "ThS. Ngô Anh Hải",
+            "capacity": 40,
+            "enrolledCount": 9,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 4,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a3e",
+            "code": "SE2001-02",
+            "courseId": "6af47f1d74181e818b80e92a",
+            "lecturerName": "ThS. Phạm Thành Kiên",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.101"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e92b",
+        "code": "SE2002",
+        "name": "Phân tích và thiết kế hệ thống",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 7.2,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e923",
+            "code": "IT2201",
+            "name": "Cơ sở dữ liệu",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a3f",
+            "code": "SE2002-01",
+            "courseId": "6af47f1d74181e818b80e92b",
+            "lecturerName": "ThS. Dương Bảo Trâm",
+            "capacity": 40,
+            "enrolledCount": 10,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a40",
+            "code": "SE2002-02",
+            "courseId": "6af47f1d74181e818b80e92b",
+            "lecturerName": "ThS. Lê Quốc Trung",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 7,
+                "startPeriod": 10,
+                "endPeriod": 12,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e930",
+        "code": "SE3004",
+        "name": "Lập trình thiết bị di động",
+        "credits": 3,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": 6.6,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e928",
+            "code": "IT2103",
+            "name": "Lập trình Java",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a41",
+            "code": "SE3004-01",
+            "courseId": "6af47f1d74181e818b80e930",
+            "lecturerName": "ThS. Lâm Phương Nhi",
+            "capacity": 40,
+            "enrolledCount": 15,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 7,
+                "endPeriod": 9,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.103"
+              }
+            ],
+            "waitingCount": 0
+          },
+          {
+            "id": "6af47f3974181e818b810a42",
+            "code": "SE3004-02",
+            "courseId": "6af47f1d74181e818b80e930",
+            "lecturerName": "ThS. Lý Văn Lộc",
+            "capacity": 40,
+            "enrolledCount": 8,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 5,
+                "startPeriod": 4,
+                "endPeriod": 6,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.102"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      },
+      {
+        "id": "6af47f1d74181e818b80e93f",
+        "code": "SE4999",
+        "name": "Khóa luận tốt nghiệp",
+        "credits": 10,
+        "inPlan": false,
+        "type": "bat-buoc",
+        "bestScore": null,
+        "prerequisites": [
+          {
+            "courseId": "6af47f1d74181e818b80e93c",
+            "code": "SE4003",
+            "name": "Đồ án chuyên ngành 2",
+            "minScore": 4
+          },
+          {
+            "courseId": "6af47f1d74181e818b80e93d",
+            "code": "SE4004",
+            "name": "Thực tập tốt nghiệp",
+            "minScore": 4
+          }
+        ],
+        "sections": [
+          {
+            "id": "6af47f3974181e818b810a4d",
+            "code": "SE4999-01",
+            "courseId": "6af47f1d74181e818b80e93f",
+            "lecturerName": "ThS. Phạm Thu Lan",
+            "capacity": 50,
+            "enrolledCount": 20,
+            "status": "open",
+            "schedule": [
+              {
+                "dayOfWeek": 2,
+                "startPeriod": 1,
+                "endPeriod": 3,
+                "weeks": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "room": "A.104"
+              }
+            ],
+            "waitingCount": 0
+          }
+        ]
+      }
+    ],
+    "enrolledSectionIds": [],
+    "myWaitlist": [],
+    "prerequisiteScores": {
+      "6af47f1d74181e818b80e914": 9.5,
+      "6af47f1d74181e818b80e915": 8.4,
+      "6af47f1d74181e818b80e916": 8.7,
+      "6af47f1d74181e818b80e919": 7.1,
+      "6af47f1d74181e818b80e920": 7.2,
+      "6af47f1d74181e818b80e91e": 7.4,
+      "6af47f1d74181e818b80e923": 8.1,
+      "6af47f1d74181e818b80e928": 9.5,
+      "6af47f1d74181e818b80e92d": 7.5,
+      "6af47f1d74181e818b80e92a": 9.2,
+      "6af47f1d74181e818b80e92f": 8,
+      "6af47f1d74181e818b80e92e": 7,
+      "6af47f1d74181e818b80e924": 9.6,
+      "6af47f1d74181e818b80e922": 8.1,
+      "6af47f1d74181e818b80e91c": 7.9
+    },
+    "serverNow": "2026-11-11T03:00:00.000Z"
+  }
+}

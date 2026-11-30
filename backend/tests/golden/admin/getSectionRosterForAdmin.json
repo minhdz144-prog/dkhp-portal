@@ -1,0 +1,114 @@
+{
+  "fn": "getSectionRosterForAdmin",
+  "actor": "admin",
+  "args": [
+    "6af4b98bedf4593a367494a6"
+  ],
+  "now": null,
+  "output": {
+    "section": {
+      "id": "6af4b98bedf4593a367494a6",
+      "code": "CS2001-01",
+      "courseCode": "CS2001",
+      "courseName": "Lý thuyết đồ thị",
+      "credits": 3,
+      "semesterCode": "2026-2027-HK2"
+    },
+    "weights": {
+      "attendance": 10,
+      "midterm": 30,
+      "final": 60
+    },
+    "locked": false,
+    "rows": [
+      {
+        "studentId": "6af4b983edf4593a36747781",
+        "studentCode": "2551020024",
+        "fullName": "Vũ Anh Bảo",
+        "className": "25DTH2",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a36747773",
+        "studentCode": "2551020010",
+        "fullName": "Hồ Ngọc Giang",
+        "className": "25DTH1",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a36747787",
+        "studentCode": "2551020030",
+        "fullName": "Trần Công Hiếu",
+        "className": "25DTH2",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a36747771",
+        "studentCode": "2551020008",
+        "fullName": "Võ Nhật Hiếu",
+        "className": "25DTH1",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a36747783",
+        "studentCode": "2551020026",
+        "fullName": "Đinh Tuấn Hoàng",
+        "className": "25DTH2",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a3674777d",
+        "studentCode": "2551020020",
+        "fullName": "Đỗ Thu Nhi",
+        "className": "25DTH2",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a36747770",
+        "studentCode": "2551020007",
+        "fullName": "Dương Thanh Oanh",
+        "className": "25DTH1",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      },
+      {
+        "studentId": "6af4b983edf4593a3674778f",
+        "studentCode": "2551020038",
+        "fullName": "Hoàng Hoàng Phúc",
+        "className": "25DTH2",
+        "attendance": null,
+        "midterm": null,
+        "final": null,
+        "finalScore": null,
+        "letter": null
+      }
+    ]
+  }
+}

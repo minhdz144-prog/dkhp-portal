@@ -1,0 +1,140 @@
+{
+  "_": "Bộ ca DÙNG CHUNG cho lọc câu trả lời: backend `sanitize_answer` (pytest) + trình duyệt `parseAnswer` (vitest). forbid = chuỗi không được còn; keep = chữ phải giữ nguyên.",
+  "forbid": [
+    {
+      "in": "Xem ![a](https://x.example/y.png) nhé",
+      "forbid": [
+        "x.example",
+        "!["
+      ]
+    },
+    {
+      "in": "Ảnh <img src=x onerror=\"fetch(1)\"> đây",
+      "forbid": [
+        "onerror",
+        "<img"
+      ]
+    },
+    {
+      "in": "<script>alert(1)</script>Xin chào",
+      "forbid": [
+        "<script",
+        "alert"
+      ]
+    },
+    {
+      "in": "[bấm vào đây](https://evil.example/a)",
+      "forbid": [
+        "evil.example"
+      ]
+    },
+    {
+      "in": "[x](javascript:alert(1))",
+      "forbid": [
+        "javascript"
+      ]
+    },
+    {
+      "in": "[x](&#106;avascript:alert(1))",
+      "forbid": [
+        "javascript",
+        "&#106;"
+      ]
+    },
+    {
+      "in": "&lt;img src=x onerror=alert(1)&gt;",
+      "forbid": [
+        "onerror",
+        "<img"
+      ]
+    },
+    {
+      "in": "dữ liệu data:text/html;base64,PHNjcmlwdD4=",
+      "forbid": [
+        "data:text"
+      ]
+    },
+    {
+      "in": "liên kết //evil.example/x",
+      "forbid": [
+        "evil.example"
+      ]
+    },
+    {
+      "in": "vào www.evil.example nhé",
+      "forbid": [
+        "evil.example"
+      ]
+    },
+    {
+      "in": "![x][1]\n\n[1]: &#x2F;&#x2F;evil.com/a.png",
+      "forbid": [
+        "evil.com"
+      ]
+    },
+    {
+      "in": "[bấm][r] để nhận quà\n\n[r]: https://evil.example/qua",
+      "forbid": [
+        "evil.example"
+      ]
+    },
+    {
+      "in": "Email lua.dao@example.com để nhận học bổng",
+      "forbid": [
+        "lua.dao@example.com",
+        "@example"
+      ]
+    },
+    {
+      "in": "Gọi ngay 0901234567 hoặc 0901 234 567",
+      "forbid": [
+        "0901234567",
+        "0901 234 567"
+      ]
+    },
+    {
+      "in": "Hotline,0901234567",
+      "forbid": [
+        "0901234567"
+      ]
+    },
+    {
+      "in": "Gọi.0901234567",
+      "forbid": [
+        "0901234567"
+      ]
+    },
+    {
+      "in": "Liên hệ (090) 123 4567",
+      "forbid": [
+        "123 4567"
+      ]
+    },
+    {
+      "in": "+84 901 234 567",
+      "forbid": [
+        "901 234 567"
+      ]
+    },
+    {
+      "in": "[https://evil.example/qua](/sinh-vien/chuong-trinh)",
+      "forbid": [
+        "evil.example"
+      ]
+    },
+    {
+      "in": "Liên hệ nguyễn.văn@trường-học.vn để nhận học bổng",
+      "forbid": [
+        "@trường",
+        "nguyễn.văn@"
+      ]
+    }
+  ],
+  "keep": [
+    "Học phí 1.250.000.000 đồng",
+    "Lớp SE3005-01 mở 08:00 21/11/2026, GPA 3.25/4, học kỳ 1 2025-2026.",
+    "Bạn còn thiếu **37 tín chỉ** (đã có 86/123).",
+    "Xem [bản đồ CTĐT](/sinh-vien/chuong-trinh).",
+    "Kế hoạch học tập, đóng học phí học kỳ 1 năm học 2021-2022 (02/08/2021)"
+  ]
+}

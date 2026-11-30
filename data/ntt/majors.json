@@ -1,0 +1,291 @@
+{
+  "crawledAt": "2026-11-09T08:03:19.456Z",
+  "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/tin-tuc/nam-2025.html",
+  "majors": [
+    {
+      "code": "7340201",
+      "name": "Tài chính - Ngân hàng",
+      "nameEn": "Finance and Banking"
+    },
+    {
+      "code": "7340301",
+      "name": "Kế toán",
+      "nameEn": "Accounting"
+    },
+    {
+      "code": "7320104",
+      "name": "Truyền thông đa phương tiện",
+      "nameEn": "Multimedia Communications"
+    },
+    {
+      "code": "7340101",
+      "name": "Quản trị kinh doanh",
+      "nameEn": "Business Administration"
+    },
+    {
+      "code": "7510203",
+      "name": "Công nghệ kỹ thuật điện, điện tử",
+      "nameEn": "Electrical and Electronic Engineering Technology"
+    },
+    {
+      "code": "7510205",
+      "name": "Công nghệ kỹ thuật ô tô",
+      "nameEn": "Automotive Engineering Technology"
+    },
+    {
+      "code": "7720203",
+      "name": "Hóa dược",
+      "nameEn": "Pharmaceutical Chemistry"
+    },
+    {
+      "code": "7810202",
+      "name": "Quản trị nhà hàng và dịch vụ ăn uống",
+      "nameEn": "Restaurant Management and Gastronomy"
+    },
+    {
+      "code": "7810101",
+      "name": "Du lịch",
+      "nameEn": "Tourism"
+    },
+    {
+      "code": "7340404",
+      "name": "Quản trị nhân lực",
+      "nameEn": "Human Resource Management"
+    },
+    {
+      "code": "7510605",
+      "name": "Logistics và Quản lý chuỗi cung ứng",
+      "nameEn": "Logistics and Supply Chain Management"
+    },
+    {
+      "code": "7340115",
+      "name": "Marketing",
+      "nameEn": "Marketing"
+    },
+    {
+      "code": "7340122",
+      "name": "Thương mại điện tử",
+      "nameEn": "E-Commerce"
+    },
+    {
+      "code": "7340120",
+      "name": "Kinh doanh quốc tế",
+      "nameEn": "International Business"
+    },
+    {
+      "code": "7380107",
+      "name": "Luật kinh tế",
+      "nameEn": "Economic Law"
+    },
+    {
+      "code": "7380101",
+      "name": "Luật",
+      "nameEn": "Law"
+    },
+    {
+      "code": "7320108",
+      "name": "Quan hệ công chúng",
+      "nameEn": "Public Relations"
+    },
+    {
+      "code": "7210403",
+      "name": "Thiết kế đồ họa",
+      "nameEn": "Graphic Design"
+    },
+    {
+      "code": "7580108",
+      "name": "Thiết kế nội thất",
+      "nameEn": "Interior Design"
+    },
+    {
+      "code": "7580101",
+      "name": "Kiến trúc",
+      "nameEn": "Architecture"
+    },
+    {
+      "code": "7580201",
+      "name": "Kỹ thuật xây dựng",
+      "nameEn": "Civil Engineering"
+    },
+    {
+      "code": "7480201",
+      "name": "Công nghệ thông tin",
+      "nameEn": "Information Technology"
+    },
+    {
+      "code": "7480103",
+      "name": "Kỹ thuật phần mềm",
+      "nameEn": "Software Engineering"
+    },
+    {
+      "code": "7480102",
+      "name": "Mạng máy tính và truyền thông dữ liệu",
+      "nameEn": "Computer Networks and Data Communications"
+    },
+    {
+      "code": "7480107",
+      "name": "Trí tuệ nhân tạo",
+      "nameEn": "Artificial Intelligence"
+    },
+    {
+      "code": "7460108",
+      "name": "Khoa học dữ liệu",
+      "nameEn": "Data Science"
+    },
+    {
+      "code": "7540101",
+      "name": "Công nghệ thực phẩm",
+      "nameEn": "Food Technology"
+    },
+    {
+      "code": "7510401",
+      "name": "Công nghệ kỹ thuật hóa học",
+      "nameEn": "Chemical Engineering Technology"
+    },
+    {
+      "code": "7850101",
+      "name": "Quản lý tài nguyên và môi trường",
+      "nameEn": "Environmental and Resource Management"
+    },
+    {
+      "code": "7440122",
+      "name": "Khoa học vật liệu",
+      "nameEn": "Materials Science"
+    },
+    {
+      "code": "7810201",
+      "name": "Quản trị khách sạn",
+      "nameEn": "Hospitality Management"
+    },
+    {
+      "code": "7310401",
+      "name": "Tâm lý học",
+      "nameEn": "Psychology"
+    },
+    {
+      "code": "7140103",
+      "name": "Công nghệ giáo dục",
+      "nameEn": "Educational Technology"
+    },
+    {
+      "code": "7210205",
+      "name": "Thanh nhạc",
+      "nameEn": "Vocal Music"
+    },
+    {
+      "code": "7210208",
+      "name": "Piano",
+      "nameEn": "Piano"
+    },
+    {
+      "code": "7210234",
+      "name": "Diễn viên kịch, điện ảnh - truyền hình",
+      "nameEn": "Film, Television and Theatre Acting"
+    },
+    {
+      "code": "7720201",
+      "name": "Dược học",
+      "nameEn": "Pharmacy"
+    },
+    {
+      "code": "7720601",
+      "name": "Kỹ thuật xét nghiệm y học",
+      "nameEn": "Medical Laboratory Techniques"
+    },
+    {
+      "code": "7720301",
+      "name": "Điều dưỡng",
+      "nameEn": "Nursing"
+    },
+    {
+      "code": "7720101",
+      "name": "Y khoa",
+      "nameEn": "Medicine"
+    },
+    {
+      "code": "7720110",
+      "name": "Y học dự phòng",
+      "nameEn": "Preventive Medicine"
+    },
+    {
+      "code": "7520403",
+      "name": "Vật lý y khoa",
+      "nameEn": "Medical Physics"
+    },
+    {
+      "code": "7520212",
+      "name": "Kỹ thuật y sinh",
+      "nameEn": "Biomedical Engineering"
+    },
+    {
+      "code": "7720603",
+      "name": "Kỹ thuật phục hồi chức năng",
+      "nameEn": "Rehabilitation"
+    },
+    {
+      "code": "7420201",
+      "name": "Công nghệ sinh học",
+      "nameEn": "Biotechnology"
+    },
+    {
+      "code": "7640101",
+      "name": "Thú y",
+      "nameEn": "Veterinary Medicine"
+    },
+    {
+      "code": "7720802",
+      "name": "Quản lý bệnh viện",
+      "nameEn": "Hospital management"
+    },
+    {
+      "code": "7720115",
+      "name": "Y học cổ truyền",
+      "nameEn": "Traditional Medicine"
+    },
+    {
+      "code": "7720501",
+      "name": "Răng - Hàm - Mặt",
+      "nameEn": "Dentistry"
+    },
+    {
+      "code": "7220201",
+      "name": "Ngôn ngữ Anh",
+      "nameEn": "English Studies"
+    },
+    {
+      "code": "7310608",
+      "name": "Đông phương học",
+      "nameEn": "Oriental Studies"
+    },
+    {
+      "code": "7220204",
+      "name": "Ngôn ngữ Trung Quốc",
+      "nameEn": "Chinese Studies"
+    },
+    {
+      "code": "7210404",
+      "name": "Thiết kế thời trang",
+      "nameEn": "Fashion Design"
+    },
+    {
+      "code": "7210243",
+      "name": "Biên đạo múa",
+      "nameEn": "Choreography"
+    },
+    {
+      "code": "7310109",
+      "name": "Kinh tế số",
+      "nameEn": "Business Economics"
+    },
+    {
+      "code": "7520103",
+      "name": "Kỹ thuật cơ khí",
+      "nameEn": "Mechanical Engineering"
+    },
+    {
+      "code": "7420204",
+      "name": "Khoa học y sinh",
+      "nameEn": "Biomedical science"
+    }
+  ]
+}

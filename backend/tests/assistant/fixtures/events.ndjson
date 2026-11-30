@@ -1,0 +1,7 @@
+{"t":"start","conversationId":"6740a1b2c3d4e5f6a7b8c9d0","messageId":"m-2b7f0c1e9a","title":"Mình còn thiếu bao nhiêu tín chỉ để tốt nghiệp?","masked":false}
+{"t":"status","phase":"tool","tool":"get_curriculum_progress"}
+{"t":"status","phase":"writing"}
+{"t":"delta","text":"Bạn còn thiếu "}
+{"t":"delta","text":"**27 tín chỉ**."}
+{"t":"done","messageId":"m-2b7f0c1e9a","text":"Bạn còn thiếu **27 tín chỉ**. Xem [bản đồ CTĐT](/sinh-vien/chuong-trinh).","cards":[{"tool":"get_curriculum_progress","title":"Chương trình đào tạo","href":"/sinh-vien/chuong-trinh","at":"10:00 21/11/2026","summary":"Còn 27/30 tín chỉ"}],"sources":[],"grounded":true}
+{"t":"error","code":"AI_RATE_LIMITED","message":"Trợ lý đang nhận nhiều câu hỏi. Bạn thử lại sau ít phút nhé.","retry":true}

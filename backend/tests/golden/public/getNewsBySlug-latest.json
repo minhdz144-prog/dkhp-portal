@@ -1,0 +1,27 @@
+{
+  "fn": "getNewsBySlug",
+  "actor": null,
+  "args": [
+    "thong-bao-ve-viec-nghi-le-ngay-nha-giao-viet-nam-20-11-va-ngay-van-hoa-viet-nam-24-11"
+  ],
+  "now": null,
+  "output": {
+    "slug": "thong-bao-ve-viec-nghi-le-ngay-nha-giao-viet-nam-20-11-va-ngay-van-hoa-viet-nam-24-11",
+    "title": "Về việc nghỉ Lễ Ngày Nhà giáo Việt Nam (20/11) và Ngày Văn hóa Việt Nam (24/11)",
+    "tag": "THÔNG BÁO",
+    "category": "dao-tao",
+    "publishedAt": "2026-11-03T17:00:00.000Z",
+    "excerpt": "Nhà trường ban hành thông báo số 357/TB-NTT ngày 04/11/2026 Về việc nghỉ Lễ Ngày Nhà giáo Việt Nam (20/11) và Ngày Văn hóa Việt Nam (24/11)",
+    "thumbnail": null,
+    "views": 355,
+    "contentHtml": "<p>Nhà trường ban hành thông báo số <strong>357/TB-NTT ngày 04/11/2026</strong>&nbsp;Về việc nghỉ Lễ Ngày Nhà giáo Việt Nam (20/11) &nbsp;và Ngày Văn hóa Việt Nam (24/11)</p>",
+    "attachments": [
+      {
+        "name": "2026.11.4_357_TB_NTT-Nghỉ Lễ Ngày Nhà giáo VN-Ngày Văn hóa VN_2026.pdf",
+        "url": "https://media.ntt.edu.vn//Media/2_SVNTT/FolderFunc/202611/Documents/2026114-357-tb-ntt-nghi-le-ngay-nha-giao-vn-ngay-van-hoa-vn-2026-20261104024018-e.pdf"
+      }
+    ],
+    "sourceUrl": "https://phongdaotao.ntt.edu.vn/sinh-vien/tin-tuc/thong-bao-ve-viec-nghi-le-ngay-nha-giao-viet-nam-20-11-va-ngay-van-hoa-viet-nam-24-11.html",
+    "sourceName": "Phòng Quản lý Đào tạo – Trường ĐH Nguyễn Tất Thành"
+  }
+}

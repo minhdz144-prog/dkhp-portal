@@ -1,0 +1,94 @@
+{
+  "fn": "listCourses",
+  "actor": "admin",
+  "args": [
+    {
+      "q": "lập trình",
+      "page": 1,
+      "pageSize": 20
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "id": "6af4b978edf4593a3674738f",
+        "code": "IT1101",
+        "name": "Kỹ thuật lập trình cơ bản",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": []
+      },
+      {
+        "id": "6af4b978edf4593a36747394",
+        "code": "IT1102",
+        "name": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674738f",
+            "code": "IT1101",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739d",
+        "code": "IT2102",
+        "name": "Lập trình Web",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747394",
+            "code": "IT1102",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a3674739e",
+        "code": "IT2103",
+        "name": "Lập trình Java",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a36747394",
+            "code": "IT1102",
+            "minScore": 4
+          }
+        ]
+      },
+      {
+        "id": "6af4b978edf4593a367473a6",
+        "code": "SE3004",
+        "name": "Lập trình thiết bị di động",
+        "credits": 3,
+        "facultyId": "6af4b978edf4593a3674730b",
+        "facultyName": "Khoa Công nghệ thông tin",
+        "description": "",
+        "prerequisites": [
+          {
+            "courseId": "6af4b978edf4593a3674739e",
+            "code": "IT2103",
+            "minScore": 4
+          }
+        ]
+      }
+    ],
+    "total": 5,
+    "page": 1,
+    "pageSize": 20,
+    "pageCount": 1
+  }
+}

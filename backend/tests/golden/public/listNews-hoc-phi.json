@@ -1,0 +1,79 @@
+{
+  "fn": "listNews",
+  "actor": null,
+  "args": [
+    {
+      "category": "hoc-phi",
+      "q": "",
+      "page": 1
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "slug": "thong-bao-ve-viec-nhac-nho-sinh-vien-dong-hoc-phi-hoc-ky-1-nam-hoc-2023-2024",
+        "title": "Thông báo về việc nhắc nhở sinh viên đóng học phí Học kỳ 1 năm học 2023 - 2024",
+        "tag": null,
+        "category": "hoc-phi",
+        "publishedAt": "2023-08-23T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 185/TB-NTT ngày 23/08/2023 về việc nhắc nhở sinh viên đóng học phí Học kỳ 1 năm học 2023-2024 * Hướng dẫn sinh viên sử dụng hệ thống thanh toán học phí trực tuyến,…",
+        "thumbnail": null,
+        "views": 25166
+      },
+      {
+        "slug": "thong-bao-hoc-phi-cac-nganh-dao-tao-trinh-do-dai-hoc-khoa-2022",
+        "title": "Học phí các ngành đào tạo trình độ đại học khoá 2022",
+        "tag": null,
+        "category": "hoc-phi",
+        "publishedAt": "2022-05-05T17:00:00.000Z",
+        "excerpt": "Trường Đại học Nguyễn Tất Thành thông báo học phí các ngành đào tạo trình độ đại học khoá 2022 Xem chi tiết Thông báo số 93/TB-NTT ngày 06/5/2022 của Hiệu trưởng Trường.",
+        "thumbnail": null,
+        "views": 31188
+      },
+      {
+        "slug": "thong-bao-gia-han-thoi-gian-dong-hoc-phi-hoc-ky-2-nam-hoc-2021-2022",
+        "title": "Gia hạn thời gian đóng học phí học kỳ 2 năm học 2021-2022",
+        "tag": null,
+        "category": "hoc-phi",
+        "publishedAt": "2022-01-02T17:00:00.000Z",
+        "excerpt": "Nhà trường thông báo gia hạn thời gian đóng học phí học kỳ 2 năm học 2021-2022 đến hết ngày 12/02/2022 (Theo thông báo số 01/TB-NTT ngày 03/01/2022) Hướng dẫn đóng học phí trực tuyến và nộp qua ngân…",
+        "thumbnail": null,
+        "views": 20774
+      },
+      {
+        "slug": "gia-han-thoi-gian-dong-hoc-phi-hoc-ky-1-nam-hoc-20212022-lan-thu-2",
+        "title": "Gia hạn thời gian đóng học phí học kỳ 1 năm học 2021-2022 (lần thứ 2)",
+        "tag": null,
+        "category": "hoc-phi",
+        "publishedAt": "2021-10-03T17:00:00.000Z",
+        "excerpt": "Gia hạn thời gian đóng học phí học kỳ 1 năm học 2021-2022 (lần thứ 2)",
+        "thumbnail": "/images/tin-tuc/gia-han-thoi-gian-dong-hoc-phi-hoc-ky-1-nam-hoc-20212022-lan-thu-2-1.jpg",
+        "views": 20259
+      },
+      {
+        "slug": "chinh-sach-ho-tro-hoc-phi-sinh-vien-hoc-ky-1-nam-hoc-20212022",
+        "title": "Chính sách hỗ trợ học phí sinh viên học kỳ 1 năm học 2021-2022",
+        "tag": null,
+        "category": "hoc-phi",
+        "publishedAt": "2021-09-16T17:00:00.000Z",
+        "excerpt": "Chính sách hỗ trợ học phí sinh viên học kỳ 1 năm học 2021-2022",
+        "thumbnail": "/images/tin-tuc/chinh-sach-ho-tro-hoc-phi-sinh-vien-hoc-ky-1-nam-hoc-20212022-1.png",
+        "views": 16730
+      },
+      {
+        "slug": "ke-hoach-hoc-tap-dang-ky-hoc-phan-dong-hoc-phi-hoc-ky-1-nam-hoc-2021-2022",
+        "title": "Kế hoạch học tập, đăng ký học phần, đóng học phí học kỳ 1 năm học 2021-2022",
+        "tag": null,
+        "category": "hoc-phi",
+        "publishedAt": "2021-08-04T17:00:00.000Z",
+        "excerpt": "Kế hoạch học tập, đăng ký học phần, đóng học phí học kỳ 1 năm học 2021-2022",
+        "thumbnail": null,
+        "views": 8610
+      }
+    ],
+    "total": 6,
+    "page": 1,
+    "pageCount": 1
+  }
+}

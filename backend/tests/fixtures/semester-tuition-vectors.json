@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "about": "Bộ ca DÙNG CHUNG cho 2 ô học phí của SemesterInput (Pydantic, backend/app/schemas/admin.py) ≡ semesterInputSchema (Zod, src/validations/semester.ts). Đơn giá 1 tín chỉ: số NGUYÊN 0..10.000.000 (StrictInt — không nhận \"1000\", true, 1.5) hoặc null (chưa công bố); hạn nộp: \"\" hoặc ngày CÓ THẬT YYYY-MM-DD, chỉ khi có đơn giá. Khóa VẮNG = hợp lệ (backend giữ nguyên giá cũ). KHÔNG đưa 1.0 vào bộ ca: JS đọc thành 1, Python thành float — Next luôn gửi JSON.stringify(1).",
+  "base": {
+    "academicYear": "2099-2100",
+    "term": 1,
+    "name": "",
+    "startDate": "2099-09-01",
+    "endDate": "2100-01-20",
+    "minCredits": 10,
+    "maxCredits": 20,
+    "isCurrent": false
+  },
+  "cases": [
+    { "name": "đơn giá 1.250.000 + hạn nộp", "input": { "tuitionPerCredit": 1250000, "tuitionDueDate": "2027-03-15" }, "ok": true, "out": { "tuitionPerCredit": 1250000, "tuitionDueDate": "2027-03-15" } },
+    { "name": "đơn giá, không hạn nộp", "input": { "tuitionPerCredit": 1000000, "tuitionDueDate": "" }, "ok": true, "out": { "tuitionPerCredit": 1000000, "tuitionDueDate": "" } },
+    { "name": "đơn giá 0 hợp lệ (miễn học phí)", "input": { "tuitionPerCredit": 0, "tuitionDueDate": "" }, "ok": true, "out": { "tuitionPerCredit": 0 } },
+    { "name": "đơn giá đúng trần 10.000.000", "input": { "tuitionPerCredit": 10000000, "tuitionDueDate": "" }, "ok": true, "out": { "tuitionPerCredit": 10000000 } },
+    { "name": "chưa công bố (null + rỗng)", "input": { "tuitionPerCredit": null, "tuitionDueDate": "" }, "ok": true, "out": { "tuitionPerCredit": null, "tuitionDueDate": "" } },
+    { "name": "khóa vắng (form/tab cũ)", "input": {}, "ok": true },
+    { "name": "đơn giá âm −1", "input": { "tuitionPerCredit": -1, "tuitionDueDate": "" }, "ok": false },
+    { "name": "đơn giá vượt trần 10.000.001", "input": { "tuitionPerCredit": 10000001, "tuitionDueDate": "" }, "ok": false },
+    { "name": "đơn giá số thực 1.5", "input": { "tuitionPerCredit": 1.5, "tuitionDueDate": "" }, "ok": false },
+    { "name": "đơn giá là chuỗi \"1000\"", "input": { "tuitionPerCredit": "1000", "tuitionDueDate": "" }, "ok": false },
+    { "name": "đơn giá là true", "input": { "tuitionPerCredit": true, "tuitionDueDate": "" }, "ok": false },
+    { "name": "hạn nộp không có đơn giá", "input": { "tuitionPerCredit": null, "tuitionDueDate": "2027-03-15" }, "ok": false },
+    { "name": "hạn nộp khi khóa đơn giá vắng", "input": { "tuitionDueDate": "2027-03-15" }, "ok": false },
+    { "name": "hạn nộp ngày không có thật 2027-02-30", "input": { "tuitionPerCredit": 1000000, "tuitionDueDate": "2027-02-30" }, "ok": false },
+    { "name": "hạn nộp tháng 13", "input": { "tuitionPerCredit": 1000000, "tuitionDueDate": "2027-13-01" }, "ok": false },
+    { "name": "hạn nộp sai định dạng 15/03/2027", "input": { "tuitionPerCredit": 1000000, "tuitionDueDate": "15/03/2027" }, "ok": false },
+    { "name": "hạn nộp 29/02 năm nhuận", "input": { "tuitionPerCredit": 1000000, "tuitionDueDate": "2028-02-29" }, "ok": true, "out": { "tuitionDueDate": "2028-02-29" } }
+  ]
+}

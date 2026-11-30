@@ -1,0 +1,12 @@
+{
+  "fn": "listMyNotifications",
+  "actor": "student",
+  "args": [
+    20
+  ],
+  "now": null,
+  "output": {
+    "unread": 0,
+    "items": []
+  }
+}

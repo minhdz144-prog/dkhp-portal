@@ -1,0 +1,19 @@
+{
+  "fn": "currentRegistrationPeriods",
+  "actor": null,
+  "args": [],
+  "now": null,
+  "output": {
+    "semesterName": "Học kỳ 2 năm học 2026–2027",
+    "periods": [
+      {
+        "id": "6af4b98dedf4593a367498c9",
+        "name": "Đợt 1 — đăng ký học phần HK2 2026–2027",
+        "openAt": "2026-11-10T18:53:01.609Z",
+        "cancelDeadline": "2026-12-24T16:59:00.000Z",
+        "closeAt": "2026-12-31T16:59:00.000Z",
+        "cohorts": []
+      }
+    ]
+  }
+}

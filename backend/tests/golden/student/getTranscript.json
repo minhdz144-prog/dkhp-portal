@@ -1,0 +1,464 @@
+{
+  "fn": "getTranscript",
+  "actor": "student",
+  "args": [],
+  "now": null,
+  "output": {
+    "student": {
+      "name": "Đinh Hoài Diệp",
+      "code": "2451010001",
+      "className": "24DPM1",
+      "majorName": "Kỹ thuật phần mềm",
+      "cohort": 2024
+    },
+    "semesters": [
+      {
+        "code": "2026-2027-HK1",
+        "name": "Học kỳ 1 năm học 2026–2027",
+        "courses": [
+          {
+            "courseCode": "GE1005",
+            "courseName": "Tư tưởng Hồ Chí Minh",
+            "credits": 2,
+            "attendance": 8.7,
+            "midterm": 6.1,
+            "final": 7.2,
+            "finalScore": 7,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT3101",
+            "courseName": "Trí tuệ nhân tạo",
+            "credits": 3,
+            "attendance": 9.3,
+            "midterm": 8.7,
+            "final": 7.1,
+            "finalScore": 7.8,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "SE3001",
+            "courseName": "Phân tích và đặc tả yêu cầu phần mềm",
+            "credits": 3,
+            "attendance": 9,
+            "midterm": 7.5,
+            "final": 7.3,
+            "finalScore": 7.5,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "SE3002",
+            "courseName": "Kiến trúc và thiết kế phần mềm",
+            "credits": 3,
+            "attendance": 7.9,
+            "midterm": 6.3,
+            "final": 7.2,
+            "finalScore": 7,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "SE3003",
+            "courseName": "Phát triển ứng dụng Web nâng cao",
+            "credits": 3,
+            "attendance": 9.4,
+            "midterm": 8.4,
+            "final": 7.6,
+            "finalScore": 8,
+            "letter": "B+",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "SE3004",
+            "courseName": "Lập trình thiết bị di động",
+            "credits": 3,
+            "attendance": 7.6,
+            "midterm": 7,
+            "final": 6.2,
+            "finalScore": 6.6,
+            "letter": "C+",
+            "passed": true,
+            "locked": true
+          }
+        ],
+        "term": {
+          "gpa10": 7.34,
+          "gpa4": 3,
+          "credits": 17
+        },
+        "cumulative": {
+          "gpa10": 8.11,
+          "gpa4": 3.42,
+          "credits": 86
+        }
+      },
+      {
+        "code": "2025-2026-HK2",
+        "name": "Học kỳ 2 năm học 2025–2026",
+        "courses": [
+          {
+            "courseCode": "GE1004",
+            "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+            "credits": 2,
+            "attendance": 10,
+            "midterm": 9.8,
+            "final": 10,
+            "finalScore": 9.9,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2102",
+            "courseName": "Lập trình Web",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 9.3,
+            "final": 8.5,
+            "finalScore": 8.9,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2103",
+            "courseName": "Lập trình Java",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 8.2,
+            "final": 10,
+            "finalScore": 9.5,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2204",
+            "courseName": "Hệ quản trị cơ sở dữ liệu",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 7.6,
+            "final": 9.4,
+            "finalScore": 8.9,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "SE2001",
+            "courseName": "Nhập môn công nghệ phần mềm",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 8.6,
+            "final": 9.4,
+            "finalScore": 9.2,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "SE2002",
+            "courseName": "Phân tích và thiết kế hệ thống",
+            "credits": 3,
+            "attendance": 8.5,
+            "midterm": 8.5,
+            "final": 6.3,
+            "finalScore": 7.2,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          }
+        ],
+        "term": {
+          "gpa10": 8.88,
+          "gpa4": 3.82,
+          "credits": 17
+        },
+        "cumulative": {
+          "gpa10": 8.3,
+          "gpa4": 3.52,
+          "credits": 69
+        }
+      },
+      {
+        "code": "2025-2026-HK1",
+        "name": "Học kỳ 1 năm học 2025–2026",
+        "courses": [
+          {
+            "courseCode": "GE1003",
+            "courseName": "Chủ nghĩa xã hội khoa học",
+            "credits": 2,
+            "attendance": 8.6,
+            "midterm": 7.1,
+            "final": 7,
+            "finalScore": 7.2,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "GE1103",
+            "courseName": "Tiếng Anh 3",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 9.1,
+            "final": 9,
+            "finalScore": 9.1,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2101",
+            "courseName": "Cấu trúc dữ liệu và giải thuật",
+            "credits": 4,
+            "attendance": 9.8,
+            "midterm": 7.9,
+            "final": 7.9,
+            "finalScore": 8.1,
+            "letter": "B+",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2201",
+            "courseName": "Cơ sở dữ liệu",
+            "credits": 3,
+            "attendance": 9.9,
+            "midterm": 7.9,
+            "final": 7.9,
+            "finalScore": 8.1,
+            "letter": "B+",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2202",
+            "courseName": "Mạng máy tính",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 8.5,
+            "final": 10,
+            "finalScore": 9.6,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT2203",
+            "courseName": "Hệ điều hành",
+            "credits": 3,
+            "attendance": 9.8,
+            "midterm": 9,
+            "final": 8,
+            "finalScore": 8.5,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          }
+        ],
+        "term": {
+          "gpa10": 8.48,
+          "gpa4": 3.69,
+          "credits": 18
+        },
+        "cumulative": {
+          "gpa10": 8.12,
+          "gpa4": 3.42,
+          "credits": 52
+        }
+      },
+      {
+        "code": "2024-2025-HK2",
+        "name": "Học kỳ 2 năm học 2024–2025",
+        "courses": [
+          {
+            "courseCode": "GE1002",
+            "courseName": "Kinh tế chính trị Mác - Lênin",
+            "credits": 2,
+            "attendance": 10,
+            "midterm": 10,
+            "final": 10,
+            "finalScore": 10,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "GE1102",
+            "courseName": "Tiếng Anh 2",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 7.2,
+            "final": 8.4,
+            "finalScore": 8.2,
+            "letter": "B+",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT1102",
+            "courseName": "Lập trình hướng đối tượng",
+            "credits": 3,
+            "attendance": 8.9,
+            "midterm": 7.2,
+            "final": 7.3,
+            "finalScore": 7.4,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT1201",
+            "courseName": "Kiến trúc máy tính",
+            "credits": 3,
+            "attendance": 7.9,
+            "midterm": 7.1,
+            "final": 7.3,
+            "finalScore": 7.3,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "MA1003",
+            "courseName": "Toán rời rạc",
+            "credits": 3,
+            "attendance": 9.6,
+            "midterm": 8.7,
+            "final": 7.2,
+            "finalScore": 7.9,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "MA1004",
+            "courseName": "Xác suất thống kê",
+            "credits": 3,
+            "attendance": 8.6,
+            "midterm": 7.2,
+            "final": 7,
+            "finalScore": 7.2,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          }
+        ],
+        "term": {
+          "gpa10": 7.88,
+          "gpa4": 3.21,
+          "credits": 17
+        },
+        "cumulative": {
+          "gpa10": 7.92,
+          "gpa4": 3.28,
+          "credits": 34
+        }
+      },
+      {
+        "code": "2024-2025-HK1",
+        "name": "Học kỳ 1 năm học 2024–2025",
+        "courses": [
+          {
+            "courseCode": "GE1001",
+            "courseName": "Triết học Mác - Lênin",
+            "credits": 3,
+            "attendance": 10,
+            "midterm": 8.7,
+            "final": 9.8,
+            "finalScore": 9.5,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "GE1101",
+            "courseName": "Tiếng Anh 1",
+            "credits": 3,
+            "attendance": 9.9,
+            "midterm": 9.2,
+            "final": 7.8,
+            "finalScore": 8.4,
+            "letter": "B+",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT1001",
+            "courseName": "Nhập môn ngành Công nghệ thông tin",
+            "credits": 2,
+            "attendance": 8.8,
+            "midterm": 6.7,
+            "final": 7.2,
+            "finalScore": 7.2,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "IT1101",
+            "courseName": "Kỹ thuật lập trình cơ bản",
+            "credits": 3,
+            "attendance": 7.8,
+            "midterm": 7.6,
+            "final": 6.7,
+            "finalScore": 7.1,
+            "letter": "B",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "MA1001",
+            "courseName": "Giải tích",
+            "credits": 3,
+            "attendance": 9,
+            "midterm": 10,
+            "final": 8,
+            "finalScore": 8.7,
+            "letter": "A",
+            "passed": true,
+            "locked": true
+          },
+          {
+            "courseCode": "MA1002",
+            "courseName": "Đại số tuyến tính",
+            "credits": 3,
+            "attendance": 7.7,
+            "midterm": 6.4,
+            "final": 6.5,
+            "finalScore": 6.6,
+            "letter": "C+",
+            "passed": true,
+            "locked": true
+          }
+        ],
+        "term": {
+          "gpa10": 7.96,
+          "gpa4": 3.35,
+          "credits": 17
+        },
+        "cumulative": {
+          "gpa10": 7.96,
+          "gpa4": 3.35,
+          "credits": 17
+        }
+      }
+    ],
+    "summary": {
+      "gpa10": 8.11,
+      "gpa4": 3.42,
+      "creditsEarned": 86,
+      "rank": "Giỏi",
+      "failedPending": 0
+    }
+  }
+}

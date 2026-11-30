@@ -1,0 +1,10 @@
+[
+{"input":"Bảng điểm SE3005-01 HK2 2026–2027.csv","output":"B-ng-i-m-SE3005-01-HK2-2026-2027.csv"},
+{"input":"a/b\\c:d*e?.csv","output":"a-b-c-d-e-.csv"},
+{"input":"lop..csv","output":"lop..csv"},
+{"input":"   ","output":"-"},
+{"input":"Đồ án—tốt nghiệp.ics","output":"-n-t-t-nghi-p.ics"},
+{"input":"ok_name-1.csv","output":"ok_name-1.csv"},
+{"input":"x---y","output":"x-y"},
+{"input":"Lịch dạy gv001","output":"L-ch-d-y-gv001"}
+]

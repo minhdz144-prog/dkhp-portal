@@ -1,0 +1,44 @@
+{
+  "fn": "listLecturerSections",
+  "actor": "lecturer",
+  "args": [],
+  "now": null,
+  "output": {
+    "semesterCode": "2026-2027-HK2",
+    "items": [
+      {
+        "id": "6af4b98bedf4593a367494aa",
+        "code": "CS3901-01",
+        "courseCode": "CS3901",
+        "courseName": "Xử lý ngôn ngữ tự nhiên",
+        "credits": 3,
+        "enrolledCount": 15,
+        "capacity": 40,
+        "gradedCount": 0,
+        "locked": false
+      },
+      {
+        "id": "6af4b98bedf4593a36749496",
+        "code": "IT2103-03",
+        "courseCode": "IT2103",
+        "courseName": "Lập trình Java",
+        "credits": 3,
+        "enrolledCount": 0,
+        "capacity": 40,
+        "gradedCount": 0,
+        "locked": false
+      },
+      {
+        "id": "6af4b98bedf4593a367494be",
+        "code": "SE3007-02",
+        "courseCode": "SE3007",
+        "courseName": "Phát triển phần mềm hướng dịch vụ",
+        "credits": 3,
+        "enrolledCount": 12,
+        "capacity": 40,
+        "gradedCount": 0,
+        "locked": false
+      }
+    ]
+  }
+}

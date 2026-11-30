@@ -1,0 +1,56 @@
+{
+  "fn": "listSemesterOptions",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": [
+    {
+      "id": "6af4b978edf4593a3674740d",
+      "code": "2026-2027-HK2",
+      "name": "Học kỳ 2 năm học 2026–2027",
+      "isCurrent": true
+    },
+    {
+      "id": "6af4b978edf4593a3674740c",
+      "code": "2026-2027-HK1",
+      "name": "Học kỳ 1 năm học 2026–2027",
+      "isCurrent": false
+    },
+    {
+      "id": "6af4b978edf4593a3674740b",
+      "code": "2025-2026-HK2",
+      "name": "Học kỳ 2 năm học 2025–2026",
+      "isCurrent": false
+    },
+    {
+      "id": "6af4b978edf4593a3674740a",
+      "code": "2025-2026-HK1",
+      "name": "Học kỳ 1 năm học 2025–2026",
+      "isCurrent": false
+    },
+    {
+      "id": "6af4b978edf4593a36747409",
+      "code": "2024-2025-HK2",
+      "name": "Học kỳ 2 năm học 2024–2025",
+      "isCurrent": false
+    },
+    {
+      "id": "6af4b978edf4593a36747408",
+      "code": "2024-2025-HK1",
+      "name": "Học kỳ 1 năm học 2024–2025",
+      "isCurrent": false
+    },
+    {
+      "id": "6af4b978edf4593a36747407",
+      "code": "2023-2024-HK2",
+      "name": "Học kỳ 2 năm học 2023–2024",
+      "isCurrent": false
+    },
+    {
+      "id": "6af4b978edf4593a36747406",
+      "code": "2023-2024-HK1",
+      "name": "Học kỳ 1 năm học 2023–2024",
+      "isCurrent": false
+    }
+  ]
+}

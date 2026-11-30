@@ -1,0 +1,151 @@
+{
+  "fn": "getDashboard",
+  "actor": "admin",
+  "args": [],
+  "now": null,
+  "output": {
+    "semester": {
+      "id": "6af4b978edf4593a3674740d",
+      "code": "2026-2027-HK2",
+      "name": "Học kỳ 2 năm học 2026–2027",
+      "minCredits": 10,
+      "maxCredits": 25
+    },
+    "stats": {
+      "activeStudents": 304,
+      "registeredStudents": 189,
+      "enrollments": 963,
+      "openClasses": 66,
+      "fullClasses": 1,
+      "belowThresholdClasses": 27,
+      "seatsUsed": 963,
+      "seatsTotal": 2612,
+      "belowMinCreditStudents": 1,
+      "avgCredits": 16.1,
+      "waiting": 0
+    },
+    "byCohort": [
+      {
+        "cohort": 2023,
+        "students": 42,
+        "enrollments": 42
+      },
+      {
+        "cohort": 2024,
+        "students": 51,
+        "enrollments": 353
+      },
+      {
+        "cohort": 2025,
+        "students": 48,
+        "enrollments": 283
+      },
+      {
+        "cohort": 2026,
+        "students": 48,
+        "enrollments": 285
+      }
+    ],
+    "fullest": [
+      {
+        "id": "6af4b98bedf4593a367494bb",
+        "code": "SE3006-01",
+        "courseName": "Quản lý dự án phần mềm",
+        "enrolled": 15,
+        "capacity": 15,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a367494b9",
+        "code": "SE3005-01",
+        "courseName": "Kiểm thử phần mềm",
+        "enrolled": 15,
+        "capacity": 17,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a36749486",
+        "code": "GE1004-02",
+        "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+        "enrolled": 30,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a36749492",
+        "code": "IT2102-02",
+        "courseName": "Lập trình Web",
+        "enrolled": 30,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a36749495",
+        "code": "IT2103-02",
+        "courseName": "Lập trình Java",
+        "enrolled": 30,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a3674949a",
+        "code": "IT3201-01",
+        "courseName": "An toàn thông tin",
+        "enrolled": 30,
+        "capacity": 40,
+        "minToOpen": 15
+      }
+    ],
+    "belowThreshold": [
+      {
+        "id": "6af4b98bedf4593a36749484",
+        "code": "GE1002-03",
+        "courseName": "Kinh tế chính trị Mác - Lênin",
+        "enrolled": 0,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a36749487",
+        "code": "GE1004-03",
+        "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+        "enrolled": 0,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a3674948a",
+        "code": "GE1102-03",
+        "courseName": "Tiếng Anh 2",
+        "enrolled": 0,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a3674948d",
+        "code": "IT1102-03",
+        "courseName": "Lập trình hướng đối tượng",
+        "enrolled": 0,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a36749490",
+        "code": "IT1201-03",
+        "courseName": "Kiến trúc máy tính",
+        "enrolled": 0,
+        "capacity": 40,
+        "minToOpen": 15
+      },
+      {
+        "id": "6af4b98bedf4593a36749493",
+        "code": "IT2102-03",
+        "courseName": "Lập trình Web",
+        "enrolled": 0,
+        "capacity": 40,
+        "minToOpen": 15
+      }
+    ],
+    "recent": []
+  }
+}

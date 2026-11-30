@@ -1,0 +1,480 @@
+{
+  "dang-ky-hoc-phan": {
+    "may": {
+      "duration": 29.2,
+      "seekableEnd": 29.2,
+      "width": 1280,
+      "height": 800,
+      "bytes": 602808,
+      "hash": "179ea9a06a",
+      "chapters": [
+        {
+          "id": "xem-dot",
+          "t": 1.2
+        },
+        {
+          "id": "chon-lop",
+          "t": 3.2
+        },
+        {
+          "id": "xem-tkb",
+          "t": 6.7
+        },
+        {
+          "id": "gui",
+          "t": 9
+        },
+        {
+          "id": "huy",
+          "t": 20
+        }
+      ]
+    },
+    "dt": {
+      "duration": 22.13,
+      "seekableEnd": 22.13,
+      "width": 412,
+      "height": 914,
+      "bytes": 355609,
+      "hash": "a71dc17f61",
+      "chapters": [
+        {
+          "id": "xem-dot",
+          "t": 0.7
+        },
+        {
+          "id": "chon-lop",
+          "t": 2.8
+        },
+        {
+          "id": "xem-tkb",
+          "t": 6.2
+        },
+        {
+          "id": "gui",
+          "t": 8.5
+        },
+        {
+          "id": "huy",
+          "t": 13.3
+        }
+      ]
+    }
+  },
+  "dang-nhap": {
+    "may": {
+      "duration": 11.53,
+      "seekableEnd": 11.53,
+      "width": 1280,
+      "height": 800,
+      "bytes": 278769,
+      "hash": "5b1948ee85",
+      "chapters": [
+        {
+          "id": "mo-trang",
+          "t": 1.5
+        },
+        {
+          "id": "nhap-ma",
+          "t": 3.1
+        },
+        {
+          "id": "nhap-mat-khau",
+          "t": 6
+        },
+        {
+          "id": "vao-tong-quan",
+          "t": 7
+        }
+      ]
+    },
+    "dt": {
+      "duration": 14.47,
+      "seekableEnd": 14.47,
+      "width": 412,
+      "height": 914,
+      "bytes": 160885,
+      "hash": "976e427aaf",
+      "chapters": [
+        {
+          "id": "mo-trang",
+          "t": 0.7
+        },
+        {
+          "id": "nhap-ma",
+          "t": 3.4
+        },
+        {
+          "id": "nhap-mat-khau",
+          "t": 6.3
+        },
+        {
+          "id": "vao-tong-quan",
+          "t": 7.2
+        }
+      ]
+    }
+  },
+  "hang-cho": {
+    "may": {
+      "duration": 14.53,
+      "seekableEnd": 14.53,
+      "width": 1280,
+      "height": 800,
+      "bytes": 286050,
+      "hash": "7b0cddf345",
+      "chapters": [
+        {
+          "id": "lop-day",
+          "t": 0.7
+        },
+        {
+          "id": "vao-hang",
+          "t": 3.6
+        },
+        {
+          "id": "roi-hang",
+          "t": 8.6
+        }
+      ]
+    },
+    "dt": {
+      "duration": 12.4,
+      "seekableEnd": 12.4,
+      "width": 412,
+      "height": 914,
+      "bytes": 159717,
+      "hash": "b7184d9a55",
+      "chapters": [
+        {
+          "id": "lop-day",
+          "t": 0.7
+        },
+        {
+          "id": "vao-hang",
+          "t": 3.5
+        },
+        {
+          "id": "roi-hang",
+          "t": 8.4
+        }
+      ]
+    }
+  },
+  "ket-qua-lo-trinh": {
+    "may": {
+      "duration": 13.47,
+      "seekableEnd": 13.47,
+      "width": 1280,
+      "height": 800,
+      "bytes": 375100,
+      "hash": "af4718c6a9",
+      "chapters": [
+        {
+          "id": "xem-diem",
+          "t": 0.7
+        },
+        {
+          "id": "ban-do",
+          "t": 4.6
+        },
+        {
+          "id": "neu-tre",
+          "t": 7.9
+        }
+      ]
+    },
+    "dt": {
+      "duration": 13.27,
+      "seekableEnd": 13.27,
+      "width": 412,
+      "height": 914,
+      "bytes": 195038,
+      "hash": "e9eb02b770",
+      "chapters": [
+        {
+          "id": "xem-diem",
+          "t": 0.7
+        },
+        {
+          "id": "ban-do",
+          "t": 4.6
+        },
+        {
+          "id": "neu-tre",
+          "t": 7.8
+        }
+      ]
+    }
+  },
+  "lop-hoc-phan": {
+    "may": {
+      "duration": 24.6,
+      "seekableEnd": 24.6,
+      "width": 1280,
+      "height": 800,
+      "bytes": 501553,
+      "hash": "17d06f5e2b",
+      "chapters": [
+        {
+          "id": "mo-hop-thoai",
+          "t": 0.7
+        },
+        {
+          "id": "xep-lich",
+          "t": 6.4
+        },
+        {
+          "id": "bao-trung",
+          "t": 12.2
+        },
+        {
+          "id": "luu",
+          "t": 16.2
+        }
+      ]
+    }
+  },
+  "mo-dot-dang-ky": {
+    "may": {
+      "duration": 19,
+      "seekableEnd": 19,
+      "width": 1280,
+      "height": 800,
+      "bytes": 378675,
+      "hash": "d43c2837b1",
+      "chapters": [
+        {
+          "id": "tao",
+          "t": 0.7
+        },
+        {
+          "id": "thoi-gian",
+          "t": 7.2
+        },
+        {
+          "id": "luu",
+          "t": 13.2
+        }
+      ]
+    }
+  },
+  "nhap-diem": {
+    "may": {
+      "duration": 18.87,
+      "seekableEnd": 18.87,
+      "width": 1280,
+      "height": 800,
+      "bytes": 277293,
+      "hash": "c2f2ac2d24",
+      "chapters": [
+        {
+          "id": "chon-lop",
+          "t": 1.2
+        },
+        {
+          "id": "nhap",
+          "t": 3.6
+        },
+        {
+          "id": "luu",
+          "t": 11.6
+        }
+      ]
+    }
+  },
+  "nop-nguyen-vong": {
+    "dt": {
+      "duration": 20.73,
+      "seekableEnd": 20.73,
+      "width": 412,
+      "height": 914,
+      "bytes": 367673,
+      "hash": "0a69698a76",
+      "chapters": [
+        {
+          "id": "them",
+          "t": 0.7
+        },
+        {
+          "id": "xep-thu-tu",
+          "t": 5.2
+        },
+        {
+          "id": "chon-lop",
+          "t": 8.2
+        },
+        {
+          "id": "luu",
+          "t": 11.3
+        },
+        {
+          "id": "tai-bien-nhan",
+          "t": 14.9
+        }
+      ]
+    },
+    "may": {
+      "duration": 20.73,
+      "seekableEnd": 20.73,
+      "width": 1280,
+      "height": 800,
+      "bytes": 558114,
+      "hash": "33cd6c6fa2",
+      "chapters": [
+        {
+          "id": "them",
+          "t": 0.7
+        },
+        {
+          "id": "xep-thu-tu",
+          "t": 5.2
+        },
+        {
+          "id": "chon-lop",
+          "t": 8.2
+        },
+        {
+          "id": "luu",
+          "t": 11.4
+        },
+        {
+          "id": "tai-bien-nhan",
+          "t": 15.5
+        }
+      ]
+    }
+  },
+  "phan-bo-nguyen-vong": {
+    "may": {
+      "duration": 43,
+      "seekableEnd": 43,
+      "width": 1280,
+      "height": 800,
+      "bytes": 912941,
+      "hash": "f509823f56",
+      "chapters": [
+        {
+          "id": "chay-thu",
+          "t": 1.1
+        },
+        {
+          "id": "chot",
+          "t": 5.8
+        },
+        {
+          "id": "phan-bo",
+          "t": 10.4
+        },
+        {
+          "id": "ghi",
+          "t": 15.7
+        },
+        {
+          "id": "kiem-toan",
+          "t": 38.8
+        }
+      ]
+    }
+  },
+  "thoi-khoa-bieu": {
+    "may": {
+      "duration": 10,
+      "seekableEnd": 10,
+      "width": 1280,
+      "height": 800,
+      "bytes": 159009,
+      "hash": "edf464e9e0",
+      "chapters": [
+        {
+          "id": "xem-tuan",
+          "t": 0.7
+        },
+        {
+          "id": "danh-sach",
+          "t": 3.5
+        },
+        {
+          "id": "tai-ics",
+          "t": 6.3
+        }
+      ]
+    },
+    "dt": {
+      "duration": 11.47,
+      "seekableEnd": 11.47,
+      "width": 412,
+      "height": 914,
+      "bytes": 116829,
+      "hash": "46fef308e7",
+      "chapters": [
+        {
+          "id": "xem-tuan",
+          "t": 0.7
+        },
+        {
+          "id": "danh-sach",
+          "t": 5.1
+        },
+        {
+          "id": "tai-ics",
+          "t": 7.8
+        }
+      ]
+    }
+  },
+  "xep-tkb-tu-dong": {
+    "may": {
+      "duration": 13.73,
+      "seekableEnd": 13.73,
+      "width": 1280,
+      "height": 800,
+      "bytes": 309148,
+      "hash": "d994191b62",
+      "chapters": [
+        {
+          "id": "mo-tab",
+          "t": 0.8
+        },
+        {
+          "id": "chon-ngay-trong",
+          "t": 2.8
+        },
+        {
+          "id": "xem-phuong-an",
+          "t": 7.1
+        },
+        {
+          "id": "ap-dung",
+          "t": 9.8
+        }
+      ]
+    },
+    "dt": {
+      "duration": 15.6,
+      "seekableEnd": 15.6,
+      "width": 412,
+      "height": 914,
+      "bytes": 193348,
+      "hash": "3a6339b920",
+      "chapters": [
+        {
+          "id": "mo-tab",
+          "t": 0.7
+        },
+        {
+          "id": "chon-ngay-trong",
+          "t": 2.8
+        },
+        {
+          "id": "xem-phuong-an",
+          "t": 7
+        },
+        {
+          "id": "ap-dung",
+          "t": 9.8
+        }
+      ]
+    }
+  }
+}

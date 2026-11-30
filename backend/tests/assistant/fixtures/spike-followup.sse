@@ -1,0 +1,32 @@
+event: interaction.created
+data: {"interaction":{"object":"interaction","model":"gemini-3.5-flash-lite"},"event_type":"interaction.created"}
+
+event: interaction.status_update
+data: {"status":"in_progress","event_type":"interaction.status_update"}
+
+event: step.start
+data: {"index":0,"step":{"type":"thought"},"event_type":"step.start"}
+
+event: step.delta
+data: {"index":0,"delta":{"signature":"Eo4BCosBAWkUfRN00DmU7cd/Iusy7l96VVyauP1XUpfpMOFdngnxrjqTkuOZeDn6OaeAL4HWR4F0K6zXkLAmDRM6H/WRDJZ0o76ZtyVvVu0b2utrOey+MHi36DYoBPMjl9dGpYWir1YwyO970wNMIXqbx6aJ9nSrcKiFue5iGlnCUG5G/di2bcsEGKzA2HRHWg==","type":"thought_signature"},"event_type":"step.delta"}
+
+event: step.stop
+data: {"index":0,"event_type":"step.stop"}
+
+event: step.start
+data: {"index":1,"step":{"type":"model_output"},"event_type":"step.start"}
+
+event: step.delta
+data: {"index":1,"delta":{"text":"Nếu thêm","type":"text"},"event_type":"step.delta"}
+
+event: step.delta
+data: {"index":1,"delta":{"text":" 3 tín chỉ thì tổng số tín chỉ tích lũy là 21.","type":"text"},"event_type":"step.delta"}
+
+event: step.stop
+data: {"index":1,"event_type":"step.stop"}
+
+event: interaction.completed
+data: {"interaction":{"status":"completed","usage":{"total_tokens":248,"total_input_tokens":229,"input_tokens_by_modality":[{"modality":"text","tokens":229}],"total_cached_tokens":0,"total_output_tokens":19,"total_tool_use_tokens":0,"total_thought_tokens":0,"initial_input_tokens":229},"created":"2026-11-21T04:48:29Z","updated":"2026-11-21T04:48:29Z","service_tier":"standard","object":"interaction","model":"gemini-3.5-flash-lite"},"event_type":"interaction.completed"}
+
+event: done
+data: [DONE]

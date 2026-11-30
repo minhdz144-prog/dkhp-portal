@@ -1,0 +1,139 @@
+{
+  "fn": "listNews",
+  "actor": null,
+  "args": [
+    {
+      "category": null,
+      "q": "học",
+      "page": 1
+    }
+  ],
+  "now": null,
+  "output": {
+    "items": [
+      {
+        "slug": "thong-bao-ve-viec-xet-va-cong-nhan-tot-nghiep-dot-3-nam-2026-cua-truong-dai-hoc-nguyen-tat-thanh",
+        "title": "Về việc xét và công nhận tốt nghiệp đợt 3 năm 2026 của Trường Đại học Nguyễn Tất Thành",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-09-24T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành Thông báo số 291/TB-NTT ngày 24 tháng 9 năm 2026 về việc xét và công nhận tốt nghiệp đợt 3 năm 2026 của Trường Đại học Nguyễn Tất Thành.",
+        "thumbnail": null,
+        "views": 10821
+      },
+      {
+        "slug": "thong-bao-ve-viec-canh-bao-va-xu-ly-ket-qua-hoc-tap-doi-voi-sinh-vien-khoa-y",
+        "title": "Về việc cảnh báo và xử lý kết quả học tập đối với sinh viên Khoa Y",
+        "tag": "THÔNG BÁO",
+        "category": "hoc-vu",
+        "publishedAt": "2026-09-20T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 280/TB-NTT ngày 17/09/2026 về việc cảnh báo và xử lý kết quả học tập đối với sinh viên Khoa Y",
+        "thumbnail": null,
+        "views": 1057
+      },
+      {
+        "slug": "thong-bao-danh-sach-sinh-vien-du-dieu-kien-du-le-tot-nghiep-dai-hoc-chinh-quy-dot-2-nam-2026-thang-9-2026",
+        "title": "Về việc tổ chức lễ tốt nghiệp cho sinh viên đại học, đại học liên thông đợt 2 năm 2026",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-09-03T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 263/ TB-NTT ngày 07/09/2026 về việc tổ chức lễtốt nghiệp cho sinh viên đại học, đại học liên thông đợt 2 năm 2026 1. Danh sách đủ điều kiện dự lễ - Sáng 19.09.2026…",
+        "thumbnail": null,
+        "views": 6725
+      },
+      {
+        "slug": "thong-bao-ve-viec-dieu-chinh-thoi-gian-cong-bo-ket-qua-gia-han-thoi-gian-dong-hoc-phisinh-vien-thuoc-nhom-2-hoc-ky-1-nam-hoc-2026-2027",
+        "title": "Về việc điều chỉnh thời gian công bố kết quả gia hạn thời gian đóng học phí sinh viên thuộc nhóm 2 học kỳ 1 năm học 2026-2027",
+        "tag": "THÔNG BÁO",
+        "category": "dao-tao",
+        "publishedAt": "2026-08-25T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 255/TB-NTT ngày 26/08/2026 về việc điều chỉnh thời gian công bố kết quả gia hạn thời gian đóng học phí sinh viên thuộc nhóm 2 học kỳ 1 năm học 2026-2027",
+        "thumbnail": null,
+        "views": 3135
+      },
+      {
+        "slug": "thong-bao-ve-viec-dang-ky-tham-gia-le-tot-nghiep-cho-sinh-vien-bac-dai-hoc-chinh-quy-dot-2-nam-2026-thang-9-2026",
+        "title": "Về việc đăng ký tham gia lễ tốt nghiệp cho sinh viên bậc Đại học chính quy đợt 2 năm 2026 (Tháng 9/2026)",
+        "tag": "THÔNG BÁO",
+        "category": "tot-nghiep",
+        "publishedAt": "2026-08-24T17:00:00.000Z",
+        "excerpt": "THÔNG BÁO V/v Đăng ký tham gia Lễ tốt nghiệp cho sinh viên bậc đại học chính quy Đợt 2 năm 2026 (Tháng 9/2026) Hiệu trưởng Nhà Trường thông báo đến sinh viên về việc tổ chức Lễ tốt nghiệp cho…",
+        "thumbnail": "/images/tin-tuc/thong-bao-ve-viec-dang-ky-tham-gia-le-tot-nghiep-cho-sinh-vien-bac-dai-hoc-chinh-1.png",
+        "views": 6353
+      },
+      {
+        "slug": "thong-bao-ve-viec-nop-ho-so-xet-cong-nhan-ket-qua-hoc-tap-va-chuyen-doi-tin-chi-nam-hoc-2026-2027",
+        "title": "Về việc nộp hồ sơ xét công nhận kết quả học tập và chuyển đổi tín chỉ năm học 2026-2027",
+        "tag": "THÔNG BÁO",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-08-09T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 241/TB-NTT ngày 07/08/2026 về việc nộp hồ sơ xét công nhận kết quả học tập và chuyển đổi tín chỉ năm học 2026-2027 ĐƠN ĐỀ NGHỊ XÉT CÔNG NHẬN KẾT QUẢ HỌC TẬP VÀ CHUYỂN…",
+        "thumbnail": null,
+        "views": 4259
+      },
+      {
+        "slug": "thong-bao-ve-thoi-gian-hoc-va-dang-ky-hoc-phan-hoc-ky-1-nam-hoc-2026-2027-doi-voi-tan-sinh-vien-khoa-2026",
+        "title": "Về thời gian học và đăng ký học phần học kỳ 1 năm học 2026-2027 đối với tân sinh viên khoá 2026",
+        "tag": "THÔNG BÁO",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-08-02T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 232/ TB-NTT ngày 03/8/2026 về thời gian học và đăng ký học phần học kỳ 1 năm học 2026-2027 đối với tân sinh viên khoá 2026",
+        "thumbnail": null,
+        "views": 7321
+      },
+      {
+        "slug": "huong-dan-ky-hieu-phong-hoc-va-dia-diem-hoc",
+        "title": "Xem hướng dẫn ký hiệu phòng học và địa điểm học",
+        "tag": "NTTU",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-08-01T17:00:00.000Z",
+        "excerpt": "Cách đọc ký hiệu phòng học: Trên thời khóa biểu, mỗi phòng học được thể hiện bằng ký hiệu khu học kết hợp với số phòng. Ví dụ: – A.201: Phòng 201, tầng 2, khu A. – D.101: Phòng 101, tầng trệt, khu D.…",
+        "thumbnail": "/images/tin-tuc/huong-dan-ky-hieu-phong-hoc-va-dia-diem-hoc-1.jpg",
+        "views": 128603
+      },
+      {
+        "slug": "nttu-huong-dan-tan-sinh-vien-xem-thoi-khoa-bieu-lich-hoc",
+        "title": "Hướng dẫn tân sinh viên xem lịch học, lịch thi",
+        "tag": "NTTU",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-07-31T17:00:00.000Z",
+        "excerpt": "– Bước 1: Đăng nhập vào website tại: https://phongdaotao.ntt.edu.vn/sinh-vien-dang-nhap.html – Bước 2: Đăng nhập hệ thống với Tên đăng nhập: Mã sinh viên Mật khẩu: 1111 (Mặc định)",
+        "thumbnail": "/images/tin-tuc/nttu-huong-dan-tan-sinh-vien-xem-thoi-khoa-bieu-lich-hoc-1.png",
+        "views": 23228
+      },
+      {
+        "slug": "quy-dinh-cong-nhan-ket-qua-hoc-tap-va-chuyen-doi-tin-chi-trinh-do-dai-hoc-cua-truong-dai-hoc-nguyen-tat-thanh",
+        "title": "Quy định công nhận kết quả học tập và chuyển đổi tín chỉ trình độ đại học của Trường Đại học Nguyễn Tất Thành",
+        "tag": "NTTU",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-07-30T17:00:00.000Z",
+        "excerpt": "Đối với sinh viên thuộc khóa tuyển sinh từ năm 2024: Quy định công nhận kết quả học tập và chuyển đổi tín chỉ trình độ đại học của Trường Đại học Nguyễn Tất Thành kèm theo Quyết định số 2432/QĐ-NTT…",
+        "thumbnail": null,
+        "views": 3785
+      },
+      {
+        "slug": "quy-dinh-rut-hoc-phi-doi-voi-tan-sinh-vien-083427",
+        "title": "Quy định về việc hoàn trả học phí đối với Tân sinh viên",
+        "tag": "NTTU",
+        "category": "tan-sinh-vien",
+        "publishedAt": "2026-07-29T17:00:00.000Z",
+        "excerpt": "Quy định số 01/QyĐ- NTT ngày 16/08/2023 về việc hoàn trả học phí đối với Tân sinh viên",
+        "thumbnail": null,
+        "views": 14522
+      },
+      {
+        "slug": "thong-bao-ve-viec-xet-canh-bao-ket-qua-hoc-tap-va-buoc-thoi-hoc-sinh-vien-hoc-ky-2-nam-hoc-2025-2026",
+        "title": "Về việc xét cảnh báo kết quả học tập và buộc thôi học sinh viên học kỳ 2 năm học 2025 - 2026",
+        "tag": "THÔNG BÁO",
+        "category": "hoc-vu",
+        "publishedAt": "2026-06-16T17:00:00.000Z",
+        "excerpt": "Nhà trường ban hành thông báo số 165/ TB-NTT ngày 09/06/2026 về việc xét cảnh báo kết quả học tập và buộc thôi học sinh viên học kỳ 2 năm học 2025 - 2026",
+        "thumbnail": null,
+        "views": 3226
+      }
+    ],
+    "total": 32,
+    "page": 1,
+    "pageCount": 3
+  }
+}
