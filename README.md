@@ -1,6 +1,6 @@
 # Ntt.site — Cổng thông tin đào tạo & Đăng ký học phần trực tuyến
 
-> Khóa luận tốt nghiệp ngành Kỹ thuật phần mềm. **Ntt.site** (tên cũ: *Lộ Trình*, đổi ở T7.07) là cổng độc lập — **không phải** trang chính thức của Trường ĐH Nguyễn Tất Thành.
+> Khóa luận tốt nghiệp ngành Kỹ thuật phần mềm. **Ntt.site** là cổng độc lập — **không phải** trang chính thức của Trường ĐH Nguyễn Tất Thành.
 > Giao diện viết như sản phẩm thật (không hiện chữ "demo"); chân trang ghi "Ntt.site là sản phẩm khóa luận tốt nghiệp, không phải cổng thông tin chính thức của Trường Đại học Nguyễn Tất Thành", dưới form đăng nhập nhắc không dùng mật khẩu cổng của trường.
 > Nội dung công khai (tin tức, khoa/viện, ngành) lấy từ cổng Phòng Quản lý Đào tạo, có ghi nguồn. Tài khoản, điểm, lớp học phần là **dữ liệu giả**.
 > Phát triển với sự hỗ trợ của **Claude Code** (trợ lý lập trình AI).
