@@ -120,6 +120,13 @@ export function SiteFooter() {
             </Link>
             <CookieSettingsButton variant="inline" />
             <span>Dữ liệu công khai. Nguồn: {site.sourceName}.</span>
+            {/* Gđ 16 (ADR G16-2): ghi nguồn ảnh trường — danh mục đầy đủ dựng từ PUBLIC_IMAGES ở /gioi-thieu#nguon-anh */}
+            <span>
+              Ảnh: Trường ĐH Nguyễn Tất Thành (ntt.edu.vn) ·{" "}
+              <Link href="/gioi-thieu#nguon-anh" className={`${linkClass} text-xs underline`}>
+                Nguồn ảnh
+              </Link>
+            </span>
           </p>
         </div>
       </div>

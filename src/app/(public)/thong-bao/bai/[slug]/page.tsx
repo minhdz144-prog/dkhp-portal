@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatDateVN } from "@/lib/datetime";
 import { newsCategoryName } from "@/lib/news-categories";
+import { newsCategoryImage } from "@/lib/public-images";
 import { getNewsBySlug, relatedNews } from "@/server/services/public.service";
 import { NTT_SOURCE_NAME } from "@/types/ntt-data";
 import { PageTransition } from "@/components/features/shell/page-transition";
@@ -50,10 +51,16 @@ async function Article({ params }: { params: PageProps<"/thong-bao/bai/[slug]">[
   const news = await getNewsBySlug(slug);
   if (!news) notFound();
   const related = await relatedNews(news.category, news.slug);
+  const cover = newsCategoryImage(news.category);
 
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
       <article className="mx-auto w-full max-w-3xl">
+        {/* Gđ 16: ảnh bìa = ảnh CHUYÊN MỤC (ảnh trường, ghi nguồn ở chân trang) — trang trí → alt=""; ảnh/scan của PĐT vẫn ở
+            trong nội dung bên dưới (đó là nội dung gốc) */}
+        <div data-news-cover className="relative mb-6 aspect-[21/9] overflow-hidden rounded-2xl bg-surface-muted">
+          <Image src={cover.file} alt="" fill sizes="(min-width: 768px) 48rem, 100vw" loading="eager" fetchPriority="high" className="object-cover" style={{ objectPosition: cover.position }} />
+        </div>
         <Link
           href={`/thong-bao/${news.category}`}
           className="inline-flex items-center gap-1.5 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -89,7 +96,7 @@ async function Article({ params }: { params: PageProps<"/thong-bao/bai/[slug]">[
 
         {news.thumbnail && !news.contentHtml.includes(news.thumbnail) && (
           <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-sm bg-surface-muted">
-            <Image src={news.thumbnail} alt="" fill sizes="(min-width: 768px) 768px, 100vw" className="object-contain" priority />
+            <Image src={news.thumbnail} alt="" fill sizes="(min-width: 768px) 768px, 100vw" className="object-contain" />
           </div>
         )}
 

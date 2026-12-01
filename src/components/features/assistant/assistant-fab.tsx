@@ -17,7 +17,9 @@ const REGISTER = "/sinh-vien/dang-ky-hoc-phan";
  * trong Sheet (phải trên máy tính, dưới trên điện thoại) dùng CHUNG store với trang Trợ lý (hỏi dở ở đây, mở trang thấy tiếp).
  *
  * Ẩn khi: banner cookie đang hiện (chưa quyết — `--consent-offset` luôn được BottomNav đặt nên không dùng để né, red team
- * #10) · đang ở chính trang Trợ lý · dưới `md` ở trang đăng ký (va thanh "Tổng tín chỉ" dính đáy). Trạng thái (bật/đồng
+ * #10) · đang ở chính trang Trợ lý · dưới `md` ở trang đăng ký (va thanh "Tổng tín chỉ" dính đáy). Từ `md` ở trang đăng ký,
+ * thanh "Tổng tín chỉ" CHỪA khoảng phải (`md:pr-20`) cho nút này — Gđ 16 A1: trước đó nút nổi đè đúng nút chính "Đăng ký";
+ * nâng nút nổi lên thì lại đè thanh khi cuộn hết trang (thanh hết dính) → chừa chỗ theo CHIỀU NGANG đúng ở mọi vị trí cuộn. Trạng thái (bật/đồng
  * ý/lượt) lấy bằng `GET /api/tro-ly` LÚC MỞ — không gọi API ở mỗi trang. Đổi trang → Sheet tự đóng (mở theo `pathname`).
  */
 export function AssistantFab({ userId }: { userId: string }) {

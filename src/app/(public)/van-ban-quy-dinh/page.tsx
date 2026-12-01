@@ -1,6 +1,8 @@
 import { ExternalLink, FileText } from "lucide-react";
 import type { Metadata } from "next";
+import { PageHero } from "@/components/features/public/page-hero";
 import { formatDateVN } from "@/lib/datetime";
+import { PAGE_IMAGE } from "@/lib/public-images";
 import { listRegulations } from "@/server/services/public.service";
 import { PageTransition } from "@/components/features/shell/page-transition";
 
@@ -13,11 +15,14 @@ export default function RegulationsPage() {
   const anchor = (g: string) => `nhom-${groups.indexOf(g) + 1}`;
   return (
     <PageTransition>
+      {/* Gđ 16: dải ảnh đầu trang; danh sách văn bản GIỮ NGUYÊN (văn bản pháp quy — chữ là đúng bản chất) */}
+      <PageHero
+        kicker="Ntt.site · Quy chế đào tạo"
+        title="Văn bản, quy định"
+        description={`${regulations.length} văn bản. Nguồn: Phòng Quản lý Đào tạo – Trường ĐH Nguyễn Tất Thành.`}
+        image={PAGE_IMAGE["van-ban"]}
+      />
       <div className="mx-auto max-w-5xl space-y-8 px-4 py-10 sm:px-6">
-        <header className="space-y-1">
-          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Văn bản, quy định</h1>
-          <p className="text-sm text-muted-foreground">{regulations.length} văn bản. Nguồn: Phòng Quản lý Đào tạo – Trường ĐH Nguyễn Tất Thành.</p>
-        </header>
         <nav aria-label="Nhóm văn bản">
           <ul className="flex flex-wrap gap-2">
             {groups.map((g) => (

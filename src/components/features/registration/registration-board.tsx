@@ -413,9 +413,10 @@ export function RegistrationBoard({ data }: { data: BoardData }) {
           </div>
         </aside>
 
-        {/* Thanh tín chỉ + nút chính: dưới xl dính đáy (trên bottom nav ở mobile); ≥ xl nằm cuối cột phải */}
+        {/* Thanh tín chỉ + nút chính: dưới xl dính đáy (trên bottom nav ở mobile); ≥ xl nằm cuối cột phải.
+            Gđ 16 (A1): từ md chừa 5rem bên phải cho nút nổi "Hỏi Trợ lý AI" (góc phải dưới) → không đè nút Đăng ký */}
         <section aria-label="Tổng tín chỉ" className="sticky bottom-20 z-20 max-xl:mt-5 md:bottom-4 xl:static">
-        <div className="flex flex-wrap items-center gap-3 rounded-2xl border bg-surface/95 p-3 shadow-lg backdrop-blur sm:p-4 xl:shadow-sm">
+        <div className="flex flex-wrap items-center gap-3 rounded-2xl border bg-surface/95 p-3 shadow-lg backdrop-blur sm:p-4 md:pr-20 xl:shadow-sm">
           <div className="min-w-0 flex-1">
             <p className="text-sm">
               <span className={cn("text-lg font-bold tabular-nums", overMax && "text-destructive")}>{totalCredits}</span>

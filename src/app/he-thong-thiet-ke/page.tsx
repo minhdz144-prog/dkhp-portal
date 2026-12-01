@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { BookOpenCheck, CalendarClock, GraduationCap, SearchX, Wallet } from "lucide-react";
 import { Kicker, Masthead } from "@/components/brand/editorial";
 import { Logo } from "@/components/brand/logo";
 import { ThemeToggle } from "@/components/brand/theme-toggle";
 import { EmptyState } from "@/components/features/common/empty-state";
-import { NewsCover } from "@/components/features/news/news-cover";
 import { RouteLine } from "@/components/features/route/route-line";
 import { ErrorState } from "@/components/features/common/error-state";
 import { AreaHero } from "@/components/features/shell/area-hero";
@@ -16,6 +16,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Skeleton } from "@/components/ui/skeleton";
 import { courseColorClass } from "@/lib/course-color";
+import { NEWS_CATEGORY_IMAGE, PUBLIC_IMAGES } from "@/lib/public-images";
 import { stationStates } from "@/lib/route";
 import { ToastDemo } from "./toast-demo";
 
@@ -108,9 +109,20 @@ export default function DesignSystemPage() {
                 stations={stationStates(8, 5, [6]).map((state, i) => ({ key: String(i), label: `HK${i + 1}`, detail: i < 5 ? "đạt" : undefined, state }))}
               />
             </div>
+            {/* Gđ 16: bìa chữ (NewsCover) đã gỡ — tin dùng ẢNH CHUYÊN MỤC; dải đầu trang công khai = PageHero (chữ trên nền
+                đặc, ảnh nửa phải mờ dần) — xem /thong-bao */}
             <div className="grid grid-cols-2 gap-3">
-              <NewsCover category="dao-tao" publishedAt="2026-11-04T02:00:00Z" text="thông báo số 357/TB-NTT ngày 04/11/2026" className="aspect-[4/3] rounded-2xl" />
-              <NewsCover category="tot-nghiep" publishedAt="2026-09-25T02:00:00Z" className="aspect-[4/3] rounded-2xl" />
+              {(["dao-tao", "tot-nghiep"] as const).map((slug) => {
+                const img = PUBLIC_IMAGES[NEWS_CATEGORY_IMAGE[slug]];
+                return (
+                  <figure key={slug} className="space-y-1">
+                    <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface-muted">
+                      <Image src={img.file} alt={img.alt} fill sizes="12rem" className="object-cover" style={{ objectPosition: img.position }} />
+                    </div>
+                    <figcaption className="text-xs text-muted-foreground">Ảnh chuyên mục “{slug}”</figcaption>
+                  </figure>
+                );
+              })}
             </div>
           </div>
           <Masthead headingLevel={2} edition="Cổng đào tạo · Trường ĐH Nguyễn Tất Thành" title="Thông báo đào tạo" lead="Đầu trang công khai: dòng nhỏ (ấn phẩm · ngày) → tiêu đề → mô tả." />

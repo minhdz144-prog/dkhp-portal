@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { nextSession, todaySessions } from "@/lib/next-session";
+import { nextSession, todayEmptyHint, todaySessions } from "@/lib/next-session";
 
 /** Thứ: 2…7, Chủ nhật = 8 (như `dayLabel`). Mỗi buổi có danh sách tuần học của lớp. */
 const slot = (code: string, dayOfWeek: number, startPeriod: number, weeks: number[] = range(1, 15)) => ({ code, dayOfWeek, startPeriod, weeks });
@@ -64,5 +64,28 @@ describe("todaySessions — buổi của hôm nay (ô Hôm nay + số liệu d�
     const items = [slot("A", 3, 7), slot("B", 3, 1)];
     todaySessions(items, 3, 5);
     expect(items.map((i) => i.code)).toEqual(["A", "B"]);
+  });
+});
+
+// Gđ 16 (T16.06 — A4): thẻ "Hôm nay" khi KHÔNG có buổi nào — trước chỉ "Hôm nay không có buổi học nào." (gần như trống)
+describe("todayEmptyHint — câu gợi ý của thẻ 'Hôm nay' khi hôm nay trống", () => {
+  const sem = { name: "Học kỳ 2 năm học 2026–2027", startDate: "2027-02-14T17:00:00.000Z", endDate: "2027-06-30T16:59:59.000Z" };
+  it("chưa có lớp nào trong học kỳ → nói rõ + chỉ hành động (SV: đăng ký; GV: chưa được phân công)", () => {
+    expect(todayEmptyHint({ items: [], currentWeek: null, semester: sem }, "học", new Date("2026-12-01T03:00:00Z"))).toEqual({
+      kind: "no-classes",
+      text: "Bạn chưa có lớp nào trong Học kỳ 2 năm học 2026–2027.",
+    });
+    expect(todayEmptyHint({ items: [], currentWeek: 3, semester: sem }, "dạy", new Date("2027-03-01T03:00:00Z"))?.text).toBe(
+      "Bạn chưa được phân công lớp nào trong Học kỳ 2 năm học 2026–2027.",
+    );
+  });
+  it("có lớp nhưng học kỳ CHƯA bắt đầu → ngày bắt đầu (giờ VN)", () => {
+    expect(todayEmptyHint({ items: [slot("A", 2, 1)], currentWeek: null, semester: sem }, "học", new Date("2026-12-01T03:00:00Z"))).toEqual({
+      kind: "not-started",
+      text: "Học kỳ bắt đầu ngày 15/02/2027.",
+    });
+  });
+  it("có lớp, đang trong học kỳ → không thêm gợi ý (đã có 'Buổi kế tiếp')", () => {
+    expect(todayEmptyHint({ items: [slot("A", 2, 1)], currentWeek: 3, semester: sem }, "học", new Date("2027-03-01T03:00:00Z"))).toBeNull();
   });
 });

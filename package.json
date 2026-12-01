@@ -31,6 +31,7 @@
     "demo:huy-lop": "uv run --directory backend python -m app.scripts.testkit class-cancel-close",
     "demo:huy-lop:reset": "uv run --directory backend python -m app.scripts.testkit class-cancel-reopen",
     "crawl": "node --import tsx scripts/crawl-ntt.ts",
+    "images:build": "node --import tsx scripts/images/build-public-images.ts",
     "db:check-guard": "node --env-file=.env.local --import tsx scripts/check-guard.ts",
     "db:check-courses": "uv run --directory backend pytest tests/admin/test_catalog_writes.py -q",
     "db:check-enrollment": "uv run --directory backend pytest tests/enrollment -q",

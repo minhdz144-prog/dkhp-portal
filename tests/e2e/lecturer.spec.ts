@@ -72,6 +72,21 @@ test("v4: trang lớp có thanh tiến độ 'Đã nhập điểm' khớp số S
   expect(await bar.evaluate((el) => !!el.closest("table"))).toBe(false);
 });
 
+// Gđ 16 (T16.06 — A5): thẻ lớp có 2 thanh — thanh thứ 2 trước đây KHÔNG nhãn (chữ "đã có điểm" ở dòng dưới) → nhãn ngay trên
+// thanh + progressbar có tên; thẻ vẫn là 1 liên kết duy nhất (hợp đồng Gđ 15)
+test("A5: thẻ lớp — thanh 'Đã có điểm' có nhãn + giá trị khớp chữ", async ({ page }) => {
+  await page.goto("/giang-vien/lop-hoc-phan");
+  const card = page.locator('a[href^="/giang-vien/lop-hoc-phan/"]').first();
+  const bar = card.getByRole("progressbar", { name: "Đã có điểm" });
+  await expect(bar).toBeVisible();
+  const [, graded, total] = (await card.getByText(/^Đã có điểm \d+\/\d+$/).innerText()).match(/(\d+)\/(\d+)/)!;
+  await expect(bar).toHaveAttribute("aria-valuenow", graded!);
+  await expect(bar).toHaveAttribute("aria-valuemax", total!);
+  const [label, barBox] = await Promise.all([card.getByText(/^Đã có điểm \d+\/\d+$/).boundingBox(), bar.boundingBox()]);
+  expect(label!.y + label!.height, "nhãn nằm NGAY TRÊN thanh").toBeLessThanOrEqual(barBox!.y + 1);
+  expect(barBox!.y - (label!.y + label!.height)).toBeLessThan(12);
+});
+
 test("lịch dạy", async ({ page }) => {
   await page.goto("/giang-vien/lich-day");
   await expect(page.getByText("Tuần học hiện tại")).toBeVisible();

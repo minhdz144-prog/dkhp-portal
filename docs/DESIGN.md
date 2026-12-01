@@ -40,11 +40,28 @@ Thay v3 "App hiện đại" sau khi người dùng thật (bạn của Minh) ch�
 |---|---|
 | Đầu trang tổng quan | `AreaHero` + `OverviewSkeleton` (khung tải có hình dải chào — không chớp sáng → tối) — `@/components/features/shell/area-hero` |
 | Đầu trang thường | `PageHeader` (`title`, `description`, `actions`, `icon`) — `@/components/features/shell/page-header` |
-| Đầu trang công khai | `Masthead`, `Kicker` — `@/components/brand/editorial` |
+| Đầu trang công khai | `PageHero` (Gđ 16 — dải ảnh: chữ trên nền `--hero` đặc, ảnh nửa phải mờ dần; `image` = khóa `PUBLIC_IMAGES`) — `@/components/features/public/page-hero`; tiêu đề khối `SectionHeading`; `Kicker` — `@/components/brand/editorial` |
 | Ô bento | `bentoCell` (`@/components/features/shell/area-overview`) |
 | Tuyến – ga | `RouteLine`, `StationDot` (`@/components/features/route/route-line`); dữ liệu `stationStates`, `timelinePosition` (`@/lib/route`) |
-| Ảnh bìa tin không ảnh | `NewsCover` (`@/components/features/news/news-cover`) |
+| Ảnh tin / chuyên mục | ảnh chuyên mục `newsCategoryImage(slug)` (`@/lib/public-images` — Gđ 16 thay bìa chữ `NewsCover` đã gỡ); nhãn `CategoryLabel` + ô ngày `DateBox` (`@/components/features/news/news-story`) |
 | Huy hiệu trạng thái | `Badge` `success`/`warning`/`info` — viên thuốc có chấm đầu (chấm trang trí, trạng thái nói bằng CHỮ) |
+
+### Ngoại lệ có chủ đích: ảnh ở TRANG CÔNG KHAI (Gđ 16, 01/12 — theo góp ý GVHD "toàn chữ, chưa có hình ảnh")
+Nguyên tắc v2 "minh họa phải mang dữ liệu" được NỚI cho trang công khai (khu sau đăng nhập GIỮ nguyên — ở đó hình ảnh là dữ
+liệu: biểu đồ, tuyến – ga, thanh sĩ số).
+- **Nguồn ảnh theo thứ tự:** (1) ảnh chụp CHÍNH Ntt.site (khung video hướng dẫn, bản đồ tuyến — `public/media/`); (2) ảnh
+  ntt.edu.vn + website các khoa (GVHD cho phép, phi thương mại) — **ghi nguồn**; (3) KHÔNG ảnh AI / stock / minh họa kiểu unDraw.
+- **1 danh mục là nguồn sự thật:** `PUBLIC_IMAGES` (`@/lib/public-images`) — tệp, mô tả, URL tệp gốc, trang nguồn, vị trí lấy
+  nét, vùng cắt. Chân trang "Ảnh: Trường ĐH Nguyễn Tất Thành (ntt.edu.vn) · Nguồn ảnh" → `/gioi-thieu#nguon-anh` dựng TỪ danh
+  mục. Mọi ảnh `/images/` hiển thị phải có trong danh mục (E2E `public-images.spec`); ảnh của Ntt.site để ở `/media/`.
+- **Không logo trường, không chữ in sẵn:** cắt dải website/điện thoại, logo STARS, huy hiệu góc ảnh và trên mặt tiền tòa nhà
+  (`crop` trong danh mục); không bệnh nhân/trẻ em, không cận mặt 1 người. Tệp dựng lại được: `npm run images:build`
+  (sharp, bỏ EXIF, dải đầu ≤ 1600px / 200 KB, thẻ ≤ 960px / 120 KB).
+- **`PageHero`** (dải đầu trang công khai): dùng LẠI cách của slide — chữ trên nền `--hero` ĐẶC cột trái, ảnh nửa phải
+  `.hero-photo` mờ dần (chữ không nằm trên phần ảnh đã hiện — E2E đo 1024–1920px), điện thoại ảnh 16:7 phía trên. Ảnh trang trí
+  → `alt=""`; ảnh màn hình phần mềm mang thông tin → `alt` mô tả. Không token màu mới.
+- **Không đặt chữ lên ảnh** ở thẻ (tin, Tra cứu, khối ngành, khoa): ảnh trên, chữ dưới trên nền thẻ.
+- Trang đăng nhập KHÔNG có ảnh (cột trái 1024–1280px không có vùng nào ảnh không nằm dưới chữ/tuyến ga).
 
 ### Ngoại lệ có chủ đích: slide đầu trang chủ (24/11, Minh chọn — kiểu EduTalk)
 Trang chủ mở bằng `HeroCarousel` (`@/components/features/public/hero-carousel`, dữ liệu `@/lib/home-hero`): 5 ảnh của trường (ntt.edu.vn, đã cắt logo/dải liên hệ in sẵn) + H1 lớn đổi theo slide. **Lệch nguyên tắc 6–7 có chủ đích:** ảnh trang trí (không mang dữ liệu) và mờ chéo ảnh/chữ dài hơn chuyển trang — CHỈ ở khối này; tự chuyển dừng được bằng nút Tạm dừng (WCAG 2.2.2).

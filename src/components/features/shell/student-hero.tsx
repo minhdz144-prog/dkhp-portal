@@ -1,10 +1,7 @@
-import { ArrowRight, BookOpenCheck, GraduationCap, Wallet } from "lucide-react";
-import Link from "next/link";
+import { BookOpenCheck, GraduationCap, Wallet } from "lucide-react";
 import { AreaHero } from "@/components/features/shell/area-hero";
-import { bentoCell } from "@/components/features/shell/area-overview";
 import { formatDateVN } from "@/lib/datetime";
 import { formatVnd } from "@/lib/tuition";
-import { cn } from "@/lib/utils";
 import type { TimetableData } from "@/server/services/timetable.service";
 import type { CurriculumProgress } from "@/server/services/transcript.service";
 import type { MyTuition } from "@/server/services/tuition.service";
@@ -72,48 +69,10 @@ export function StudentHero({
 /** Chưa công bố · chưa phát sinh (chưa đăng ký lớp nào) · còn nợ · đã đủ — "đã đủ" chỉ khi THẬT SỰ có khoản phải thu. */
 function tuitionHeadline(tuition: MyTuition | null): string {
   if (!tuition?.published) return "Chưa công bố";
-  if (tuition.ledger.balance > 0) return `Còn ${formatVnd(tuition.ledger.balance)}`;
+  if (tuition.ledger.balance > 0) {
+    const due = tuition.semester?.tuitionDueAt ? ` · hạn ${formatDateVN(new Date(tuition.semester.tuitionDueAt))}` : "";
+    return `Còn ${formatVnd(tuition.ledger.balance)}${due}${tuition.overdue ? " (đã quá hạn)" : ""}`;
+  }
   if (tuition.ledger.due === 0 && tuition.ledger.paid === 0) return "Chưa phát sinh";
   return "Đã đủ";
-}
-
-/** Ô HỌC PHÍ ở tổng quan (v4) — số còn nợ / đã đủ + hạn nộp; dẫn sang trang Học phí (thanh toán ở đó). */
-export function TuitionCard({ tuition, now }: { tuition: MyTuition | null; now: Date }) {
-  const due = tuition?.semester?.tuitionDueAt ? new Date(tuition.semester.tuitionDueAt) : null;
-  const balance = tuition?.ledger.balance ?? 0;
-  const owing = !!tuition?.published && balance > 0;
-  return (
-    <section aria-labelledby="hoc-phi-tong-quan" className={cn(bentoCell, "flex flex-col gap-3")}>
-      <div className="flex items-center justify-between gap-2">
-        <h2 id="hoc-phi-tong-quan" className="text-base font-semibold">
-          Học phí
-        </h2>
-        <span className="grid size-9 place-items-center rounded-xl bg-coral-subtle text-coral-text" aria-hidden="true">
-          <Wallet className="size-5" strokeWidth={1.75} />
-        </span>
-      </div>
-      {!tuition?.published ? (
-        <p className="text-sm text-muted-foreground">Học kỳ này chưa công bố học phí.</p>
-      ) : tuition.ledger.due === 0 && tuition.ledger.paid === 0 ? (
-        <>
-          <p className="text-2xl font-bold tabular-nums">{formatVnd(0)}</p>
-          <p className="text-sm text-muted-foreground">Chưa đăng ký lớp nào trong học kỳ — chưa phát sinh học phí.</p>
-        </>
-      ) : (
-        <>
-          <p className="text-2xl font-bold tabular-nums">{owing ? formatVnd(balance) : "Đã đủ"}</p>
-          <p className="text-sm text-muted-foreground">
-            {owing ? "Còn phải nộp" : "Không còn phải nộp"}
-            {due && owing ? ` · hạn ${formatDateVN(due)}${tuition.overdue || due < now ? " (đã quá hạn)" : ""}` : ""}
-          </p>
-        </>
-      )}
-      <Link
-        href="/sinh-vien/hoc-phi"
-        className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-primary underline-offset-4 hover:underline"
-      >
-        {owing ? "Xem & thanh toán" : "Xem học phí"} <ArrowRight className="size-4" aria-hidden="true" />
-      </Link>
-    </section>
-  );
 }

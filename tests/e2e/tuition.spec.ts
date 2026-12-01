@@ -153,17 +153,18 @@ test.describe("SV: phiếu báo học phí", () => {
       const sheet = page.getByRole("region", { name: "Phiếu báo học phí (tạm tính)" });
       await expect(sheet.locator("tfoot")).toBeVisible();
       await page.emulateMedia({ media: "print" });
-      const [text, bg] = await sheet.evaluate((el) => {
-        const solid = (n: Element | null): string => {
-          for (; n; n = n.parentElement) {
-            const c = getComputedStyle(n).backgroundColor;
-            if (!/rgba\(.*,\s*0\)$|transparent/.test(c)) return c;
-          }
-          return "rgb(255, 255, 255)";
-        };
-        const cell = el.querySelector("tbody td") ?? el;
-        return [getComputedStyle(cell).color, solid(cell)];
-      });
+      const read = () =>
+        sheet.evaluate((el) => {
+          const solid = (n: Element | null): string => {
+            for (; n; n = n.parentElement) {
+              const c = getComputedStyle(n).backgroundColor;
+              if (!/rgba\(.*,\s*0\)$|transparent/.test(c)) return c;
+            }
+            return "rgb(255, 255, 255)";
+          };
+          const cell = el.querySelector("tbody td") ?? el;
+          return [getComputedStyle(cell).color, solid(cell)] as const;
+        });
       const lum = (c: string) => {
         const [r, g, b] = (c.match(/[\d.]+/g) ?? []).slice(0, 3).map((v) => {
           const x = Number(v) / 255;
@@ -171,6 +172,10 @@ test.describe("SV: phiếu báo học phí", () => {
         });
         return 0.2126 * r + 0.7152 * g + 0.0722 * b;
       };
+      // Gđ 16: hàng bảng v4 có `transition-colors` → ngay sau khi đổi sang "in", màu chữ còn đang chuyển 150 ms (đọc 1 lần thì
+      // lúc đạt lúc không — chập chờn từ Gđ 15). Bản in thật không có chuyển động → chờ màu ổn định rồi mới kết luận.
+      await expect.poll(async () => lum((await read())[0]), { message: "chữ bản in phải tối" }).toBeLessThan(0.1);
+      const [text, bg] = await read();
       expect(lum(bg), `nền bản in ${bg}`).toBeGreaterThan(0.75);
       expect(lum(text), `chữ bản in ${text}`).toBeLessThan(0.1);
     });

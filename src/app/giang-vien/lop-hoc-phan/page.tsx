@@ -48,11 +48,24 @@ export default async function LecturerSectionsPage() {
                     <ChevronRight className="size-5 text-muted-foreground transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                   </div>
                   <SeatMeter enrolled={s.enrolledCount} capacity={s.capacity} />
-                  <p className="mt-auto flex flex-wrap items-center gap-2 text-xs text-muted-foreground tabular-nums">
-                    <span className="block h-1.5 w-full overflow-hidden rounded-full bg-surface-muted" aria-hidden="true">
+                  {/* Gđ 16 (A5): thanh thứ 2 trước đây KHÔNG nhãn (chữ "đã có điểm" ở dòng dưới) → nhãn ngay trên thanh */}
+                  <div className="mt-auto space-y-1">
+                    <p className="text-xs text-muted-foreground tabular-nums">
+                      Đã có điểm {s.gradedCount}/{s.enrolledCount}
+                    </p>
+                    <span
+                      role="progressbar"
+                      aria-label="Đã có điểm"
+                      aria-valuemin={0}
+                      aria-valuemax={s.enrolledCount}
+                      aria-valuenow={s.gradedCount}
+                      className="block h-1.5 w-full overflow-hidden rounded-full bg-surface-muted"
+                    >
                       <span className="block h-full rounded-full bg-primary" style={{ width: `${s.enrolledCount ? Math.round((s.gradedCount / s.enrolledCount) * 100) : 0}%` }} />
                     </span>
-                    {s.credits} TC · đã có điểm {s.gradedCount}/{s.enrolledCount}
+                  </div>
+                  <p className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground tabular-nums">
+                    {s.credits} tín chỉ
                     {s.locked && (
                       <Badge className="bg-success-subtle text-success">
                         <Lock className="size-3" aria-hidden="true" /> Đã khóa

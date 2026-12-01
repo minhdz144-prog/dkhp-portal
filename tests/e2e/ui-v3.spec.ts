@@ -312,12 +312,15 @@ test.describe("đăng ký học phần v3 (1440×900)", () => {
 test.describe("tổng quan sinh viên v3", () => {
   test.use({ storageState: AUTH.student });
 
-  test("ô bento: lịch đăng ký của trường (việc gấp) · hôm nay · học phí · lộ trình; không còn 'Lối tắt'", async ({ page }) => {
+  // Gđ 16 (T16.06 — A3, CÓ CHỦ ĐÍCH): "Học phí" từng xuất hiện 2 lần (ô số liệu dải chào + thẻ "Học phí") → giữ ô dải chào,
+  // thẻ thứ 4 đổi thành "Thông báo mới" (thông tin chưa có ở đâu khác trên Tổng quan)
+  test("ô bento: lịch đăng ký của trường (việc gấp) · hôm nay · thông báo mới · lộ trình; 'Học phí' chỉ ở dải chào", async ({ page }) => {
     await page.goto("/sinh-vien");
     const main = page.getByRole("main");
-    for (const name of [/Lịch đăng ký của trường/, /Hôm nay/, /Học phí/, /Lộ trình của bạn/]) {
+    for (const name of [/Lịch đăng ký của trường/, /Hôm nay/, /Thông báo mới/, /Lộ trình của bạn/]) {
       await expect(main.getByRole("heading", { name })).toBeVisible();
     }
+    await expect(main.getByRole("heading", { name: /Học phí/ })).toHaveCount(0);
     // v4 (30/11): "Học kỳ này" + tín chỉ tích lũy + học phí thành 3 ô số liệu trong dải chào (h1 duy nhất)
     const hero = main.getByRole("region", { name: /Xin chào/ });
     for (const label of ["Tín chỉ tích lũy", "Học kỳ này", "Học phí"]) {
@@ -347,16 +350,17 @@ test.describe("lịch dạy giảng viên — cột hôm nay", () => {
 // ─────────────── TRANG CHỦ · BẢNG ĐIỀU KHIỂN PĐT · ĐĂNG NHẬP (T7.05) ───────────────
 
 test.describe("trang chủ v3 (1440×900)", () => {
-  test("lịch đăng ký (việc gấp) trên mép gấp; 1 nút chính; chip chuyên mục dẫn đúng trang", async ({ page }) => {
+  // Gđ 16 (T16.02, CÓ CHỦ ĐÍCH): khối chip "Theo chuyên mục" ở trang chủ đã BỎ (tin lặp 3 lần — góp ý GVHD 01/12);
+  // đường vào chuyên mục giờ ở /thong-bao (public.spec bấm "Học phí" sau "Xem thông báo") → bỏ bước bấm chip ở đây.
+  test("lịch đăng ký (việc gấp) trên mép gấp; 1 nút chính; liên kết Xem thông báo", async ({ page }) => {
     await page.goto("/");
     const card = page.getByRole("region", { name: /Lịch đăng ký học phần/ });
     await expect(card.getByText("Đóng đăng ký")).toBeVisible(); // nội dung thật (không phải skeleton) rồi mới đo
     const box = await card.boundingBox();
     expect(box!.y + box!.height, "thẻ lịch đăng ký phải nằm trên mép gấp 900px").toBeLessThanOrEqual(900);
     await expect(page.locator('main [data-slot="button"][data-variant="default"]').filter({ visible: true })).toHaveCount(1);
-    await expect(page.getByRole("link", { name: "Xem thông báo" })).toBeVisible();
-    await page.getByRole("navigation", { name: "Chuyên mục thông báo" }).getByRole("link", { name: "Học phí", exact: true }).click();
-    await expect(page).toHaveURL(/\/thong-bao\/hoc-phi$/);
+    await page.getByRole("link", { name: "Xem thông báo" }).click();
+    await expect(page).toHaveURL(/\/thong-bao$/);
   });
 });
 

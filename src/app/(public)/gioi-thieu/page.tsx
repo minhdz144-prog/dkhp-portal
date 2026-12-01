@@ -1,15 +1,51 @@
-import { ArrowRight, CalendarCheck2, ShieldCheck, Smartphone, Zap } from "lucide-react";
+import { ArrowRight, PlayCircle } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import { ImageCredits } from "@/components/features/public/image-credits";
+import { PageHero } from "@/components/features/public/page-hero";
 import { PageTransition } from "@/components/features/shell/page-transition";
+import { PAGE_IMAGE } from "@/lib/public-images";
 
 export const metadata: Metadata = { title: "Giới thiệu" };
 
+/**
+ * 4 tính năng — Gđ 16 (góp ý GVHD 01/12 "toàn chữ"): mỗi tính năng kèm ẢNH MÀN HÌNH THẬT của Ntt.site (khung cuối video
+ * hướng dẫn, quay tự động bằng Playwright — T8.01) + liên kết tới đúng video. Ảnh mang thông tin → `alt` mô tả màn hình.
+ */
 const points = [
-  { icon: CalendarCheck2, title: "Đăng ký học phần thông minh", text: "Kiểm tra trùng lịch, tiên quyết, giới hạn tín chỉ và sĩ số ngay khi chọn lớp — trước khi gửi." },
-  { icon: ShieldCheck, title: "Đúng tuyệt đối khi đông người", text: "Giữ chỗ bằng cập nhật nguyên tử ngay trên cơ sở dữ liệu: 20 người tranh 1 chỗ cuối → đúng 1 người vào." },
-  { icon: Smartphone, title: "Dùng tốt trên điện thoại", text: "Thời khóa biểu theo ngày, thanh điều hướng dưới, chữ và nút đủ lớn." },
-  { icon: Zap, title: "Một cổng cho mọi việc", text: "Thông báo, CTĐT, đăng ký, thời khóa biểu, kết quả học tập — không phải chuyển qua nhiều trang." },
+  {
+    title: "Đăng ký học phần thông minh",
+    text: "Kiểm tra trùng lịch, tiên quyết, giới hạn tín chỉ và sĩ số ngay khi chọn lớp — trước khi gửi. Thời khóa biểu xem trước hiện ngay bên cạnh.",
+    image: "/media/huong-dan/dang-ky-hoc-phan-may.jpg",
+    alt: "Màn hình Đăng ký học phần trên máy tính: thông báo đăng ký thành công, đếm ngược hạn đợt và thời khóa biểu xem trước",
+    guide: "dang-ky-hoc-phan",
+    phone: false,
+  },
+  {
+    title: "Đúng tuyệt đối khi đông người",
+    text: "Giữ chỗ bằng cập nhật nguyên tử ngay trên cơ sở dữ liệu: 20 người tranh 1 chỗ cuối → đúng 1 người vào. Lớp đầy thì vào danh sách chờ, có người hủy là được chuyển chỗ.",
+    image: "/media/huong-dan/hang-cho-may.jpg",
+    alt: "Màn hình danh sách lớp: lớp đã đầy 15/15 có nút Vào hàng chờ, các lớp khác hiện thanh sĩ số",
+    guide: "hang-cho",
+    phone: false,
+  },
+  {
+    title: "Dùng tốt trên điện thoại",
+    text: "Thời khóa biểu theo ngày, thanh điều hướng dưới, chữ và nút đủ lớn; tải lịch học vào ứng dụng lịch của điện thoại.",
+    image: "/media/huong-dan/thoi-khoa-bieu-dt.jpg",
+    alt: "Thời khóa biểu trên điện thoại: học kỳ, số lớp và tín chỉ, các buổi học theo từng thứ",
+    guide: "thoi-khoa-bieu",
+    phone: true,
+  },
+  {
+    title: "Một cổng cho mọi việc",
+    text: "Thông báo, CTĐT, đăng ký, thời khóa biểu, kết quả học tập và lộ trình tốt nghiệp — không phải chuyển qua nhiều trang.",
+    image: "/media/huong-dan/ket-qua-lo-trinh-may.jpg",
+    alt: "Lộ trình tốt nghiệp: bản đồ học phần theo học kỳ, chuỗi môn găng tô đỏ và kế hoạch đề xuất từng học kỳ",
+    guide: "ket-qua-lo-trinh",
+    phone: false,
+  },
 ];
 
 /**
@@ -54,20 +90,42 @@ const insideSteps = [
 export default function AboutPage() {
   return (
     <PageTransition>
-      <div className="mx-auto max-w-4xl space-y-10 px-4 py-10 sm:px-6">
-        <header className="space-y-3">
-          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Giới thiệu Ntt.site</h1>
-          <p className="text-muted-foreground">
-            Ntt.site là cổng thông tin đào tạo và đăng ký học phần trực tuyến dành cho sinh viên, giảng viên Trường ĐH Nguyễn Tất
-            Thành. Đây là cổng độc lập, <strong className="text-foreground">không phải</strong> trang chính thức của trường.
-          </p>
-        </header>
-        <ul className="grid gap-4 sm:grid-cols-2">
-          {points.map(({ icon: Icon, title, text }) => (
-            <li key={title} className="rounded-2xl border bg-surface p-5 shadow-sm">
-              <Icon className="mb-3 size-6 text-primary" aria-hidden="true" />
-              <h2 className="font-semibold">{title}</h2>
-              <p className="mt-1 text-sm text-muted-foreground">{text}</p>
+      <PageHero
+        kicker="Ntt.site · Sản phẩm khóa luận tốt nghiệp"
+        title="Giới thiệu Ntt.site"
+        description={
+          <>
+            Cổng thông tin đào tạo và đăng ký học phần trực tuyến dành cho sinh viên, giảng viên Trường ĐH Nguyễn Tất Thành. Đây
+            là cổng độc lập, <strong className="text-hero-foreground">không phải</strong> trang chính thức của trường.
+          </>
+        }
+        image={PAGE_IMAGE["gioi-thieu"]}
+      />
+      <div className="mx-auto max-w-5xl space-y-14 px-4 py-12 sm:px-6">
+        <ul className="space-y-12 lg:space-y-16">
+          {points.map((p, i) => (
+            <li key={p.title} data-feature className="grid items-center gap-6 md:grid-cols-2 md:gap-10">
+              <div className={i % 2 === 1 ? "md:order-2" : undefined}>
+                <div
+                  className={
+                    p.phone
+                      ? "relative mx-auto aspect-[9/16] w-52 overflow-hidden rounded-[1.75rem] border-4 border-foreground/80 bg-surface shadow-lg"
+                      : "relative aspect-[16/10] overflow-hidden rounded-2xl border bg-surface shadow-lg"
+                  }
+                >
+                  <Image src={p.image} alt={p.alt} fill sizes={p.phone ? "13rem" : "(min-width: 768px) 30rem, 100vw"} className="object-cover object-top" />
+                </div>
+              </div>
+              <div className="space-y-3">
+                <h2 className="text-xl font-semibold tracking-tight sm:text-2xl">{p.title}</h2>
+                <p className="text-muted-foreground">{p.text}</p>
+                <Link
+                  href={`/huong-dan#${p.guide}`}
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-sm text-sm font-medium text-primary underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+                >
+                  <PlayCircle className="size-4" aria-hidden="true" /> Xem video: {p.title.toLowerCase()}
+                </Link>
+              </div>
             </li>
           ))}
         </ul>
@@ -129,6 +187,7 @@ export default function AboutPage() {
             <Link href="/dang-nhap" className="text-primary underline-offset-2 hover:underline">Đăng nhập</Link>
           </p>
         </section>
+        <ImageCredits />
       </div>
     </PageTransition>
   );

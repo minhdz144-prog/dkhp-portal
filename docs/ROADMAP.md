@@ -65,6 +65,7 @@
   - [x] P2 công nợ CHỈ ĐỌC (phiếu báo SV in được, công nợ PĐT + CSV) — **điểm cắt 1: deploy được P1 + P2**.
   - [x] P3 thanh toán VNPay sandbox — cổng giả lập (E2E E9–E18, đột biến 15/15) + spike sandbox THẬT 30/11 đạt (chuỗi trả về + IPN thật trên https://nttsite.site).
 - [x] **Giai đoạn 15 — Giao diện v4 "làm mới hẳn"** (Minh chọn hướng B 30/11 sau góp ý người dùng thật; nhánh `ui-v4` — ✅ 01/12 đã gộp `master` + lên https://nttsite.site) — `AreaHero` dải chào 3 vai trò, vùng tối `.inverse`, primitive v4, hiệu ứng CSS hữu hạn ≤ 5 s (WCAG 2.2.2), tương phản lớp chồng đo bằng `blend()`; đăng nhập 2 cột; phần dưới slide trang chủ CẮT theo kế hoạch — `plans/261130-1729-giao-dien-v4/plan.md`, TASKS T15.01–T15.06. Còn: Minh test tay + Lighthouse v4 (đo tay).
+- [x] **Giai đoạn 16 — Cổng công khai có ảnh + bố cục lại** (góp ý GVHD 01/12; nhánh `bo-cuc-anh`) — ảnh trường có ghi nguồn (danh mục `PUBLIC_IMAGES`, tái tạo được), `PageHero`, trang chủ 4 khối, Thông báo đồng đều, CTĐT 8 khối ngành (6.206 → 3.774px), Khoa/Viện + Giới thiệu có ảnh; rà nhanh khu sau đăng nhập (4 lỗi bố cục) — `plans/261201-1406-cong-khai-co-anh/plan.md`, TASKS T16.01–T16.07. Còn: Minh duyệt gộp + đẩy bản thật, nhắn thầy xem lại, Lighthouse.
 - **Điểm kiểm tra:** tổng duyệt bảo vệ với link demo ổn định.
 
 ---

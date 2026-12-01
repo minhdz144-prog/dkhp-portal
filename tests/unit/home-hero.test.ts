@@ -36,9 +36,10 @@ describe("dữ liệu slide trang chủ", () => {
     }
   });
 
-  // "Xem thông báo" đã là liên kết của khối "Tin mới" — E2E tìm theo tên đó (trùng tên → strict mode vỡ khi slide 5 đang hiện)
+  // "Xem thông báo" là liên kết của khối "Tin tức" — E2E tìm theo tên đó (trùng tên → strict mode vỡ khi slide 5 đang hiện).
+  // Gđ 16: "Tất cả thông báo" (khối "Theo chuyên mục") đã bỏ khỏi trang chủ → bỏ khỏi danh sách
   it("nút của slide không trùng tên các liên kết E2E đang dựa vào trên trang chủ", () => {
-    for (const { cta } of HERO_SLIDES) expect(["Xem thông báo", "Tất cả thông báo", "Xem hướng dẫn đầy đủ"]).not.toContain(cta.label);
+    for (const { cta } of HERO_SLIDES) expect(["Xem thông báo", "Xem hướng dẫn đầy đủ"]).not.toContain(cta.label);
   });
 
   // Tiêu đề ≤ 2 dòng ở mọi khổ (khung chữ giữ chiều cao 2 dòng → đổi slide không xô nội dung bên dưới)

@@ -135,3 +135,44 @@ test.describe("không có nút nổi ngoài khu SV", () => {
     });
   }
 });
+
+// ─────────── Gđ 16 (T16.06) — rà khu sau đăng nhập: nút nổi KHÔNG che nút/nội dung cuối trang ───────────
+const overlap = (a: { x: number; y: number; width: number; height: number }, b: { x: number; y: number; width: number; height: number }) =>
+  Math.max(0, Math.min(a.x + a.width, b.x + b.width) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.height, b.y + b.height) - Math.max(a.y, b.y));
+
+for (const size of [
+  { width: 1440, height: 900 },
+  { width: 1024, height: 768 },
+]) {
+  test(`A1: ${size.width}px trang Đăng ký — nút nổi KHÔNG đè nút "Đăng ký" của thanh Tổng tín chỉ`, async ({ page }) => {
+    await page.setViewportSize(size);
+    await page.goto("/sinh-vien/dang-ky-hoc-phan");
+    const submit = page.getByRole("region", { name: "Tổng tín chỉ" }).getByRole("button", { name: /^Đăng ký/ });
+    await expect(submit).toBeVisible();
+    await expect(fab(page)).toBeVisible();
+    for (const y of [0, 600, 100_000]) {
+      await page.evaluate((top) => window.scrollTo(0, top), y);
+      await page.waitForTimeout(150);
+      const [f, s] = await Promise.all([fab(page).boundingBox(), submit.boundingBox()]);
+      expect(overlap(f!, s!), `cuộn ${y}: nút nổi giao nút Đăng ký`).toBe(0);
+    }
+  });
+}
+
+for (const size of [
+  { width: 1440, height: 900 },
+  { width: 412, height: 915 },
+]) {
+  test(`A2: ${size.width}px — cuộn tới đáy, phần tử bấm được CUỐI cùng của main không bị nút nổi che`, async ({ page }) => {
+    await page.setViewportSize(size);
+    for (const path of STUDENT_PAGES) {
+      await page.goto(path);
+      if (!(await fab(page).isVisible())) continue;
+      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+      await page.waitForTimeout(200);
+      const last = page.locator("main :is(a, button, input, select, textarea, summary)").filter({ visible: true }).last();
+      const [f, l] = await Promise.all([fab(page).boundingBox(), last.boundingBox()]);
+      expect(overlap(f!, l!), `${path}: nút nổi che phần tử cuối`).toBe(0);
+    }
+  });
+}

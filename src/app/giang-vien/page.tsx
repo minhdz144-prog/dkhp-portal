@@ -80,7 +80,7 @@ export default async function LecturerHome() {
             },
           ]}
         />
-        <TodayClasses data={timetable} verb="dạy" href="/giang-vien/lich-day" />
+        <TodayClasses data={timetable} verb="dạy" href="/giang-vien/lich-day" now={now} />
       </div>
     </PageTransition>
   );

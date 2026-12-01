@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { formatLongDateVN } from "@/lib/datetime";
-import { categoryLine, extractDocNumber } from "@/lib/news-cover";
+import { categoryLine } from "@/lib/news-cover";
 import { describeRoute, stationStates, timelinePosition, type RouteStation } from "@/lib/route";
 
 describe("tuyến – ga (stationStates)", () => {
@@ -36,15 +36,8 @@ describe("vị trí hôm nay trên dòng thời gian", () => {
   it("sau mốc cuối", () => expect(timelinePosition(pts, new Date("2026-12-01T00:00:00Z"))).toEqual({ passed: 2, fraction: 0 }));
 });
 
-describe("ảnh bìa chữ cho tin", () => {
-  it("lấy số hiệu văn bản", () => {
-    expect(extractDocNumber("Nhà trường ban hành thông báo số 357/TB-NTT ngày 04/11/2026 về việc…")).toBe("357/TB-NTT");
-    expect(extractDocNumber("Quyết định số 12/QĐ-ĐHNTT-ĐT ngày…")).toBe("12/QĐ-ĐHNTT-ĐT");
-  });
-  it("không có số hiệu → null", () => {
-    expect(extractDocNumber("Về lịch làm việc ngày 29/10/2026")).toBeNull();
-    expect(extractDocNumber(null)).toBeNull();
-  });
+// Gđ 16 (T16.03, CÓ CHỦ ĐÍCH): bìa chữ "Văn bản số …" đã gỡ cùng `extractDocNumber` → chỉ còn màu nhãn chuyên mục
+describe("màu nhãn chuyên mục tin", () => {
   it("chuyên mục lạ → màu tuyến mặc định", () => {
     expect(categoryLine("tot-nghiep")).toBe(2);
     expect(categoryLine("khong-co")).toBe(1);

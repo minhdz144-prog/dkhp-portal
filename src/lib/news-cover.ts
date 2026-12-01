@@ -1,14 +1,7 @@
 /**
- * Ảnh bìa chữ cho tin không có ảnh (Design v2, T5.01) — thay icon "ảnh vỡ".
- * Lấy thông tin có thật trong tin: số hiệu văn bản ("357/TB-NTT"), nếu không có thì ngày đăng.
+ * Màu nhãn chuyên mục tin. Gđ 16 (T16.03): bìa chữ "Văn bản số …" (`NewsCover`, Design v2 T5.01) đã GỠ — tin dùng ảnh
+ * chuyên mục (`src/lib/public-images.ts`); chỉ còn ánh xạ màu tuyến cho chấm nhãn chuyên mục.
  */
-
-/** Số hiệu văn bản trong câu "…thông báo số 357/TB-NTT ngày…" → "357/TB-NTT". Không có → null. */
-export function extractDocNumber(text: string | null | undefined): string | null {
-  if (!text) return null;
-  const m = /số\s+(\d{1,5}\/[A-ZĐ0-9]+(?:-[A-ZĐ0-9]+)*)/iu.exec(text);
-  return m ? m[1].toUpperCase() : null;
-}
 
 /** Màu tuyến theo chuyên mục (4 màu `--line-1..4`, lặp lại có chủ đích để mỗi màu mang 1 nhóm nghĩa). */
 const CATEGORY_LINE: Record<string, 1 | 2 | 3 | 4> = {
