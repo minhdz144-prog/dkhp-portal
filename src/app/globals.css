@@ -615,6 +615,12 @@
     max-width: 72ch;
     line-height: 1.75;
     font-size: 1rem;
+    /* Bài gốc có link dài + chuỗi &nbsp; ("số 232/ TB-NTT ngày 03/8/2026") → ngắt giữa chữ khi không vừa dòng (02/12) */
+    overflow-wrap: anywhere;
+  }
+  .prose-news th,
+  .prose-news td {
+    overflow-wrap: normal; /* bảng giữ cuộn ngang trong khung (display:block) thay vì bẻ từng ký tự */
   }
   .prose-news p {
     margin-block: 0.75em;

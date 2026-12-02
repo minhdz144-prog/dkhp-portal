@@ -54,8 +54,10 @@ async function Article({ params }: { params: PageProps<"/thong-bao/bai/[slug]">[
   const cover = newsCategoryImage(news.category);
 
   return (
-    <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
-      <article className="mx-auto w-full max-w-3xl">
+    // grid-cols-1 = minmax(0,1fr): KHÔNG để cột 1 tự giãn theo chữ dài không ngắt được (tên tệp, link, chuỗi &nbsp; của bài gốc)
+    // → trước 02/12 trang tràn ngang trên điện thoại, Safari thu nhỏ trang, header/footer lộ khoảng đen bên phải
+    <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
+      <article className="mx-auto w-full max-w-3xl min-w-0">
         {/* Gđ 16: ảnh bìa = ảnh CHUYÊN MỤC (ảnh trường, ghi nguồn ở chân trang) — trang trí → alt=""; ảnh/scan của PĐT vẫn ở
             trong nội dung bên dưới (đó là nội dung gốc) */}
         <div data-news-cover className="relative mb-6 aspect-[21/9] overflow-hidden rounded-2xl bg-surface-muted">
@@ -115,8 +117,10 @@ async function Article({ params }: { params: PageProps<"/thong-bao/bai/[slug]">[
             <ul className="space-y-1.5 text-sm">
               {news.attachments.map((a) => (
                 <li key={a.url}>
-                  <a href={a.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary underline-offset-2 hover:underline">
-                    {a.name} <ExternalLink className="size-3.5" aria-hidden="true" />
+                  {/* Tên tệp của trường dài, nối bằng "_" (không có chỗ ngắt) → cho ngắt giữa chữ; biểu tượng không co */}
+                  <a href={a.url} target="_blank" rel="noopener noreferrer" className="inline-flex max-w-full items-start gap-1 text-primary underline-offset-2 hover:underline">
+                    <span className="min-w-0 [overflow-wrap:anywhere]">{a.name}</span>
+                    <ExternalLink className="mt-[3px] size-3.5 shrink-0" aria-hidden="true" />
                   </a>
                 </li>
               ))}

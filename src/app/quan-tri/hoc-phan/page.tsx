@@ -87,7 +87,7 @@ export default async function CoursesPage({ searchParams }: PageProps<"/quan-tri
                   {data.items.map((course) => (
                     <TableRow key={course.id}>
                       <TableCell className="font-mono text-sm font-medium">{course.code}</TableCell>
-                      <TableCell className="max-w-xs whitespace-normal">{course.name}</TableCell>
+                      <TableCell className="max-w-xs min-w-32 whitespace-normal">{course.name}</TableCell>
                       <TableCell className="text-center tabular-nums">{course.credits}</TableCell>
                       <TableCell className="hidden md:table-cell">
                         {course.prerequisites.length === 0 ? (

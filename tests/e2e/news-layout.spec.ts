@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { NEWS_CATEGORY_IMAGE, PAGE_IMAGE, PUBLIC_IMAGES } from "@/lib/public-images";
+import news from "../../data/ntt/news.json";
 
 /**
  * THÔNG BÁO BỐ CỤC LẠI (Gđ 16, T16.03) — trước: cột ảnh bên phải lẫn lộn bìa chữ "Văn bản số …" / ảnh scan / mã QR.
@@ -53,6 +54,36 @@ test.describe("Thông báo Gđ 16", () => {
     await page.goto("/he-thong-thiet-ke");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(page.locator("body")).not.toContainText("Văn bản số");
+  });
+});
+
+/**
+ * SỬA 02/12 (Minh chụp trên iPhone): chi tiết tin bị TRÀN NGANG → Safari thu nhỏ cả trang, header/footer chỉ rộng bằng màn hình
+ * nên lộ "khoảng đen" bên phải. Gốc: lưới 1 cột trên điện thoại là cột `auto` → giãn theo chữ KHÔNG NGẮT ĐƯỢC dài nhất (tên tệp
+ * đính kèm "2026.08.03_232_TB-NTT_KHĐT_…pdf", đường link, chuỗi `&nbsp;` của bài gốc). Kiểm MỌI bài ở 320px (WCAG 1.4.10 Reflow)
+ * vì nội dung lấy từ trang trường — bài mới crawl về cũng phải qua.
+ */
+test.describe("Chi tiết tin trên điện thoại 320px — không tràn ngang", () => {
+  test.use({ viewport: { width: 320, height: 720 }, isMobile: true, hasTouch: true });
+
+  test(`cả ${news.length} bài: không cuộn ngang; tên tệp đính kèm dài xuống dòng trong khung`, async ({ page }) => {
+    test.setTimeout(240_000);
+    const bad: string[] = [];
+    for (const n of news) {
+      await page.goto(`/thong-bao/bai/${n.slug}`);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      if (overflow > 0) bad.push(`${n.slug}: tràn ${overflow}px`);
+    }
+    expect(bad, "bài bị tràn ngang ở 320px").toEqual([]);
+
+    // Bài có tên tệp dài nhất: link tệp nằm gọn trong khung bài, biểu tượng "mở tab mới" không bị đẩy ra ngoài
+    await page.goto("/thong-bao/bai/thong-bao-ve-thoi-gian-hoc-va-dang-ky-hoc-phan-hoc-ky-1-nam-hoc-2026-2027-doi-voi-tan-sinh-vien-khoa-2026");
+    const file = page.getByRole("region", { name: "Tệp đính kèm (trang gốc)" }).getByRole("link").first();
+    const box = await file.boundingBox();
+    const icon = await file.locator("svg").boundingBox();
+    expect((box?.x ?? 0) + (box?.width ?? 999)).toBeLessThanOrEqual(320 - 16 + 1);
+    expect((icon?.x ?? 0) + (icon?.width ?? 999)).toBeLessThanOrEqual(320 - 16 + 1);
   });
 });
 

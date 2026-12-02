@@ -67,7 +67,7 @@ export default async function SemestersPage({ searchParams }: PageProps<"/quan-t
                   {data.items.map((s) => (
                     <TableRow key={s.id} data-state={s.isCurrent ? "selected" : undefined}>
                       <TableCell className="font-mono text-sm font-medium">{s.code}</TableCell>
-                      <TableCell className="whitespace-normal">
+                      <TableCell className="min-w-32 whitespace-normal">
                         <span className="flex flex-wrap items-center gap-2">
                           {s.name}
                           {s.isCurrent && <Badge className="bg-success-subtle text-success">Hiện tại</Badge>}

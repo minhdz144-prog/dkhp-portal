@@ -33,11 +33,12 @@ export default async function CatalogPage({ searchParams }: PageProps<"/quan-tri
             <h2 id="nganh" className="text-base font-semibold">
               Ngành <span className="font-normal text-muted-foreground">({majors.length})</span>
             </h2>
-            <form method="get" role="search" className="flex gap-2">
+            {/* Điện thoại: ô tìm co giãn hết hàng (rộng cố định 256px từng đẩy nút "Tìm" ra ngoài ở 320px — 02/12) */}
+            <form method="get" role="search" className="flex w-full gap-2 sm:w-auto">
               <label htmlFor="major-q" className="sr-only">
                 Tìm ngành
               </label>
-              <Input id="major-q" name="q" type="search" defaultValue={q} placeholder="Mã hoặc tên ngành…" className="w-64" />
+              <Input id="major-q" name="q" type="search" defaultValue={q} placeholder="Mã hoặc tên ngành…" className="min-w-0 flex-1 sm:w-64 sm:flex-none" />
               <Button type="submit" variant="secondary">
                 Tìm
               </Button>
@@ -100,7 +101,14 @@ export default async function CatalogPage({ searchParams }: PageProps<"/quan-tri
                   </p>
                 </div>
                 {f.website && (
-                  <a href={f.website} target="_blank" rel="noopener noreferrer" aria-label={`Website ${f.name}`} className="text-muted-foreground hover:text-primary">
+                  // Vùng chạm 40×40px (biểu tượng vẫn 16px; -m-3 giữ nguyên bố cục) — trước chỉ 16×16px, khó bấm bằng ngón tay
+                  <a
+                    href={f.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Website ${f.name}`}
+                    className="-m-3 inline-flex size-10 shrink-0 items-center justify-center rounded-lg text-muted-foreground hover:text-primary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+                  >
                     <ExternalLink className="size-4" aria-hidden="true" />
                   </a>
                 )}

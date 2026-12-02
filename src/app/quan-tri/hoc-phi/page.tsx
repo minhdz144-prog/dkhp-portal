@@ -90,7 +90,8 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
         {/* Form GET thuần: đổi học kỳ / tìm kiếm chạy cả khi chưa tải JavaScript */}
         <form method="get" className="flex flex-wrap items-end gap-2" role="search">
           {query.loc !== "tat-ca" && <input type="hidden" name="loc" value={query.loc} />}
-          <label className="grid gap-1 text-sm">
+          {/* Điện thoại: ô chọn chiếm hàng 1, ô Tìm + Lọc ở hàng 2 (trước 02/12 ô Tìm bị ép còn ~40px ở 390px) */}
+          <label className="grid w-full gap-1 text-sm sm:w-auto">
             <span className="font-medium">Học kỳ</span>
             <select
               name="hk"
@@ -106,7 +107,7 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
               ))}
             </select>
           </label>
-          <label className="grid flex-1 gap-1 text-sm sm:max-w-xs">
+          <label className="grid min-w-0 flex-1 gap-1 text-sm sm:max-w-xs">
             <span className="font-medium">Tìm</span>
             <Input name="q" type="search" defaultValue={query.q} placeholder="Mã SV hoặc họ tên…" />
           </label>
@@ -188,7 +189,8 @@ export default async function TuitionAccountsPage({ searchParams }: PageProps<"/
                       {data.items.map((r) => (
                         <TableRow key={r.studentCode}>
                           <TableCell className="font-mono text-sm">{r.studentCode}</TableCell>
-                          <TableCell className="whitespace-normal">{r.fullName}</TableCell>
+                          {/* min-w-32: điện thoại không bóp họ tên còn 1 chữ/dòng (rà 02/12) — bảng cuộn ngang trong khung */}
+                          <TableCell className="min-w-32 whitespace-normal">{r.fullName}</TableCell>
                           <TableCell className="hidden text-sm text-muted-foreground md:table-cell">
                             {r.cohort ?? "—"} · {r.majorCode || "—"}
                           </TableCell>

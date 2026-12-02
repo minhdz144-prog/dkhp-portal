@@ -113,7 +113,8 @@ export default async function ClassSectionsPage({ searchParams }: PageProps<"/qu
           {/* Form GET thuần: đổi học kỳ / tìm kiếm chạy cả khi chưa tải JavaScript */}
           <form method="get" className="flex flex-wrap items-end gap-2" role="search">
             {query.loc && <input type="hidden" name="loc" value={query.loc} />}
-            <label className="grid gap-1 text-sm">
+            {/* Điện thoại: ô chọn chiếm hàng 1, ô Tìm + Lọc ở hàng 2 (trước 02/12 ô Tìm bị ép còn ~40px ở 390px) */}
+            <label className="grid w-full gap-1 text-sm sm:w-auto">
               <span className="font-medium">Học kỳ</span>
               <select
                 name="semesterId"
@@ -128,7 +129,7 @@ export default async function ClassSectionsPage({ searchParams }: PageProps<"/qu
                 ))}
               </select>
             </label>
-            <label className="grid flex-1 gap-1 text-sm sm:max-w-xs">
+            <label className="grid min-w-0 flex-1 gap-1 text-sm sm:max-w-xs">
               <span className="font-medium">Tìm</span>
               <Input name="q" type="search" defaultValue={query.q} placeholder="Mã lớp, mã/tên học phần…" />
             </label>
@@ -215,7 +216,8 @@ export default async function ClassSectionsPage({ searchParams }: PageProps<"/qu
                               </Badge>
                             )}
                           </TableCell>
-                          <TableCell className="max-w-xs whitespace-normal">
+                          {/* min-w-40: điện thoại không bóp cột tên còn 1 chữ/dòng — bảng cuộn ngang trong khung thay vào đó */}
+                          <TableCell className="max-w-xs min-w-40 whitespace-normal">
                             <span className="block">{s.courseName}</span>
                             <span className="text-xs text-muted-foreground tabular-nums">
                               {s.courseCode} · {s.credits} TC

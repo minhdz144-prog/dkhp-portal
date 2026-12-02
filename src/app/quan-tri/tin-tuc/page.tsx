@@ -32,7 +32,8 @@ export default async function AdminNewsPage({ searchParams }: PageProps<"/quan-t
       <div className="mx-auto w-full max-w-6xl space-y-6 p-4 sm:p-6">
         <PageHeader icon={Megaphone} title="Tin tức" description="Đăng thông báo đào tạo; sửa, ẩn hoặc xóa tin. Thay đổi hiện ngay trên cổng công khai." actions={<NewsFormDialog />} />
         <form method="get" role="search" className="flex flex-wrap items-end gap-2">
-          <label className="grid gap-1 text-sm">
+          {/* Điện thoại: ô chọn chiếm hàng 1, ô Tìm + Lọc ở hàng 2 (rà 02/12) */}
+          <label className="grid w-full gap-1 text-sm sm:w-auto">
             <span className="font-medium">Chuyên mục</span>
             <select name="category" defaultValue={query.category ?? ""} className="h-10 rounded-lg border border-input bg-card px-3 text-sm focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none">
               <option value="">Tất cả</option>
@@ -43,7 +44,7 @@ export default async function AdminNewsPage({ searchParams }: PageProps<"/quan-t
               ))}
             </select>
           </label>
-          <label className="grid flex-1 gap-1 text-sm sm:max-w-xs">
+          <label className="grid min-w-0 flex-1 gap-1 text-sm sm:max-w-xs">
             <span className="font-medium">Tìm</span>
             <Input name="q" type="search" defaultValue={query.q} placeholder="Tiêu đề tin…" />
           </label>

@@ -91,6 +91,33 @@ async function expectNoHorizontalScroll(page: import("@playwright/test").Page) {
   expect(overflow, "trang bị tràn ngang trên điện thoại").toBeLessThanOrEqual(0);
 }
 
+/**
+ * Rà 02/12: thanh tab trang Đăng ký (4 tab) rộng hơn màn hình 360px; TabsList `justify-content: center` + cuộn ngang → phần
+ * tràn chia ĐỀU 2 bên, phần bên trái KHÔNG cuộn tới được → tab "Chọn lớp" bị cắt còn "…ớp". Sửa: `safe center`.
+ */
+test.describe("thanh tab trên điện thoại hẹp (360px)", () => {
+  test.use({ storageState: AUTH.student, viewport: { width: 360, height: 780 } });
+
+  test("Đăng ký: tab đầu nằm trọn trong khung; cuộn hết sang phải thấy trọn tab cuối", async ({ page }) => {
+    await page.goto("/sinh-vien/dang-ky-hoc-phan");
+    const list = page.getByRole("tablist");
+    const tabs = list.getByRole("tab");
+    await expect(tabs.first()).toHaveText("Chọn lớp");
+    const edges = () =>
+      list.evaluate((el) => {
+        const box = el.getBoundingClientRect();
+        const t = Array.from(el.querySelectorAll('[role="tab"]')).map((x) => x.getBoundingClientRect());
+        return { left: box.left, right: box.right, first: t[0]!.left, last: t[t.length - 1]!.right, overflows: el.scrollWidth > el.clientWidth };
+      });
+    const start = await edges();
+    expect(start.overflows, "4 tab phải tràn ở 360px thì ca này mới có ý nghĩa").toBe(true);
+    expect(start.first).toBeGreaterThanOrEqual(start.left);
+    await list.evaluate((el) => el.scrollTo({ left: el.scrollWidth }));
+    const end = await edges();
+    expect(end.last).toBeLessThanOrEqual(end.right + 0.5);
+  });
+});
+
 test.describe("phần mới trên điện thoại — sinh viên", () => {
   test.use({ storageState: AUTH.student });
 

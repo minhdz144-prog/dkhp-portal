@@ -22,8 +22,10 @@ function Tabs({
   )
 }
 
+// justify-center-safe (02/12): danh sách tab cuộn ngang trên điện thoại hẹp — `center` thường đẩy phần tràn ra CẢ bên trái
+// (không cuộn tới được, tab đầu bị cắt); `safe center` tự về mép trái khi tràn, còn vừa thì vẫn căn giữa như cũ
 const tabsListVariants = cva(
-  "group/tabs-list inline-flex w-fit items-center justify-center rounded-xl p-1 text-muted-foreground group-data-horizontal/tabs:h-10 group-data-vertical/tabs:h-fit group-data-vertical/tabs:flex-col data-[variant=line]:rounded-none",
+  "group/tabs-list inline-flex w-fit items-center justify-center-safe rounded-xl p-1 text-muted-foreground group-data-horizontal/tabs:h-10 group-data-vertical/tabs:h-fit group-data-vertical/tabs:flex-col data-[variant=line]:rounded-none",
   {
     variants: {
       variant: {
